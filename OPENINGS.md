@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**314 currently tracked openings** · Last scan: 2026-11-30 02:45 UTC
+**315 currently tracked openings** · Last scan: 2026-11-30 07:57 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 196** · **Date unavailable: 118**
+**With employer dates: 196** · **Date unavailable: 119**
 
 ## Posted 1–7 calendar days ago (24)
 
@@ -221,10 +221,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (118)
+## Employer posting date unavailable — newest detected first (119)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **The Travelers Companies** | [Data Science Leadership Development Program (DSLDP) Intern](https://zapply.jobs/l/d/workday-travelers-external-R-53886?s=gh-internships-2027) | Data Science / ML | CT Hartford | Not disclosed | 2026-11-30 07:57 UTC | Role title · Review |
 | Not provided | **Cencora** | [Intern, Consulting – Real-World Evidence and Retrospective Research](https://zapply.jobs/l/d/phenom-cencora-R2614020?s=gh-internships-2027) | Epidemiology / RWE / HEOR | Remote, Pennsylvania | Not disclosed | 2026-11-27 18:30 UTC | Role title · Review |
 | Not provided | **Intuitive** | [HEOR Intern](https://zapply.jobs/l/d/sr-Intuitive-744000163908429?s=gh-internships-2027) | Epidemiology / RWE / HEOR | Sunnyvale, CA | Not disclosed | 2026-11-26 23:43 UTC | Role title · Review |
 | Not provided | **Lockheed Martin** | [Financial Analytics Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477874028?s=gh-internships-2027) | Analytics / BI | Highlands Ranch, CO | Not disclosed | 2026-11-26 14:59 UTC | Role title · Review |
