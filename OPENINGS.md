@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**311 currently tracked openings** · Last scan: 2026-12-01 03:04 UTC
+**312 currently tracked openings** · Last scan: 2026-12-01 10:42 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,13 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 194** · **Date unavailable: 117**
+**With employer dates: 195** · **Date unavailable: 117**
+
+## Posted today (UTC) (1)
+
+| Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
+|---|---|---|---|---|---|---|---|
+| 2026-12-01 | Eli Lilly | [Intern - External Manufacturing Technology](https://lilly.wd115.myworkdayjobs.com/CMP/job/IN-Lilly-Bengaluru/Intern---External-Manufacturing-Technology_R-114679-1) | Applied Research / Modeling | IN: Lilly Bengaluru | Not disclosed | 2026-12-01 10:42 UTC | Analytical responsibilities in description · Review |
 
 ## Posted 1–7 calendar days ago (18)
 
@@ -223,6 +229,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Visa** | [Consulting & Analytics, MBA Intern - Summer 2027](https://zapply.jobs/l/d/workday-visa-visa-REF091143W?s=gh-internships-2027) | Analytics / BI | Atlanta, GA | Not disclosed | 2026-12-01 10:42 UTC | Role title · Review |
 | Not provided | **MITRE** | [Economic Research & Data Analytics Intern](https://zapply.jobs/l/d/phenom-mitre-R118139?s=gh-internships-2027) | Analytics / BI | Bedford, Massachusetts | Not disclosed | 2026-12-01 03:04 UTC | Role title · Review |
 | Not provided | **GE Vernova** | [GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5059861?s=gh-internships-2027) | Applied Research / Modeling | Niskayuna | Not disclosed | 2026-12-01 03:04 UTC | Role title · Review |
 | Not provided | **Aerospace Corporation** | [2027 Data Engineer Grad Intern](https://zapply.jobs/l/d/workday-aero-external-R017343?s=gh-internships-2027) | Data Engineering | Colorado Springs, CO | Not disclosed | 2026-12-01 03:04 UTC | Role title · Review |
@@ -297,7 +304,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **National Interstate Insurance** | [Predictive Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-gaig-gaig-external-R9904?s=gh-internships-2027) | Analytics / BI | Cincinnati, OH | Not disclosed | 2026-11-16 16:29 UTC | Role title · Review |
 | Not provided | Toyota Research Institute | [Research Intern, Spatial Intelligence for Robotics](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e) | Applied Research / Modeling | Cambridge, MA | $58/hr | 2026-11-16 16:29 UTC | Analytical responsibilities in description · Review |
 | Not provided | **Texas Instruments** | [Kilby Labs RF Analog Design Intern - RF Modeling](https://zapply.jobs/l/d/oracle-texas-instruments-25016351?s=gh-internships-2027) | Applied Research / Modeling | Dallas, TX, United States | Not disclosed | 2026-11-16 16:29 UTC | Role title · Review |
-| Not provided | **Ascension** | [Intern Managed Care Analytics](https://zapply.jobs/l/d/phenom-ascension-15636?s=gh-internships-2027) | Analytics / BI | Saint Louis, MO | Not disclosed | 2026-11-15 01:45 UTC | Role title · Review |
 | Not provided | **Carrier Global** | [Data Analytics Intern - Summer](https://zapply.jobs/l/d/workday-carrier-jobs-30220000?s=gh-internships-2027) | Analytics / BI | CAI23: Carrier-Indianapolis,... | Not disclosed | 2026-11-13 21:34 UTC | Role title · Review |
 | Not provided | **Fresenius Medical Care** | [Analytics and AI Business Analyst Co-op](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0277519?s=gh-internships-2027) | Analytics / BI | Lawrence, MA, USA | Not disclosed | 2026-11-13 21:34 UTC | Role title · Review |
 | Not provided | Toyota Research Institute | [Research Intern, Continual Adaptation for Robotics](https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac) | Applied Research / Modeling | Cambridge, MA | $58/hr | 2026-11-13 21:34 UTC | Analytical responsibilities in description · Review |
