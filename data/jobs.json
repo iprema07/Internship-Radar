@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:45:23+00:00",
+  "updated_at": "2026-12-08T19:49:27+00:00",
   "scan_mode": "priority",
   "jobs": [
     {
@@ -87,7 +87,49 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
+      "id": "community:zapply-2027:603638d93173f42a15ccc0b8",
+      "company": "**Amgen**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Grad Intern - Biostatistics (Summer 2027)",
+      "location": "United States - Remote",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-259820?s=gh-internships-2027",
+      "focus": [
+        "Biostatistics / Statistical Programming"
+      ],
+      "score": 95,
+      "reasons": [
+        "Role title matches Biostatistics / Statistical Programming",
+        "Summer target explicitly mentioned",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "summer_confirmed",
+      "fit_tier": "review",
+      "primary_focus": "Biostatistics / Statistical Programming",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-08",
+      "first_seen_at": "2026-12-08T19:49:27+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -129,7 +171,7 @@
       "first_seen": "2026-11-17",
       "first_seen_at": "2026-11-17T22:11:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -172,7 +214,7 @@
       "first_seen": "2026-12-07",
       "first_seen_at": "2026-12-07T07:49:52+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -217,7 +259,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "greenhouse:c3iot:8738918002",
@@ -257,7 +299,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -300,7 +342,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -390,7 +432,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -437,7 +479,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -480,7 +522,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -524,7 +566,54 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
+      "id": "workday:bloomenergy:BloomEnergyCareers:df8d4970853032748c",
+      "company": "bloomenergy",
+      "sector": "Adjacent industries",
+      "stage": "Unclassified",
+      "aggregated": false,
+      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
+      "ats": "workday",
+      "title": "RMCC Data Science Intern",
+      "location": "San Jose, California",
+      "department": "",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362",
+      "focus": [
+        "Statistics / Statistical Methods",
+        "Data Science / ML"
+      ],
+      "score": 95,
+      "reasons": [
+        "Statistical work in description matches Statistics / Statistical Methods, Data Science / ML",
+        "Multiple statistical methods mentioned",
+        "Graduate student eligibility mentioned; verify dates",
+        "Summer dates need confirmation",
+        "Relevant analytical methods or tools mentioned",
+        "Relevant responsibilities found in description; review requirements",
+        "2 statistical method signal(s) in posting"
+      ],
+      "pay": {
+        "hourly_min": 36.0,
+        "hourly_max": 50.0,
+        "basis": "stated_hourly"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Statistics / Statistical Methods",
+      "description_status": "full",
+      "match_source": "Statistical work in description",
+      "method_signal_count": 2,
+      "posted_at": "2026-11-11",
+      "modified_at": "",
+      "first_seen": "2026-11-13",
+      "first_seen_at": "2026-11-13T00:08:58+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -568,7 +657,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -613,7 +702,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -655,7 +744,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -698,7 +787,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -740,7 +829,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -782,7 +871,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -824,7 +913,7 @@
       "first_seen": "2026-11-06",
       "first_seen_at": "2026-11-06T00:06:21+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -866,7 +955,7 @@
       "first_seen": "2026-11-04",
       "first_seen_at": "2026-11-04T21:14:53+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -993,7 +1082,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T23:48:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1036,7 +1125,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1080,7 +1169,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1124,7 +1213,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1211,7 +1300,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T16:29:25+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1254,7 +1343,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1297,7 +1386,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1341,7 +1430,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1385,7 +1474,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1428,7 +1517,7 @@
       "first_seen": "2026-11-17",
       "first_seen_at": "2026-11-17T00:26:27+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1471,7 +1560,7 @@
       "first_seen": "2026-11-10",
       "first_seen_at": "2026-11-10T00:44:08+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1514,50 +1603,7 @@
       "first_seen": "2026-11-11",
       "first_seen_at": "2026-11-11T21:18:23+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 0
-    },
-    {
-      "id": "workday:bloomenergy:BloomEnergyCareers:26d85b4b9c5aa07a29",
-      "company": "bloomenergy",
-      "sector": "Adjacent industries",
-      "stage": "Unclassified",
-      "aggregated": false,
-      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
-      "ats": "workday",
-      "title": "Commercial Business Intelligence Intern",
-      "location": "San Jose, California",
-      "department": "",
-      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Commercial-Business-Intelligence-Intern_JR-25464",
-      "focus": [
-        "Analytics / BI"
-      ],
-      "score": 88,
-      "reasons": [
-        "Role title matches Analytics / BI",
-        "Graduate student eligibility mentioned; verify dates",
-        "Summer dates need confirmation",
-        "Relevant analytical methods or tools mentioned"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "strong",
-      "primary_focus": "Analytics / BI",
-      "description_status": "full",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "2026-11-18",
-      "modified_at": "",
-      "first_seen": "2026-11-18",
-      "first_seen_at": "2026-11-18T23:10:09+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T00:23:26+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1600,7 +1646,7 @@
       "first_seen": "2026-11-28",
       "first_seen_at": "2026-11-28T01:52:43+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1644,7 +1690,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1688,7 +1734,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1727,11 +1773,53 @@
       "match_source": "Role title",
       "method_signal_count": 0,
       "posted_at": "2026-10-19T14:33:24-04:00",
-      "modified_at": "2026-11-10T14:28:45-05:00",
+      "modified_at": "2026-12-08T10:17:19-05:00",
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
+      "id": "community:zapply-2027:36d7d6f8a4cad59952925c5b",
+      "company": "**Allstate**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Supply Management & Data Analytics Intern (Summer 2027)",
+      "location": "USA - IL",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-allstate-allstate-careers-R36103?s=gh-internships-2027",
+      "focus": [
+        "Analytics / BI"
+      ],
+      "score": 83,
+      "reasons": [
+        "Role title matches Analytics / BI",
+        "Summer target explicitly mentioned",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "summer_confirmed",
+      "fit_tier": "review",
+      "primary_focus": "Analytics / BI",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-08",
+      "first_seen_at": "2026-12-08T19:49:27+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1776,6 +1864,48 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
+      "missing_scans": 1
+    },
+    {
+      "id": "community:zapply-2027:d70fb4d662464790c707d03a",
+      "company": "**Amgen**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Grad Intern - siRNA Stability and Data Science (Summer 2027)",
+      "location": "California - Thousand Oaks",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-261404?s=gh-internships-2027",
+      "focus": [
+        "Data Science / ML"
+      ],
+      "score": 83,
+      "reasons": [
+        "Role title matches Data Science / ML",
+        "Summer target explicitly mentioned",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "summer_confirmed",
+      "fit_tier": "review",
+      "primary_focus": "Data Science / ML",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-11-24",
+      "first_seen_at": "2026-11-24T01:01:20+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
       "missing_scans": 0
     },
     {
@@ -1815,7 +1945,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T10:36:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1857,7 +1987,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T07:47:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1899,7 +2029,7 @@
       "first_seen": "2026-11-30",
       "first_seen_at": "2026-11-30T21:14:22+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1941,7 +2071,7 @@
       "first_seen": "2026-11-21",
       "first_seen_at": "2026-11-21T01:22:39+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1983,7 +2113,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T19:13:56+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2028,7 +2158,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:108e262f1488c77ad61ab6a1",
@@ -2067,7 +2197,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T07:47:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2112,7 +2242,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:164b65deaba12dd6d908ad0e",
@@ -2154,7 +2284,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:b9b303d36cd5d1cd8e49770e",
@@ -2193,7 +2323,7 @@
       "first_seen": "2026-12-05",
       "first_seen_at": "2026-12-05T01:54:52+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2235,7 +2365,7 @@
       "first_seen": "2026-12-01",
       "first_seen_at": "2026-12-01T21:32:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2277,7 +2407,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T00:08:58+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2319,7 +2449,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T07:47:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2364,6 +2494,48 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
+      "missing_scans": 1
+    },
+    {
+      "id": "community:zapply-2027:f8b61e032a86e28fcdee15dc",
+      "company": "**Vertex Pharmaceuticals**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Summer 2027 Intern, Epidemiology (Remote)",
+      "location": "Boston, MA",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31418?s=gh-internships-2027",
+      "focus": [
+        "Epidemiology / RWE / HEOR"
+      ],
+      "score": 83,
+      "reasons": [
+        "Role title matches Epidemiology / RWE / HEOR",
+        "Summer target explicitly mentioned",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "summer_confirmed",
+      "fit_tier": "review",
+      "primary_focus": "Epidemiology / RWE / HEOR",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-08",
+      "first_seen_at": "2026-12-08T19:49:27+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
       "missing_scans": 0
     },
     {
@@ -2403,7 +2575,7 @@
       "first_seen": "2026-12-01",
       "first_seen_at": "2026-12-01T10:42:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2448,7 +2620,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:2429fbc72766977226ee3711",
@@ -2487,7 +2659,7 @@
       "first_seen": "2026-12-07",
       "first_seen_at": "2026-12-07T21:43:38+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2698,7 +2870,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2742,7 +2914,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2786,7 +2958,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2830,7 +3002,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2874,7 +3046,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2918,7 +3090,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2962,7 +3134,7 @@
       "first_seen": "2026-11-04",
       "first_seen_at": "2026-11-04T21:14:53+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3006,7 +3178,7 @@
       "first_seen": "2026-11-11",
       "first_seen_at": "2026-11-11T01:27:53+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3050,7 +3222,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T21:48:48+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3094,7 +3266,7 @@
       "first_seen": "2026-12-01",
       "first_seen_at": "2026-12-01T21:32:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3136,7 +3308,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T13:49:17+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3351,7 +3523,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3393,7 +3565,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3435,7 +3607,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3477,7 +3649,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3520,7 +3692,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3691,7 +3863,7 @@
       "first_seen": "2026-11-26",
       "first_seen_at": "2026-11-26T23:43:56+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3733,7 +3905,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3775,7 +3947,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3817,7 +3989,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T21:48:48+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3949,7 +4121,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3991,7 +4163,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4033,7 +4205,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4076,7 +4248,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4602,7 +4774,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4737,6 +4909,48 @@
       "missing_scans": 0
     },
     {
+      "id": "community:zapply-2027:9bfde97dca8e67f777efff4e",
+      "company": "**AMETEK**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Houston AI & Analytics Intern TX 77064",
+      "location": "Houston, US",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/successfactors-ametek-1454377600?s=gh-internships-2027",
+      "focus": [
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Analytics / BI",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-04",
+      "first_seen_at": "2026-12-04T07:47:31+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
       "id": "community:zapply-2027:e8b527f8b22d654a326500ed",
       "company": "**ASML**",
       "sector": "Cross-industry",
@@ -4773,7 +4987,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4815,7 +5029,7 @@
       "first_seen": "2026-11-24",
       "first_seen_at": "2026-11-24T11:06:32+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4857,7 +5071,7 @@
       "first_seen": "2026-12-02",
       "first_seen_at": "2026-12-02T16:59:55+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4899,7 +5113,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4941,7 +5155,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4983,7 +5197,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5025,7 +5239,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T10:36:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5067,7 +5281,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T19:13:56+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5109,7 +5323,49 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T23:48:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
+      "id": "community:zapply-2027:089358a848cc1d9936a3022b",
+      "company": "**Bloom Energy**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Commercial Business Intelligence Intern",
+      "location": "San Jose, California",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25464?s=gh-internships-2027",
+      "focus": [
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Analytics / BI",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-11-18",
+      "first_seen_at": "2026-11-18T23:10:09+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5151,7 +5407,7 @@
       "first_seen": "2026-11-17",
       "first_seen_at": "2026-11-17T22:11:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5193,7 +5449,7 @@
       "first_seen": "2026-12-02",
       "first_seen_at": "2026-12-02T08:48:27+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5235,7 +5491,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T00:02:45+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5277,7 +5533,7 @@
       "first_seen": "2026-12-07",
       "first_seen_at": "2026-12-07T21:43:38+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5320,7 +5576,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T16:44:00+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5363,7 +5619,7 @@
       "first_seen": "2026-12-07",
       "first_seen_at": "2026-12-07T21:43:38+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5405,7 +5661,7 @@
       "first_seen": "2026-12-01",
       "first_seen_at": "2026-12-01T21:32:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5447,7 +5703,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T22:24:49+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5489,7 +5745,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T22:24:49+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5531,7 +5787,50 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T07:47:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
+      "id": "community:zapply-2027:5c1ed9f2200e848885929452",
+      "company": "**Intel**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Data Science and Analytics Graduate Intern New 2027",
+      "location": "US, Oregon, Hillsboro",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027",
+      "focus": [
+        "Data Science / ML",
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Data Science / ML, Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Data Science / ML",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-08",
+      "first_seen_at": "2026-12-08T19:49:27+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5575,7 +5874,7 @@
       "first_seen": "2026-12-02",
       "first_seen_at": "2026-12-02T08:48:27+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5618,7 +5917,7 @@
       "first_seen": "2026-12-01",
       "first_seen_at": "2026-12-01T21:32:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5660,7 +5959,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T07:47:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5703,7 +6002,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T07:47:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5745,7 +6044,7 @@
       "first_seen": "2026-11-30",
       "first_seen_at": "2026-11-30T12:25:18+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5787,7 +6086,50 @@
       "first_seen": "2026-11-26",
       "first_seen_at": "2026-11-26T14:59:25+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
+      "id": "community:zapply-2027:b8cd31c8d692f1b80d30c9b8",
+      "company": "**Lumentum**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Internship - Data Science & Analytics",
+      "location": "USA - CA - San Jose",
+      "department": "",
+      "url": "https://zapply.jobs/l/d/workday-lumentum-lite-20261771?s=gh-internships-2027",
+      "focus": [
+        "Data Science / ML",
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Data Science / ML, Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Data Science / ML",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-11-17",
+      "first_seen_at": "2026-11-17T03:42:15+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5832,7 +6174,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:28a8f4549a1db9e8b997f111",
@@ -5871,7 +6213,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5914,7 +6256,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T00:08:58+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5956,7 +6298,7 @@
       "first_seen": "2026-11-24",
       "first_seen_at": "2026-11-24T01:01:20+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6001,7 +6343,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:9412f17dd21b719ae263d296",
@@ -6040,7 +6382,7 @@
       "first_seen": "2026-11-17",
       "first_seen_at": "2026-11-17T22:11:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6082,7 +6424,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6124,7 +6466,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6169,7 +6511,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:263068cb93d796c6bdad83d1",
@@ -6208,7 +6550,7 @@
       "first_seen": "2026-12-02",
       "first_seen_at": "2026-12-02T16:59:55+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6251,7 +6593,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6293,7 +6635,7 @@
       "first_seen": "2026-12-01",
       "first_seen_at": "2026-12-01T21:32:10+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6338,7 +6680,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:dc65de57bbe823600941e95a",
@@ -6380,7 +6722,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:60cc0035285027d59941a56d",
@@ -6419,7 +6761,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T22:24:49+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6461,7 +6803,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T23:48:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6504,7 +6846,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6547,7 +6889,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6591,7 +6933,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6634,7 +6976,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6677,7 +7019,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6720,7 +7062,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6763,7 +7105,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6806,7 +7148,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6849,7 +7191,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7064,7 +7406,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7107,7 +7449,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7494,7 +7836,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7537,7 +7879,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7580,7 +7922,7 @@
       "first_seen": "2026-11-19",
       "first_seen_at": "2026-11-19T04:15:43+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7624,7 +7966,7 @@
       "first_seen": "2026-11-10",
       "first_seen_at": "2026-11-10T21:28:21+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7667,7 +8009,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T01:32:08+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7708,7 +8050,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7758,6 +8100,48 @@
       "missing_scans": 0
     },
     {
+      "id": "workday:bloomenergy:BloomEnergyCareers:26d85b4b9c5aa07a29",
+      "company": "bloomenergy",
+      "sector": "Adjacent industries",
+      "stage": "Unclassified",
+      "aggregated": false,
+      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
+      "ats": "workday",
+      "title": "Commercial Business Intelligence Intern",
+      "location": "San Jose, California",
+      "department": "",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/Commercial-Business-Intelligence-Intern_JR-25464",
+      "focus": [
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Analytics / BI",
+      "description_status": "summary",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-11-18",
+      "first_seen_at": "2026-11-18T23:10:09+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
       "id": "workday:bloomenergy:BloomEnergyCareers:92697629af8d3f25b5",
       "company": "bloomenergy",
       "sector": "Adjacent industries",
@@ -7793,50 +8177,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T00:08:58+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T00:23:26+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 0
-    },
-    {
-      "id": "workday:bloomenergy:BloomEnergyCareers:df8d4970853032748c",
-      "company": "bloomenergy",
-      "sector": "Adjacent industries",
-      "stage": "Unclassified",
-      "aggregated": false,
-      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
-      "ats": "workday",
-      "title": "RMCC Data Science Intern",
-      "location": "San Jose, California",
-      "department": "",
-      "url": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362",
-      "focus": [
-        "Data Science / ML"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Data Science / ML",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Data Science / ML",
-      "description_status": "summary",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-11-13",
-      "first_seen_at": "2026-11-13T00:08:58+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T00:23:26+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7877,8 +8219,8 @@
       "modified_at": "",
       "first_seen": "2026-12-05",
       "first_seen_at": "2026-12-05T10:54:49+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T00:23:26+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7921,7 +8263,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8349,7 +8691,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8392,7 +8734,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T23:48:36+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8612,7 +8954,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T00:02:45+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8656,7 +8998,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8967,7 +9309,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9364,7 +9706,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9407,7 +9749,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9628,7 +9970,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9672,7 +10014,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9717,7 +10059,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T22:23:55+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9761,7 +10103,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9805,7 +10147,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T01:32:08+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9849,7 +10191,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T09:57:28+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9894,7 +10236,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10032,17 +10374,17 @@
       "missing_scans": 0
     },
     {
-      "id": "workday:bloomenergy:BloomEnergyCareers:5763216c781fccab22",
+      "id": "workday:bloomenergy:BloomEnergyCareers:827be5dc503605e2ac",
       "company": "bloomenergy",
       "sector": "Adjacent industries",
       "stage": "Unclassified",
       "aggregated": false,
       "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
       "ats": "workday",
-      "title": "Controls Engineering Intern",
+      "title": "AI Solutions Engineer Intern",
       "location": "San Jose, California",
       "department": "",
-      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361",
       "focus": [
         "Applied Research / Modeling"
       ],
@@ -10055,7 +10397,7 @@
         "Relevant responsibilities found in description; review requirements"
       ],
       "pay": {
-        "hourly_min": 50.0,
+        "hourly_min": 36.0,
         "hourly_max": 50.0,
         "basis": "stated_hourly"
       },
@@ -10065,15 +10407,15 @@
       "description_status": "full",
       "match_source": "Analytical responsibilities in description",
       "method_signal_count": 0,
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-11-11",
       "modified_at": "",
-      "first_seen": "2026-12-05",
-      "first_seen_at": "2026-12-05T10:54:49+00:00",
-      "last_seen": "2026-12-06",
-      "last_seen_at": "2026-12-06T01:10:23+00:00",
+      "first_seen": "2026-11-13",
+      "first_seen_at": "2026-11-13T00:08:58+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 1
+      "missing_scans": 0
     },
     {
       "id": "workday:geaerospace:ge_externalsite:993824411d652c43c2",
@@ -10467,7 +10809,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T02:40:17+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10511,7 +10853,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T23:41:11+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10556,7 +10898,7 @@
       "first_seen": "2026-12-05",
       "first_seen_at": "2026-12-05T01:54:52+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10641,7 +10983,7 @@
       "first_seen": "2026-11-30",
       "first_seen_at": "2026-11-30T21:14:22+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10814,7 +11156,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10857,7 +11199,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10900,7 +11242,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10943,7 +11285,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10988,7 +11330,7 @@
       "last_seen_at": "2026-12-08T07:45:23+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "ashby:gen-digital:ec9dc7d0-9ed2-4421-ad61-158462f59e27",
@@ -11027,7 +11369,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11544,7 +11886,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T21:34:16+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11846,7 +12188,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T00:02:45+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11889,7 +12231,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11932,7 +12274,7 @@
       "first_seen": "2026-11-16",
       "first_seen_at": "2026-11-16T16:29:54+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11976,7 +12318,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12018,7 +12360,7 @@
       "first_seen": "2026-11-03",
       "first_seen_at": "2026-11-03T17:43:31+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12061,7 +12403,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T21:34:16+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12104,7 +12446,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T22:23:55+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12147,7 +12489,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12190,7 +12532,7 @@
       "first_seen": "2026-11-12",
       "first_seen_at": "2026-11-12T03:27:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12234,7 +12576,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12277,7 +12619,7 @@
       "first_seen": "2026-11-12",
       "first_seen_at": "2026-11-12T03:27:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12320,7 +12662,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12584,49 +12926,6 @@
       "missing_scans": 0
     },
     {
-      "id": "workday:bloomenergy:BloomEnergyCareers:e195bbcb4dc5f46e77",
-      "company": "bloomenergy",
-      "sector": "Adjacent industries",
-      "stage": "Unclassified",
-      "aggregated": false,
-      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
-      "ats": "workday",
-      "title": "Service Operations Intern",
-      "location": "San Jose, California",
-      "department": "",
-      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Service-Operations-Intern_JR-25368",
-      "focus": [
-        "Applied Research / Modeling"
-      ],
-      "score": 69,
-      "reasons": [
-        "Analytical responsibilities in description matches Applied Research / Modeling",
-        "Summer dates need confirmation",
-        "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Applied Research / Modeling",
-      "description_status": "full",
-      "match_source": "Analytical responsibilities in description",
-      "method_signal_count": 0,
-      "posted_at": "2026-11-11",
-      "modified_at": "",
-      "first_seen": "2026-11-13",
-      "first_seen_at": "2026-11-13T00:08:58+00:00",
-      "last_seen": "2026-12-06",
-      "last_seen_at": "2026-12-06T01:10:23+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
-    },
-    {
       "id": "greenhouse:cellsignalingtechnology79:4731459006",
       "company": "cellsignalingtechnology79",
       "sector": "Potential AI / data / technology",
@@ -12749,7 +13048,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13221,7 +13520,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13308,7 +13607,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13350,7 +13649,7 @@
       "first_seen": "2026-12-07",
       "first_seen_at": "2026-12-07T21:43:38+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13392,7 +13691,7 @@
       "first_seen": "2026-12-07",
       "first_seen_at": "2026-12-07T22:11:45+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13433,7 +13732,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T02:59:58+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13474,8 +13773,8 @@
       "modified_at": "",
       "first_seen": "2026-12-05",
       "first_seen_at": "2026-12-05T10:54:49+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T00:23:26+00:00",
+      "last_seen": "2026-12-08",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13604,7 +13903,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13647,7 +13946,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-08",
-      "last_seen_at": "2026-12-08T07:45:23+00:00",
+      "last_seen_at": "2026-12-08T19:49:27+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -15708,48 +16007,6 @@
       "last_seen_at": "2026-12-04T09:57:28+00:00",
       "status": "closed",
       "closed_at": "2026-12-04",
-      "missing_scans": 2
-    },
-    {
-      "id": "community:zapply-2027:d70fb4d662464790c707d03a",
-      "company": "**Amgen**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Grad Intern - siRNA Stability and Data Science (Summer 2027)",
-      "location": "California - Thousand Oaks",
-      "department": "",
-      "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-261404?s=gh-internships-2027",
-      "focus": [
-        "Data Science / ML"
-      ],
-      "score": 83,
-      "reasons": [
-        "Role title matches Data Science / ML",
-        "Summer target explicitly mentioned",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "summer_confirmed",
-      "fit_tier": "review",
-      "primary_focus": "Data Science / ML",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-11-24",
-      "first_seen_at": "2026-11-24T01:01:20+00:00",
-      "last_seen": "2026-12-06",
-      "last_seen_at": "2026-12-06T08:57:54+00:00",
-      "status": "closed",
-      "closed_at": "2026-12-06",
       "missing_scans": 2
     },
     {
@@ -20921,48 +21178,6 @@
       "missing_scans": 2
     },
     {
-      "id": "community:zapply-2027:9bfde97dca8e67f777efff4e",
-      "company": "**AMETEK**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Houston AI & Analytics Intern TX 77064",
-      "location": "Houston, US",
-      "department": "",
-      "url": "https://zapply.jobs/l/d/successfactors-ametek-1454377600?s=gh-internships-2027",
-      "focus": [
-        "Analytics / BI"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Analytics / BI",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Analytics / BI",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-04",
-      "first_seen_at": "2026-12-04T07:47:31+00:00",
-      "last_seen": "2026-12-04",
-      "last_seen_at": "2026-12-04T19:13:56+00:00",
-      "status": "closed",
-      "closed_at": "2026-12-05",
-      "missing_scans": 2
-    },
-    {
       "id": "community:zapply-2027:54f915d19954c650131b23cf",
       "company": "**ASM**",
       "sector": "Cross-industry",
@@ -21847,48 +22062,6 @@
       "last_seen_at": "2026-12-03T11:19:05+00:00",
       "status": "closed",
       "closed_at": "2026-12-04",
-      "missing_scans": 2
-    },
-    {
-      "id": "community:zapply-2027:089358a848cc1d9936a3022b",
-      "company": "**Bloom Energy**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Commercial Business Intelligence Intern",
-      "location": "San Jose, California",
-      "department": "",
-      "url": "https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25464?s=gh-internships-2027",
-      "focus": [
-        "Analytics / BI"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Analytics / BI",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Analytics / BI",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-11-18",
-      "first_seen_at": "2026-11-18T23:10:09+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T21:43:38+00:00",
-      "status": "closed",
-      "closed_at": "2026-12-08",
       "missing_scans": 2
     },
     {
@@ -24750,49 +24923,6 @@
       "last_seen_at": "2026-12-02T08:48:27+00:00",
       "status": "closed",
       "closed_at": "2026-12-03",
-      "missing_scans": 2
-    },
-    {
-      "id": "community:zapply-2027:b8cd31c8d692f1b80d30c9b8",
-      "company": "**Lumentum**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Internship - Data Science & Analytics",
-      "location": "USA - CA - San Jose",
-      "department": "",
-      "url": "https://zapply.jobs/l/d/workday-lumentum-lite-20261771?s=gh-internships-2027",
-      "focus": [
-        "Data Science / ML",
-        "Analytics / BI"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Data Science / ML, Analytics / BI",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Data Science / ML",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-11-17",
-      "first_seen_at": "2026-11-17T03:42:15+00:00",
-      "last_seen": "2026-12-07",
-      "last_seen_at": "2026-12-07T22:11:45+00:00",
-      "status": "closed",
-      "closed_at": "2026-12-08",
       "missing_scans": 2
     },
     {
@@ -28580,6 +28710,50 @@
       "missing_scans": 2
     },
     {
+      "id": "workday:bloomenergy:BloomEnergyCareers:5763216c781fccab22",
+      "company": "bloomenergy",
+      "sector": "Adjacent industries",
+      "stage": "Unclassified",
+      "aggregated": false,
+      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
+      "ats": "workday",
+      "title": "Controls Engineering Intern",
+      "location": "San Jose, California",
+      "department": "",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
+      "focus": [
+        "Applied Research / Modeling"
+      ],
+      "score": 75,
+      "reasons": [
+        "Analytical responsibilities in description matches Applied Research / Modeling",
+        "Graduate student eligibility mentioned; verify dates",
+        "Summer dates need confirmation",
+        "Relevant analytical methods or tools mentioned",
+        "Relevant responsibilities found in description; review requirements"
+      ],
+      "pay": {
+        "hourly_min": 50.0,
+        "hourly_max": 50.0,
+        "basis": "stated_hourly"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Applied Research / Modeling",
+      "description_status": "full",
+      "match_source": "Analytical responsibilities in description",
+      "method_signal_count": 0,
+      "posted_at": "2026-12-04",
+      "modified_at": "",
+      "first_seen": "2026-12-05",
+      "first_seen_at": "2026-12-05T10:54:49+00:00",
+      "last_seen": "2026-12-06",
+      "last_seen_at": "2026-12-06T01:10:23+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08",
+      "missing_scans": 2
+    },
+    {
       "id": "workday:bloomenergy:BloomEnergyCareers:71a2c3641930774f20",
       "company": "bloomenergy",
       "sector": "Adjacent industries",
@@ -28617,50 +28791,6 @@
       "modified_at": "",
       "first_seen": "2026-12-05",
       "first_seen_at": "2026-12-05T10:54:49+00:00",
-      "last_seen": "2026-12-05",
-      "last_seen_at": "2026-12-05T10:54:49+00:00",
-      "status": "closed",
-      "closed_at": "2026-12-07",
-      "missing_scans": 2
-    },
-    {
-      "id": "workday:bloomenergy:BloomEnergyCareers:827be5dc503605e2ac",
-      "company": "bloomenergy",
-      "sector": "Adjacent industries",
-      "stage": "Unclassified",
-      "aggregated": false,
-      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
-      "ats": "workday",
-      "title": "AI Solutions Engineer Intern",
-      "location": "San Jose, California",
-      "department": "",
-      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361",
-      "focus": [
-        "Applied Research / Modeling"
-      ],
-      "score": 75,
-      "reasons": [
-        "Analytical responsibilities in description matches Applied Research / Modeling",
-        "Graduate student eligibility mentioned; verify dates",
-        "Summer dates need confirmation",
-        "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
-      ],
-      "pay": {
-        "hourly_min": 36.0,
-        "hourly_max": 50.0,
-        "basis": "stated_hourly"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Applied Research / Modeling",
-      "description_status": "full",
-      "match_source": "Analytical responsibilities in description",
-      "method_signal_count": 0,
-      "posted_at": "2026-11-11",
-      "modified_at": "",
-      "first_seen": "2026-11-13",
-      "first_seen_at": "2026-11-13T00:08:58+00:00",
       "last_seen": "2026-12-05",
       "last_seen_at": "2026-12-05T10:54:49+00:00",
       "status": "closed",
@@ -30586,6 +30716,49 @@
       "last_seen_at": "2026-11-30T02:45:33+00:00",
       "status": "closed",
       "closed_at": "2026-12-01",
+      "missing_scans": 2
+    },
+    {
+      "id": "workday:bloomenergy:BloomEnergyCareers:e195bbcb4dc5f46e77",
+      "company": "bloomenergy",
+      "sector": "Adjacent industries",
+      "stage": "Unclassified",
+      "aggregated": false,
+      "source": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
+      "ats": "workday",
+      "title": "Service Operations Intern",
+      "location": "San Jose, California",
+      "department": "",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Service-Operations-Intern_JR-25368",
+      "focus": [
+        "Applied Research / Modeling"
+      ],
+      "score": 69,
+      "reasons": [
+        "Analytical responsibilities in description matches Applied Research / Modeling",
+        "Summer dates need confirmation",
+        "Relevant analytical methods or tools mentioned",
+        "Relevant responsibilities found in description; review requirements"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Applied Research / Modeling",
+      "description_status": "full",
+      "match_source": "Analytical responsibilities in description",
+      "method_signal_count": 0,
+      "posted_at": "2026-11-11",
+      "modified_at": "",
+      "first_seen": "2026-11-13",
+      "first_seen_at": "2026-11-13T00:08:58+00:00",
+      "last_seen": "2026-12-06",
+      "last_seen_at": "2026-12-06T01:10:23+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-08",
       "missing_scans": 2
     },
     {
@@ -33790,20 +33963,20 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Recursion",
-      "id": "recursion",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 22,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
       "company": "Freenome",
       "id": "freenome",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 24,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Recursion",
+      "id": "recursion",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 23,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -33817,47 +33990,20 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Beam Therapeutics",
-      "id": "beam",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 33,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "Nabla",
-      "id": "nabla",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 9,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "ClinChoice",
-      "id": "clinchoice",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 65,
-      "matches": 0,
-      "stage": "Established / other"
-    },
-    {
-      "company": "CareDx",
-      "id": "care-dx",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 52,
-      "matches": 0,
-      "stage": "Established / other"
-    },
-    {
       "company": "Altos Labs",
       "id": "altos",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 16,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Beam Therapeutics",
+      "id": "beam",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 36,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -33871,11 +34017,29 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Summit Therapeutics",
-      "id": "summit",
+      "company": "ClinChoice",
+      "id": "clinchoice",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 64,
+      "scanned": 66,
+      "matches": 0,
+      "stage": "Established / other"
+    },
+    {
+      "company": "Nabla",
+      "id": "nabla",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "CareDx",
+      "id": "care-dx",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 53,
       "matches": 0,
       "stage": "Established / other"
     },
@@ -33889,15 +34053,6 @@
       "stage": "Established / other"
     },
     {
-      "company": "Elicit",
-      "id": "elicit",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 13,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
       "company": "Candid Health",
       "id": "candid",
       "ats": "ashby",
@@ -33907,13 +34062,13 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Vanta",
-      "id": "vanta",
-      "ats": "ashby",
+      "company": "Summit Therapeutics",
+      "id": "summit",
+      "ats": "greenhouse",
       "status": "ok",
-      "scanned": 50,
+      "scanned": 64,
       "matches": 0,
-      "stage": "Startup / growth"
+      "stage": "Established / other"
     },
     {
       "company": "Ambience Healthcare",
@@ -33941,22 +34096,31 @@
       "message": "HTTP Error 404: Not Found"
     },
     {
+      "company": "Vanta",
+      "id": "vanta",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 48,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Elicit",
+      "id": "elicit",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
       "company": "Axsome Therapeutics",
       "id": "axsome",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 154,
+      "scanned": 153,
       "matches": 0,
       "stage": "Established / other"
-    },
-    {
-      "company": "Perplexity",
-      "id": "perplexity",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 145,
-      "matches": 0,
-      "stage": "Startup / growth"
     },
     {
       "company": "Character.AI",
@@ -33968,12 +34132,12 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Ramp",
-      "id": "ramp",
-      "ats": "ashby",
+      "company": "Affirm",
+      "id": "affirm",
+      "ats": "greenhouse",
       "status": "ok",
-      "scanned": 185,
-      "matches": 2,
+      "scanned": 227,
+      "matches": 0,
       "stage": "Startup / growth"
     },
     {
@@ -33988,8 +34152,17 @@
       "id": "figma",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 137,
-      "matches": 1,
+      "scanned": 139,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Perplexity",
+      "id": "perplexity",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 145,
+      "matches": 0,
       "stage": "Startup / growth"
     },
     {
@@ -33997,36 +34170,9 @@
       "id": "scaleai",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 159,
+      "scanned": 160,
       "matches": 2,
       "stage": "Startup / growth"
-    },
-    {
-      "company": "Affirm",
-      "id": "affirm",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 228,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "Coinbase",
-      "id": "coinbase",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 253,
-      "matches": 10,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "avelios-medical",
-      "id": "directory:ashby:avelios-medical",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 49,
-      "matches": 2,
-      "stage": "Unclassified"
     },
     {
       "company": "Zapply 2027 broad internship feed",
@@ -34034,8 +34180,26 @@
       "ats": "github_markdown",
       "status": "ok",
       "scanned": 600,
-      "matches": 64,
+      "matches": 60,
       "stage": "Mixed"
+    },
+    {
+      "company": "Databricks",
+      "id": "databricks",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 823,
+      "matches": 5,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Coinbase",
+      "id": "coinbase",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 257,
+      "matches": 10,
+      "stage": "Startup / growth"
     },
     {
       "company": "BioMed Realty",
@@ -34047,31 +34211,31 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Cohere",
-      "id": "cohere",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 111,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "tpgcareers",
-      "id": "directory:greenhouse:tpgcareers",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 10,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
       "company": "Stripe",
       "id": "stripe",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 741,
+      "scanned": 736,
       "matches": 4,
       "stage": "Startup / growth"
+    },
+    {
+      "company": "Ramp",
+      "id": "ramp",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 184,
+      "matches": 2,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "avelios-medical",
+      "id": "directory:ashby:avelios-medical",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 49,
+      "matches": 2,
+      "stage": "Unclassified"
     },
     {
       "company": "C3 AI Ascend Internship Program: Summer 2026",
@@ -34087,17 +34251,26 @@
       "id": "directory:greenhouse:tactilemedical",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 67,
+      "scanned": 68,
       "matches": 6,
       "stage": "Unclassified"
     },
     {
-      "company": "Forma.ai - India Campus",
-      "id": "directory:greenhouse:formaaiinc3",
+      "company": "tpgcareers",
+      "id": "directory:greenhouse:tpgcareers",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 2,
-      "matches": 2,
+      "scanned": 10,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Toyota Research Institute",
+      "id": "directory:lever:tri",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 54,
+      "matches": 28,
       "stage": "Unclassified"
     },
     {
@@ -34110,13 +34283,13 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Databricks",
-      "id": "databricks",
+      "company": "Forma.ai - India Campus",
+      "id": "directory:greenhouse:formaaiinc3",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 837,
-      "matches": 5,
-      "stage": "Startup / growth"
+      "scanned": 2,
+      "matches": 2,
+      "stage": "Unclassified"
     },
     {
       "company": "Hive Financial Systems",
@@ -34132,52 +34305,16 @@
       "id": "directory:greenhouse:quberesearchandtechnologies",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 212,
+      "scanned": 213,
       "matches": 4,
       "stage": "Unclassified"
     },
     {
-      "company": "Dedale Intelligence",
-      "id": "directory:ashby:dedale-intelligence",
+      "company": "Cohere",
+      "id": "cohere",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 30,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Toyota Research Institute",
-      "id": "directory:lever:tri",
-      "ats": "lever",
-      "status": "ok",
-      "scanned": 54,
-      "matches": 28,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Shift Technology",
-      "id": "directory:greenhouse:shifttechnology",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 14,
-      "matches": 2,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "queracomputinginc",
-      "id": "directory:greenhouse:queracomputinginc",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 85,
-      "matches": 4,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Anthropic",
-      "id": "anthropic",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 679,
+      "scanned": 110,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -34186,7 +34323,16 @@
       "id": "directory:ashby:gen-digital",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 88,
+      "scanned": 87,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Dedale Intelligence",
+      "id": "directory:ashby:dedale-intelligence",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 30,
       "matches": 1,
       "stage": "Unclassified"
     },
@@ -34200,15 +34346,6 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Power Digital",
-      "id": "directory:greenhouse:powerdigitalmarketing",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 189,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
       "company": "Simbe Robotics",
       "id": "directory:lever:simberobotics",
       "ats": "lever",
@@ -34218,12 +34355,30 @@
       "stage": "Unclassified"
     },
     {
-      "company": "telus-digital",
-      "id": "directory:ashby:telus-digital",
-      "ats": "ashby",
+      "company": "Shift Technology",
+      "id": "directory:greenhouse:shifttechnology",
+      "ats": "greenhouse",
       "status": "ok",
-      "scanned": 48,
+      "scanned": 14,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Amar Bank",
+      "id": "directory:lever:amarbank",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 53,
       "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "queracomputinginc",
+      "id": "directory:greenhouse:queracomputinginc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 85,
+      "matches": 4,
       "stage": "Unclassified"
     },
     {
@@ -34236,12 +34391,30 @@
       "stage": "Unclassified"
     },
     {
-      "company": "rivianvw.tech",
-      "id": "directory:ashby:rivianvw.tech",
+      "company": "Anthropic",
+      "id": "anthropic",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 674,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Hadrian Automation",
+      "id": "directory:ashby:hadrian-automation",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 168,
-      "matches": 4,
+      "scanned": 200,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Power Digital",
+      "id": "directory:greenhouse:powerdigitalmarketing",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 189,
+      "matches": 1,
       "stage": "Unclassified"
     },
     {
@@ -34250,6 +34423,15 @@
       "ats": "ashby",
       "status": "ok",
       "scanned": 4,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "telus-digital",
+      "id": "directory:ashby:telus-digital",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 46,
       "matches": 1,
       "stage": "Unclassified"
     },
@@ -34263,15 +34445,6 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Epic Games",
-      "id": "directory:greenhouse:epicgames",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 117,
-      "matches": 3,
-      "stage": "Unclassified"
-    },
-    {
       "company": "Jomboy Media",
       "id": "directory:greenhouse:jomboymedia",
       "ats": "greenhouse",
@@ -34281,12 +34454,21 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Hadrian Automation",
-      "id": "directory:ashby:hadrian-automation",
+      "company": "Epic Games",
+      "id": "directory:greenhouse:epicgames",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 113,
+      "matches": 3,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "rivianvw.tech",
+      "id": "directory:ashby:rivianvw.tech",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 200,
-      "matches": 2,
+      "scanned": 167,
+      "matches": 4,
       "stage": "Unclassified"
     },
     {
@@ -34301,7 +34483,7 @@
       "id": "directory:lever:efficioconsulting",
       "ats": "lever",
       "status": "ok",
-      "scanned": 35,
+      "scanned": 34,
       "matches": 1,
       "stage": "Unclassified"
     },
@@ -34310,16 +34492,9 @@
       "id": "directory:greenhouse:andurilindustries",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 2605,
+      "scanned": 2618,
       "matches": 13,
       "stage": "Unclassified"
-    },
-    {
-      "company": "bloomenergy",
-      "id": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
-      "ats": "workday",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "company": "iheartmedia",
@@ -34336,15 +34511,6 @@
       "message": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Amar Bank",
-      "id": "directory:lever:amarbank",
-      "ats": "lever",
-      "status": "ok",
-      "scanned": 54,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
       "company": "Eli Lilly",
       "id": "lilly",
       "ats": "workday",
@@ -34355,15 +34521,22 @@
       "company": "highmarkhealth",
       "id": "directory:workday:highmarkhealth.wd1.myworkdayjobs.com:highmark",
       "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "bloomenergy",
+      "id": "directory:workday:bloomenergy.wd1.myworkdayjobs.com:BloomEnergyCareers",
+      "ats": "workday",
       "status": "ok",
       "scanned": 40,
-      "matches": 3,
+      "matches": 6,
       "stage": "Unclassified"
     }
   ],
   "counts": {
-    "open": 317,
-    "closed": 474,
+    "open": 324,
+    "closed": 471,
     "sources_scanned": 60,
     "sources_failed": 8,
     "sources_scheduled": 68,
