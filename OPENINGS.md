@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**330 currently tracked openings** · Last scan: 2026-12-14 04:35 UTC
+**327 currently tracked openings** · Last scan: 2026-12-14 07:41 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,12 +8,13 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 206** · **Date unavailable: 124**
+**With employer dates: 206** · **Date unavailable: 121**
 
-## Posted 1–7 calendar days ago (18)
+## Posted 1–7 calendar days ago (19)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 22:35 UTC | Vital Lyfe | [Membrane Science Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) | Applied Research / Modeling | Los Angeles - Greater Area | $30–$33/hr | 2026-12-14 07:41 UTC | Analytical responsibilities in description · Review |
 | 2026-12-11 10:14 UTC | Harmattan AI | [Computer Vision Intern - Monocular Depth Estimation](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284) | Applied Research / Modeling | Paris | Not disclosed | 2026-12-12 10:58 UTC | Analytical responsibilities in description · Review |
 | 2026-12-10 22:08 UTC | Basecamp Research | [AI for Biology Fellowship Program](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f) | Applied Research / Modeling | Boston | Not disclosed | 2026-12-11 20:42 UTC | Analytical responsibilities in description · Review |
 | 2026-12-10 22:08 UTC | Basecamp Research | [AI for Biology Fellowship Program](https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2) | Applied Research / Modeling | London | Not disclosed | 2026-12-11 20:42 UTC | Analytical responsibilities in description · Review |
@@ -33,7 +34,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-12-07 18:06 UTC | Samsung Research America Internship | [2027 Spring/Summer Intern, Memory and Personalization](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) | Applied Research / Modeling | 665 Clyde Avenue, Mountain View,  CA, USA | Not disclosed | 2026-12-08 20:15 UTC | Analytical responsibilities in description · Review |
 | 2026-12-07 16:42 UTC | iCapital | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | Analytics / BI | New York, New York, United States | $55/hr | 2026-12-08 20:15 UTC | Role title |
 
-## Posted 8–30 days ago (65)
+## Posted 8–30 days ago (64)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -64,7 +65,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-11-27 10:15 UTC | isaraerospace | [Intern/Working Student Flight Safety (f/m/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5045068101) | Applied Research / Modeling | Parsdorf, Bavaria, Germany | Not disclosed | 2026-11-29 00:27 UTC | Analytical responsibilities in description · Review |
 | 2026-11-26 17:08 UTC | Alpha Financial Markets Consulting - Early Careers | [Intern Consultant - Geneva](https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8963622002) | Applied Research / Modeling | Geneva | Not disclosed | 2026-11-27 18:51 UTC | Analytical responsibilities in description · Review |
 | 2026-11-25 23:38 UTC | queracomputinginc | [Internship – Data Management](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) | Applied Research / Modeling | Boston, MA, USA | Not disclosed | 2026-11-25 23:41 UTC | Analytical responsibilities in description · Review |
-| 2026-11-25 23:10 UTC | Zynga Early Careers | [Product Management Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004) | Applied Research / Modeling | Toronto, Canada | $36/hr | 2026-12-03 11:19 UTC | Analytical responsibilities in description · Review |
 | 2026-11-25 22:25 UTC | Zynga Early Careers | [Yield Analyst Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004) | Applied Research / Modeling | San Mateo, CA | $40/hr | 2026-12-03 11:19 UTC | Analytical responsibilities in description · Review |
 | 2026-11-25 22:16 UTC | Zynga Early Careers | [Ad Research & Measurement Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004) | Applied Research / Modeling | San Mateo, CA | $38/hr | 2026-12-03 11:19 UTC | Analytical responsibilities in description · Review |
 | 2026-11-25 17:14 UTC | Peec AI | [Visiting Analytics Engineer](https://jobs.ashbyhq.com/peec/69de4fe6-b416-4a78-9310-252d1adbe141) | Analytics / BI | Berlin | Not disclosed | 2026-11-26 23:43 UTC | Role title |
@@ -231,7 +231,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://job-boards.greenhouse.io/lgairesearch/jobs/4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (124)
+## Employer posting date unavailable — newest detected first (121)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -285,7 +285,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | bloomenergy | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) | Data Science / ML | San Jose, California | Not disclosed | 2026-12-05 10:54 UTC | Role title · Review |
 | Not provided | bloomenergy | [Structural Analysis (FEA) Intern, Modeling](https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463) | Applied Research / Modeling | San Jose, California | Not disclosed | 2026-12-05 10:54 UTC | Role title · Review |
 | Not provided | **Parsons** | [Data Science Intern (Summer 2027)](https://zapply.jobs/l/d/workday-parsons-search-R189304?s=gh-internships-2027) | Data Science / ML | AL, Huntsville, R189304 | Not disclosed | 2026-12-05 01:54 UTC | Role title · Review |
-| Not provided | **Bloom Energy** | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25614?s=gh-internships-2027) | Data Science / ML | San Jose, California | Not disclosed | 2026-12-04 23:48 UTC | Role title · Review |
 | Not provided | **Xometry** | [Marketing Analytics Intern](https://zapply.jobs/l/d/greenhouse-xometry-5317432007?s=gh-internships-2027) | Analytics / BI | North Bethesda, MD | Not disclosed | 2026-12-04 23:48 UTC | Role title · Review |
 | Not provided | **JLL** | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549413?s=gh-internships-2027) | Analytics / BI | Atlanta, GA | Not disclosed | 2026-12-04 19:13 UTC | Role title · Review |
 | Not provided | **Baxter International** | [Associate Data Scientist Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560?s=gh-internships-2027) | Data Science / ML | Skaneateles, NY | Not disclosed | 2026-12-04 19:13 UTC | Role title · Review |
@@ -301,13 +300,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Applied Research / Modeling | Cambridge, MA | $63/hr | 2026-12-03 18:54 UTC | Analytical responsibilities in description · Review |
 | Not provided | **Moog** | [Intern, IT Computer Science - Data Analytics](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-internships-2027) | Analytics / BI | Buffalo, NY | Not disclosed | 2026-12-03 11:19 UTC | Role title · Review |
 | Not provided | **Rivian and Volkswagen Group Technologies** | [Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://zapply.jobs/l/d/ashby-rivianvw.tech-bd4056f5-e391-4d27-9314-70122a4fa34c?s=gh-internships-2027) | Analytics / BI | Palo Alto, California | Not disclosed | 2026-12-03 11:19 UTC | Role title · Review |
+| Not provided | **Avis Budget Group** | [Accelerate - Data Analytics Intern Summer 2027](https://zapply.jobs/l/d/workday-avisbudget-abg-careers-R0190389?s=gh-internships-2027) | Analytics / BI | 379 Interpace Pkwy, Parsippany,... | Not disclosed | 2026-12-02 16:59 UTC | Role title · Review |
 | Not provided | **AbbVie** | [2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications](https://zapply.jobs/l/d/sr-AbbVie-3743990017189496?s=gh-internships-2027) | Data Science / ML | North Chicago, IL | Not disclosed | 2026-12-02 16:59 UTC | Role title · Review |
 | Not provided | **Red Bull** | [2027 Internship, Spring - Data Analytics & CRM](https://zapply.jobs/l/d/sr-RedBull-744000164823832?s=gh-internships-2027) | Analytics / BI | Harrison, NJ | Not disclosed | 2026-12-02 16:59 UTC | Role title · Review |
 | Not provided | **Bose** | [Supply Chain & Data Analytics - Analyst Co-op](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29368?s=gh-internships-2027) | Analytics / BI | US, GA - Atlanta | Not disclosed | 2026-12-02 08:48 UTC | Role title · Review |
-| Not provided | **Intuitive** | [Data Science & Analytics Engineering Intern](https://zapply.jobs/l/d/sr-Intuitive-744000164668224?s=gh-internships-2027) | Data Science / ML | Sunnyvale, CA | Not disclosed | 2026-12-02 08:48 UTC | Role title · Review |
 | Not provided | **Tencent** | [Data Science Intern](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108213?s=gh-internships-2027) | Data Science / ML | California-Palo Alto | Not disclosed | 2026-12-02 08:48 UTC | Role title · Review |
-| Not provided | **CVS Health** | [Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1110959?s=gh-internships-2027) | Analytics / BI | IL - Northbrook | Not disclosed | 2026-12-01 21:32 UTC | Role title · Review |
-| Not provided | **Intuitive** | [Product Analytics & Data Science Intern](https://zapply.jobs/l/d/sr-Intuitive-744000164650119?s=gh-internships-2027) | Data Science / ML | Sunnyvale, CA | Not disclosed | 2026-12-01 21:32 UTC | Role title · Review |
 | Not provided | **Cigna** | [Business Analytics Intern](https://zapply.jobs/l/d/workday-cigna-cignacareers-26012472?s=gh-internships-2027) | Analytics / BI | Bloomfield, CT | Not disclosed | 2026-11-23 21:13 UTC | Role title · Review |
 | Not provided | Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) | Applied Research / Modeling | Devens, MA | $25–$38/hr | 2026-11-21 01:22 UTC | Analytical responsibilities in description · Review |
 | Not provided | Amar Bank | [MSME Business Analyst Intern](https://jobs.lever.co/amarbank/3fc8dd54-3af0-4b27-a7b4-e7762bf1c9af) | Strategy / Consulting | Jakarta | Not disclosed | 2026-11-20 02:59 UTC | Role title |
