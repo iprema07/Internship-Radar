@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**327 currently tracked openings** · Last scan: 2026-12-14 07:41 UTC
+**338 currently tracked openings** · Last scan: 2026-12-14 21:33 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 206** · **Date unavailable: 121**
+**With employer dates: 206** · **Date unavailable: 132**
 
 ## Posted 1–7 calendar days ago (19)
 
@@ -231,10 +231,17 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://job-boards.greenhouse.io/lgairesearch/jobs/4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (121)
+## Employer posting date unavailable — newest detected first (132)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Booz Allen Hamilton** | [University, 2027 Summer Games Data Scientist Intern - Atlanta, GA](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248140?s=gh-internships-2027) | Data Science / ML | Atlanta, GA | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
+| Not provided | **CIBC** | [2027 Summer Intern Data Science and Reporting](https://zapply.jobs/l/d/workday-cibc-search-2620124?s=gh-internships-2027) | Data Science / ML | Chicago, IL | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
+| Not provided | **Genentech** | [2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130852?s=gh-internships-2027) | Data Science / ML | South San Francisco | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
+| Not provided | **Baxter International** | [Intern - Commercial Analytics](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214598?s=gh-internships-2027) | Analytics / BI | Deerfield, Illinois | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
+| Not provided | **Calico Labs** | [Intern, Machine Learning for Molecule Design (MS or PhD)](https://zapply.jobs/l/d/greenhouse-calicolabs-8967962002?s=gh-internships-2027) | Data Science / ML | South San Francisco, CA | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
+| Not provided | **Mistral AI** | [Applied Scientist (Internship)](https://zapply.jobs/l/d/ashby-mistral.ai-5aad1970-d552-4de6-a677-4ecee946508e?s=gh-internships-2027) | Data Science / ML | San Francisco | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
+| Not provided | **NREL** | [Graduate Intern (Summer) Agrivoltaics Modeling](https://zapply.jobs/l/d/workday-nrel-nlr-R14692?s=gh-internships-2027) | Applied Research / Modeling | Golden, CO | Not disclosed | 2026-12-14 21:33 UTC | Role title · Review |
 | Not provided | **APEX Analytix** | [Data Science Intern (Summer 2027)](https://zapply.jobs/l/d/rippling-apexanalytix-careers-0cfde729-9d23-4186-91a7-464a4b87af53?s=gh-internships-2027) | Data Science / ML | Greensboro, NC | Not disclosed | 2026-12-14 04:35 UTC | Role title · Review |
 | Not provided | **APEX Analytix** | [Data Analyst Intern (Summer 2027)](https://zapply.jobs/l/d/rippling-apexanalytix-careers-e275fd70-45a3-4a64-8688-cace8a3f87ef?s=gh-internships-2027) | Analytics / BI | Greensboro, NC | Not disclosed | 2026-12-14 04:35 UTC | Role title · Review |
 | Not provided | **RAVE Aerospace** | [Intern - Engineering Analytics](https://zapply.jobs/l/d/workable-raveaerospace-181611F66A?s=gh-internships-2027) | Analytics / BI | Brea, California | Not disclosed | 2026-12-14 04:35 UTC | Role title · Review |
@@ -285,6 +292,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | bloomenergy | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) | Data Science / ML | San Jose, California | Not disclosed | 2026-12-05 10:54 UTC | Role title · Review |
 | Not provided | bloomenergy | [Structural Analysis (FEA) Intern, Modeling](https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463) | Applied Research / Modeling | San Jose, California | Not disclosed | 2026-12-05 10:54 UTC | Role title · Review |
 | Not provided | **Parsons** | [Data Science Intern (Summer 2027)](https://zapply.jobs/l/d/workday-parsons-search-R189304?s=gh-internships-2027) | Data Science / ML | AL, Huntsville, R189304 | Not disclosed | 2026-12-05 01:54 UTC | Role title · Review |
+| Not provided | **Bloom Energy** | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25614?s=gh-internships-2027) | Data Science / ML | San Jose, California | Not disclosed | 2026-12-04 23:48 UTC | Role title · Review |
 | Not provided | **Xometry** | [Marketing Analytics Intern](https://zapply.jobs/l/d/greenhouse-xometry-5317432007?s=gh-internships-2027) | Analytics / BI | North Bethesda, MD | Not disclosed | 2026-12-04 23:48 UTC | Role title · Review |
 | Not provided | **JLL** | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549413?s=gh-internships-2027) | Analytics / BI | Atlanta, GA | Not disclosed | 2026-12-04 19:13 UTC | Role title · Review |
 | Not provided | **Baxter International** | [Associate Data Scientist Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560?s=gh-internships-2027) | Data Science / ML | Skaneateles, NY | Not disclosed | 2026-12-04 19:13 UTC | Role title · Review |
@@ -298,13 +306,15 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Aerospace Corporation** | [2027 Communication Architectures Modeling and Analysis Engineering Undergraduate Intern](https://zapply.jobs/l/d/workday-aero-external-R017009?s=gh-internships-2027) | Applied Research / Modeling | El Segundo, CA | Not disclosed | 2026-12-04 07:47 UTC | Role title · Review |
 | Not provided | **Oshkosh Corporation** | [Supply Chain Data Analytics Intern (Year Round)](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-internships-2027) | Analytics / BI | Greenville, Wisconsin, United... | Not disclosed | 2026-12-03 18:54 UTC | Role title · Review |
 | Not provided | Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Applied Research / Modeling | Cambridge, MA | $63/hr | 2026-12-03 18:54 UTC | Analytical responsibilities in description · Review |
+| Not provided | **Granite Construction** | [People Analytics Intern (Data Engineering)](https://zapply.jobs/l/d/workday-granite-careers-Unknown?s=gh-internships-2027) | Analytics / BI | Watsonville, California | Not disclosed | 2026-12-03 11:19 UTC | Role title · Review |
 | Not provided | **Moog** | [Intern, IT Computer Science - Data Analytics](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-internships-2027) | Analytics / BI | Buffalo, NY | Not disclosed | 2026-12-03 11:19 UTC | Role title · Review |
 | Not provided | **Rivian and Volkswagen Group Technologies** | [Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://zapply.jobs/l/d/ashby-rivianvw.tech-bd4056f5-e391-4d27-9314-70122a4fa34c?s=gh-internships-2027) | Analytics / BI | Palo Alto, California | Not disclosed | 2026-12-03 11:19 UTC | Role title · Review |
 | Not provided | **Avis Budget Group** | [Accelerate - Data Analytics Intern Summer 2027](https://zapply.jobs/l/d/workday-avisbudget-abg-careers-R0190389?s=gh-internships-2027) | Analytics / BI | 379 Interpace Pkwy, Parsippany,... | Not disclosed | 2026-12-02 16:59 UTC | Role title · Review |
 | Not provided | **AbbVie** | [2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications](https://zapply.jobs/l/d/sr-AbbVie-3743990017189496?s=gh-internships-2027) | Data Science / ML | North Chicago, IL | Not disclosed | 2026-12-02 16:59 UTC | Role title · Review |
 | Not provided | **Red Bull** | [2027 Internship, Spring - Data Analytics & CRM](https://zapply.jobs/l/d/sr-RedBull-744000164823832?s=gh-internships-2027) | Analytics / BI | Harrison, NJ | Not disclosed | 2026-12-02 16:59 UTC | Role title · Review |
 | Not provided | **Bose** | [Supply Chain & Data Analytics - Analyst Co-op](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29368?s=gh-internships-2027) | Analytics / BI | US, GA - Atlanta | Not disclosed | 2026-12-02 08:48 UTC | Role title · Review |
-| Not provided | **Tencent** | [Data Science Intern](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108213?s=gh-internships-2027) | Data Science / ML | California-Palo Alto | Not disclosed | 2026-12-02 08:48 UTC | Role title · Review |
+| Not provided | **Crowe** | [Machine Learning Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71005?s=gh-internships-2027) | Data Science / ML | Chicago, IL | Not disclosed | 2026-11-25 22:24 UTC | Role title · Review |
+| Not provided | **Crowe** | [Data Analytics Developer Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71041?s=gh-internships-2027) | Analytics / BI | Chicago IL USA | Not disclosed | 2026-11-25 22:24 UTC | Role title · Review |
 | Not provided | **Cigna** | [Business Analytics Intern](https://zapply.jobs/l/d/workday-cigna-cignacareers-26012472?s=gh-internships-2027) | Analytics / BI | Bloomfield, CT | Not disclosed | 2026-11-23 21:13 UTC | Role title · Review |
 | Not provided | Commonwealth Fusion Systems | [Intern - Molten Salt Blanket Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08) | Applied Research / Modeling | Devens, MA | $25–$38/hr | 2026-11-21 01:22 UTC | Analytical responsibilities in description · Review |
 | Not provided | Amar Bank | [MSME Business Analyst Intern](https://jobs.lever.co/amarbank/3fc8dd54-3af0-4b27-a7b4-e7762bf1c9af) | Strategy / Consulting | Jakarta | Not disclosed | 2026-11-20 02:59 UTC | Role title |
@@ -325,6 +335,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | Toyota Research Institute | [Future Product Innovation Research Intern, Human-AI Computational Design](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2) | Applied Research / Modeling | Los Altos, CA | $70/hr | 2026-11-12 03:27 UTC | Analytical responsibilities in description · Review |
 | Not provided | Toyota Research Institute | [Future Product Innovation Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7) | Applied Research / Modeling | Los Altos, CA | $70/hr | 2026-11-12 03:27 UTC | Analytical responsibilities in description · Review |
 | Not provided | Toyota Research Institute | [Automated Driving Advanced Development Intern, Machine Learning Research](https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495) | Data Science / ML | Los Altos, CA | $70/hr | 2026-11-11 21:18 UTC | Role title |
+| Not provided | **Aerospace Corporation** | [2027 Enterprise Performance Modeling and Simulation Graduate Intern](https://zapply.jobs/l/d/workday-aero-external-R016942?s=gh-internships-2027) | Applied Research / Modeling | Colorado Springs, CO | Not disclosed | 2026-11-11 08:18 UTC | Role title · Review |
 | Not provided | Toyota Research Institute | [Human-Centered AI Research Intern, Causal Reasoning Models (Summer 2027)](https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37) | Applied Research / Modeling | Los Altos, CA | $65/hr | 2026-11-10 21:28 UTC | Analytical responsibilities in description · Review |
 | Not provided | Toyota Research Institute | [Automated Driving Advanced Development Intern, ML Research](https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415) | Data Science / ML | Los Altos, CA | $70/hr | 2026-11-10 00:44 UTC | Role title |
 | Not provided | Toyota Research Institute | [Accelerated Science Intern, Multi-Agent Learning and Coordination](https://jobs.lever.co/tri/86e6a285-bb0a-4e84-8bf9-bd498d45c33d) | Applied Research / Modeling | Los Altos, CA | $70/hr | 2026-11-05 22:23 UTC | Analytical responsibilities in description · Review |
