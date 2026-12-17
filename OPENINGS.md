@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**334 currently tracked openings** · Last scan: 2026-12-17 21:06 UTC
+**333 currently tracked openings** · Last scan: 2026-12-17 22:34 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 201** · **Date unavailable: 133**
+**With employer dates: 201** · **Date unavailable: 132**
 
 ## Posted today (UTC) (1)
 
@@ -231,10 +231,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (133)
+## Employer posting date unavailable — newest detected first (132)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Honeywell** | [Cybersecurity Data Engineering & AI/Analytics Intern](https://zapply.jobs/l/d/oracle-honeywell-156200?s=gh-internships-2027) | Analytics / BI | Charlotte, NC, United States | Not disclosed | 2026-12-17 22:34 UTC | Role title · Review |
 | Not provided | **Vertex Pharmaceuticals** | [Summer 2027 Intern, Statistical Programming (Remote)](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31410?s=gh-internships-2027) | Biostatistics / Statistical Programming | Boston, MA | Not disclosed | 2026-12-17 21:06 UTC | Role title · Review |
 | Not provided | **Vertex Pharmaceuticals** | [Summer 2027 Intern, Clinical Data Management](https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31417?s=gh-internships-2027) | Analytics / BI | Boston, MA | Not disclosed | 2026-12-17 21:06 UTC | Role title · Review |
 | Not provided | **Nokia** | [Bell Labs Applied AI/ML Research Solutions Intern](https://zapply.jobs/l/d/oracle-nokia-42941?s=gh-internships-2027) | Data Science / ML | United States | Not disclosed | 2026-12-17 21:06 UTC | Role title · Review |
@@ -242,7 +243,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **RTX** | [Networking and Machine Learning Research Intern (Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892566?s=gh-internships-2027) | Data Science / ML | MA-CAMBRIDGE-BBN06 | Not disclosed | 2026-12-17 21:06 UTC | Role title · Review |
 | Not provided | **Lucid Motors** | [Intern, IT Strategy Analyst, Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290756007?s=gh-internships-2027) | Analytics / BI | Newark, CA | Not disclosed | 2026-12-17 06:29 UTC | Role title · Review |
 | Not provided | **Analog Devices** | [Finance and Analytics AI Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R2610082?s=gh-internships-2027) | Analytics / BI | US, MA, Wilmington | Not disclosed | 2026-12-17 02:14 UTC | Role title · Review |
-| Not provided | **NVIDIA** | [Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031670?s=gh-internships-2027) | Applied Research / Modeling | CA Santa Clara | Not disclosed | 2026-12-17 02:14 UTC | Role title · Review |
 | Not provided | **Genentech** | [2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and...](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132040?s=gh-internships-2027) | Analytics / BI | South San Francisco | Not disclosed | 2026-12-17 00:22 UTC | Role title · Review |
 | Not provided | **FIS** | [Intern, MBA Financial Analyst, FIS University Program](https://zapply.jobs/l/d/workday-fis-searchjobs-JR0310464?s=gh-internships-2027) | Analytics / BI | FL JAX 347 | Not disclosed | 2026-12-17 00:22 UTC | Role title · Review |
 | Not provided | **Lockheed Martin** | [Systems Engineer (Modeling & Simulation) - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478382525?s=gh-internships-2027) | Applied Research / Modeling | Moorestown, NJ | Not disclosed | 2026-12-17 00:22 UTC | Role title · Review |
@@ -274,7 +274,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **RaceTrac** | [Enterprise Analytics Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021040?s=gh-internships-2027) | Analytics / BI | 200 Galleria Parkway SE Suite... | Not disclosed | 2026-12-14 04:35 UTC | Role title · Review |
 | Not provided | **RaceTrac** | [Data Science Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021041?s=gh-internships-2027) | Data Science / ML | 200 Galleria Parkway SE Suite... | Not disclosed | 2026-12-14 04:35 UTC | Role title · Review |
 | Not provided | **APEX Analytix** | [Data Engineering Intern (Summer 2027)](https://zapply.jobs/l/d/rippling-apexanalytix-careers-52353bce-cb36-423f-ae0a-f2057ef3b5d9?s=gh-internships-2027) | Data Engineering | Greensboro, NC | Not disclosed | 2026-12-14 04:35 UTC | Role title · Review |
-| Not provided | **Tactile Medical** | [Data Analytics & Enablement Intern](https://zapply.jobs/l/d/greenhouse-tactilemedical-4531456009?s=gh-internships-2027) | Analytics / BI | Minneapolis, Minnesota | Not disclosed | 2026-12-13 02:44 UTC | Role title · Review |
 | Not provided | **CVS Health** | [Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027) | Analytics / BI | CT - Hartford | Not disclosed | 2026-12-11 20:42 UTC | Role title · Review |
 | Not provided | **Barry-Wehmiller** | [Marketing Analytics Intern](https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023447?s=gh-internships-2027) | Analytics / BI | Green Bay, WI | Not disclosed | 2026-12-11 20:42 UTC | Role title · Review |
 | Not provided | **Bose** | [Audio Machine Learning Research Intern Summer 2027](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29455?s=gh-internships-2027) | Data Science / ML | US, MA - Framingham | Not disclosed | 2026-12-11 15:52 UTC | Role title · Review |
