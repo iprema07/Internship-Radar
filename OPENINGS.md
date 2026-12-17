@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**336 currently tracked openings** · Last scan: 2026-12-17 02:14 UTC
+**336 currently tracked openings** · Last scan: 2026-12-17 06:29 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -231,6 +231,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Lucid Motors** | [Intern, IT Strategy Analyst, Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290756007?s=gh-internships-2027) | Analytics / BI | Newark, CA | Not disclosed | 2026-12-17 06:29 UTC | Role title · Review |
 | Not provided | **Analog Devices** | [Finance and Analytics AI Intern](https://zapply.jobs/l/d/workday-analogdevices-external-R2610082?s=gh-internships-2027) | Analytics / BI | US, MA, Wilmington | Not disclosed | 2026-12-17 02:14 UTC | Role title · Review |
 | Not provided | **NVIDIA** | [Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031670?s=gh-internships-2027) | Applied Research / Modeling | CA Santa Clara | Not disclosed | 2026-12-17 02:14 UTC | Role title · Review |
 | Not provided | **Genentech** | [2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and...](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132040?s=gh-internships-2027) | Analytics / BI | South San Francisco | Not disclosed | 2026-12-17 00:22 UTC | Role title · Review |
@@ -253,7 +254,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Copart** | [Technology Product Analyst Intern](https://zapply.jobs/l/d/workday-copart-copart-JR113316?s=gh-internships-2027) | Analytics / BI | Dallas, TX - Headquarters | Not disclosed | 2026-12-16 01:01 UTC | Role title · Review |
 | Not provided | **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://zapply.jobs/l/d/workday-intel-external-JR0290044?s=gh-internships-2027) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-16 01:01 UTC | Role title · Review |
 | Not provided | **Clarios** | [Product Engineering: Modeling Intern (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD49904?s=gh-internships-2027) | Applied Research / Modeling | WI | Not disclosed | 2026-12-16 01:01 UTC | Role title · Review |
-| Not provided | **NVIDIA** | [Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031622?s=gh-internships-2027) | Applied Research / Modeling | CA Santa Clara | Not disclosed | 2026-12-16 01:01 UTC | Role title · Review |
 | Not provided | **NREL** | [Graduate Year Round Intern - Agentic SI for Power System EMT Modeling and Simulations](https://zapply.jobs/l/d/workday-nrel-nlr-R14674?s=gh-internships-2027) | Applied Research / Modeling | Golden, CO | Not disclosed | 2026-12-16 01:01 UTC | Role title · Review |
 | Not provided | **M&T Bank** | [2027 Corporate Summer Internship Program- Mortgage Servicing Analytics](https://zapply.jobs/l/d/workday-mtb-campus-R92326?s=gh-internships-2027) | Analytics / BI | Amherst, NY | Not disclosed | 2026-12-15 15:39 UTC | Role title · Review |
 | Not provided | **Red Bull** | [2027 Internship, Summer - Data Science](https://zapply.jobs/l/d/sr-RedBull-744000167090889?s=gh-internships-2027) | Data Science / ML | Morristown, NJ | Not disclosed | 2026-12-15 15:39 UTC | Role title · Review |
