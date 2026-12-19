@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**331 currently tracked openings** · Last scan: 2026-12-19 07:45 UTC
+**330 currently tracked openings** · Last scan: 2026-12-19 08:09 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 196** · **Date unavailable: 135**
+**With employer dates: 196** · **Date unavailable: 134**
 
 ## Posted 1–7 calendar days ago (12)
 
@@ -221,14 +221,13 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (135)
+## Employer posting date unavailable — newest detected first (134)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
 | Not provided | Eli Lilly | [Intern – Master’s Statistical Analyst](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/Ireland-Cork/Intern---Master-s-Statistical-Analyst_R-117460) | Statistics / Statistical Methods | Ireland, Cork | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
 | Not provided | **State Street** | [State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) | Analytics / BI | BOSTON | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
 | Not provided | Quest Analytics | [Data Engineer Intern - Summer 2027](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0) | Data Engineering | Overland Park, KS | Not disclosed | 2026-12-19 07:45 UTC | Role title |
-| Not provided | **Aerospace Corporation** | [2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411?utm_source=zapply) | Analytics / BI | El Segundo, CA | Not disclosed | 2026-12-19 02:19 UTC | Role title · Review |
 | Not provided | **AstraZeneca** | [Analytical Bioinformatic Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Analytical-Bioinformatic-Intern_R-266969?utm_source=zapply) | Bioinformatics / Computational Biology | Gaithersburg - MD | Not disclosed | 2026-12-19 01:58 UTC | Role title · Review |
 | Not provided | **Santander** | [2027 Data & Analytics Summer Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833?utm_source=zapply) | Analytics / BI | Boston | Not disclosed | 2026-12-19 01:58 UTC | Role title · Review |
 | Not provided | **Invenergy** | [Intern, Applied AI (Enterprise Analytics & AI)](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=zapply) | Analytics / BI | Chicago, IL | Not disclosed | 2026-12-18 22:41 UTC | Role title · Review |
