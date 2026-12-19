@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**330 currently tracked openings** · Last scan: 2026-12-19 08:09 UTC
+**332 currently tracked openings** · Last scan: 2026-12-19 14:01 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,13 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 196** · **Date unavailable: 134**
+**With employer dates: 197** · **Date unavailable: 135**
+
+## Posted today (UTC) (1)
+
+| Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
+|---|---|---|---|---|---|---|---|
+| 2026-12-19 00:17 UTC | revolutionmedicines | [Intern, R&D Information Operations, Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Applied Research / Modeling | Redwood City, California, United States | Not disclosed | 2026-12-19 14:01 UTC | Role title |
 
 ## Posted 1–7 calendar days ago (12)
 
@@ -221,10 +227,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (134)
+## Employer posting date unavailable — newest detected first (135)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Leidos** | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788?utm_source=zapply) | Analytics / BI | 6314 Remote/Teleworker US | Not disclosed | 2026-12-19 14:01 UTC | Role title · Review |
 | Not provided | Eli Lilly | [Intern – Master’s Statistical Analyst](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/Ireland-Cork/Intern---Master-s-Statistical-Analyst_R-117460) | Statistics / Statistical Methods | Ireland, Cork | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
 | Not provided | **State Street** | [State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) | Analytics / BI | BOSTON | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
 | Not provided | Quest Analytics | [Data Engineer Intern - Summer 2027](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0) | Data Engineering | Overland Park, KS | Not disclosed | 2026-12-19 07:45 UTC | Role title |
@@ -267,6 +274,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Bristol Myers Squibb** | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=zapply) | Data Science / ML | Cambridge Crossing MA US | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Copart** | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116?utm_source=zapply) | Analytics / BI | Dallas, TX - Headquarters | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Copart** | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316?utm_source=zapply) | Analytics / BI | Dallas, TX - Headquarters | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
+| Not provided | **CrowdStrike** | [Marketing and Analytics Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600?utm_source=zapply) | Analytics / BI | Sunnyvale, CA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Crowe** | [Machine Learning Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005?utm_source=zapply) | Data Science / ML | Chicago, IL | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Crowe** | [Data Analytics Developer Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041?utm_source=zapply) | Analytics / BI | Chicago IL USA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **HPE** | [Supply Planning & Analytics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085?utm_source=zapply) | Analytics / BI | Sunnyvale, California, United... | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
@@ -355,7 +363,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | Simbe Robotics | [Data Analytics & Data Science Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) | Data Science / ML | San Francisco Bay Area | $35–$40/hr | 2026-11-01 02:04 UTC | Role title |
 | Not provided | Eli Lilly | [Campus - MS Statistics Intern](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/Campus---MS-Statistics-Intern_R-110151) | Statistics / Statistical Methods | US, Indianapolis IN | Not disclosed | 2026-11-01 02:04 UTC | Role title · Review |
 | Not provided | Simbe Robotics | [Computer Vision / Applied AI Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8) | Applied Research / Modeling | San Francisco Bay Area | $48/hr | 2026-11-01 02:04 UTC | Analytical responsibilities in description · Review |
-| Not provided | GenBio AI | [Research Scientist Intern, AI Molecular Design (Winter/Spring)](https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604) | Applied Research / Modeling | Palo Alto, CA | Not disclosed | 2026-11-01 02:04 UTC | Analytical responsibilities in description · Review |
 | Not provided | Institute of Foundation Models | [AI Research Internship - WM](https://jobs.lever.co/ifm-us/3eec355c-6dde-4a3e-8cdf-b2a8930d5678) | Applied Research / Modeling | Sunnyvale, CA | $48.08–$67.31/hr (estimated) | 2026-11-01 02:04 UTC | Analytical responsibilities in description · Review |
 | Not provided | Institute of Foundation Models | [AI Research Internship - LLM](https://jobs.lever.co/ifm-us/5342e333-61b9-406d-bfea-61a687a94d1f) | Applied Research / Modeling | Sunnyvale, CA | $48.08–$67.31/hr (estimated) | 2026-11-01 02:04 UTC | Analytical responsibilities in description · Review |
 | Not provided | genomines | [Business Intern](https://jobs.eu.lever.co/genomines/a53de103-d1c0-4804-ad14-b281f585e059) | Applied Research / Modeling | Les Ulis | Not disclosed | 2026-11-01 02:04 UTC | Analytical responsibilities in description · Review |
