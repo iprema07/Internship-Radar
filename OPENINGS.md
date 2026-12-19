@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**331 currently tracked openings** · Last scan: 2026-12-19 14:20 UTC
+**332 currently tracked openings** · Last scan: 2026-12-19 18:15 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 196** · **Date unavailable: 135**
+**With employer dates: 196** · **Date unavailable: 136**
 
 ## Posted today (UTC) (1)
 
@@ -69,9 +69,9 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-12-02 18:46 UTC | tactilemedical | [Product Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4520765009) | Applied Research / Modeling | New Brighton, Minnesota | Not disclosed | 2026-12-03 11:19 UTC | Analytical responsibilities in description · Review |
 | 2026-12-02 00:13 UTC | Samsung Semiconductor | [Intern, AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | Applied Research / Modeling | San Jose, California, United States | $28–$68/hr | 2026-12-02 08:48 UTC | Analytical responsibilities in description · Review |
 | 2026-12-02 00:02 UTC | Snorkel AI | [Research Internship — RL](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004?gh_jid=6277005004) | Applied Research / Modeling | San Francisco, CA (Hybrid) | $85/hr | 2026-12-02 08:48 UTC | Analytical responsibilities in description · Review |
+| 2026-12-02 | Eli Lilly | [Intern/Co-op - Competitive Intelligence & Data Curation](https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Cork/Intern-Co-op---Competitive-Intelligence---Data-Curation_R-116459) | Statistics / Statistical Methods | Ireland, Cork | Not disclosed | 2026-12-06 01:10 UTC | Statistical work in description · Review |
 | 2026-12-01 20:22 UTC | neptunemedical | [Clinical Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4759752005) | Applied Research / Modeling | Burlingame, California, United States | $38–$45/hr | 2026-12-12 10:58 UTC | Analytical responsibilities in description · Review |
 | 2026-12-01 19:49 UTC | Anduril Industries | [2027 Optical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) | Applied Research / Modeling | Boulder, Colorado, United States; Waltham, Massachusetts, United States | $28–$45/hr | 2026-12-01 21:32 UTC | Analytical responsibilities in description · Review |
-| 2026-12-01 19:08 UTC | senrasystems | [Emerging Talent - Supply Chain Operations Intern 2027 ](https://job-boards.greenhouse.io/senrasystems/jobs/5498008008) | Applied Research / Modeling | Cypress, California, United States | $30/hr | 2026-12-12 10:58 UTC | Analytical responsibilities in description · Review |
 | 2026-12-01 01:29 UTC | Snorkel AI | [Research Internship — Open Benchmarks Red Team](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004) | Applied Research / Modeling | San Francisco, CA (Hybrid) | $85/hr | 2026-12-02 08:48 UTC | Analytical responsibilities in description · Review |
 | 2026-11-30 23:09 UTC | tactilemedical | [Finance Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009) | Applied Research / Modeling | Minneapolis, Minnesota | $24/hr | 2026-12-03 11:19 UTC | Analytical responsibilities in description · Review |
 | 2026-11-30 17:54 UTC | Anduril Industries | [2027 Business Systems Engineer Intern - AES](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) | Applied Research / Modeling | Costa Mesa, California, United States | Not disclosed | 2026-11-30 21:14 UTC | Analytical responsibilities in description · Review |
@@ -226,10 +226,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (135)
+## Employer posting date unavailable — newest detected first (136)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Barry-Wehmiller** | [Marketing Analytics Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447?utm_source=zapply) | Analytics / BI | Green Bay, WI | Not disclosed | 2026-12-19 18:15 UTC | Role title · Review |
 | Not provided | **Leidos** | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788?utm_source=zapply) | Analytics / BI | 6314 Remote/Teleworker US | Not disclosed | 2026-12-19 14:01 UTC | Role title · Review |
 | Not provided | Eli Lilly | [Intern – Master’s Statistical Analyst](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/Ireland-Cork/Intern---Master-s-Statistical-Analyst_R-117460) | Statistics / Statistical Methods | Ireland, Cork | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
 | Not provided | **State Street** | [State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) | Analytics / BI | BOSTON | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
