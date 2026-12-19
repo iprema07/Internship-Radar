@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**332 currently tracked openings** · Last scan: 2026-12-19 14:01 UTC
+**331 currently tracked openings** · Last scan: 2026-12-19 14:20 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 197** · **Date unavailable: 135**
+**With employer dates: 196** · **Date unavailable: 135**
 
 ## Posted today (UTC) (1)
 
@@ -105,7 +105,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-11-19 | regeneron | [Intern, HR Technology and Analytics](https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/HR-and-People-Analytics-Tech-Intern_R52961) | Analytics / BI | Dublin | Not disclosed | 2026-11-19 13:29 UTC | Role title |
 | 2026-11-19 | Merck / MSD | [Intern – HBO AI/Machine Learning or Bachelor ICT AI – QA Packaging](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/NLD---North-Brabant---Boxmeer/Intern---HBO-AI-Machine-Learning-or-Bachelor-ICT-AI---QA-Packaging_R424672-1) | Data Science / ML | NLD - North Brabant - Boxmeer | Not disclosed | 2026-11-29 20:58 UTC | Role title |
 
-## Posted more than 30 days ago (117)
+## Posted more than 30 days ago (116)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -151,8 +151,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-10-26 15:35 UTC | Hive Financial Systems | [Product Internship-2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) | Applied Research / Modeling | Atlanta, Georgia | Not disclosed | 2026-11-02 07:35 UTC | Analytical responsibilities in description · Review |
 | 2026-10-26 | highmarkhealth | [Summer 2027 Enterprise Master Data Management Analyst Graduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856) | Applied Research / Modeling | 51 Locations | Not disclosed | 2026-12-08 07:45 UTC | Analytical responsibilities in description · Review |
 | 2026-10-26 | highmarkhealth | [Summer 2027 Enterprise Data Governance enGen Undergraduate Internship](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807) | Applied Research / Modeling | Pittsburgh PA, 15222, PAP, Penn Avenue Place | Not disclosed | 2026-12-13 17:24 UTC | Analytical responsibilities in description · Review |
-| 2026-10-26 | highmarkhealth | [Summer 2027 Digital Operations Business Analyst enGen Undergraduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Digital-Operations-Business-Analyst-enGen-Undergraduate-Intern_J289843) | Strategy / Consulting | Pittsburgh PA, 15222, PAP, Penn Avenue Place | Not disclosed | 2026-12-13 17:24 UTC | Role title |
-| 2026-10-26 | highmarkhealth | [Summer 2027 Enterprise Data Warehouse Systems enGen Undergraduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826) | Applied Research / Modeling | Pittsburgh PA, 15222, PAP, Penn Avenue Place | Not disclosed | 2026-12-05 10:54 UTC | Analytical responsibilities in description · Review |
+| 2026-10-26 | highmarkhealth | [Summer 2027 Enterprise Architecture Business Operations/Project Management enGen Undergraduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Architecture-Business-Operations-Project-Management-enGen-Undergraduate-Intern_J289820) | Applied Research / Modeling | Pittsburgh PA, 15222, PAP, Penn Avenue Place | Not disclosed | 2026-12-19 14:20 UTC | Analytical responsibilities in description · Review |
 | 2026-10-22 22:20 UTC | rivianvw.tech | [Data Engineering Intern - AI & Analytics (Summer 2027)](https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464) | Analytics / BI | Palo Alto, California | $40–$51/hr | 2026-11-01 02:04 UTC | Role title |
 | 2026-10-22 12:12 UTC | Zynga Early Careers | [Mathematician Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6226383004) | Applied Research / Modeling | Bengaluru, India | Not disclosed | 2026-12-11 03:17 UTC | Analytical responsibilities in description · Review |
 | 2026-10-22 01:28 UTC | Seven Research | [People Operations Associate - Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5460704008) | Applied Research / Modeling | New York | Not disclosed | 2026-11-02 07:35 UTC | Analytical responsibilities in description · Review |
