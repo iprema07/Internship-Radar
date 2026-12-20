@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**336 currently tracked openings** · Last scan: 2026-12-20 05:18 UTC
+**339 currently tracked openings** · Last scan: 2026-12-20 06:06 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 200** · **Date unavailable: 136**
+**With employer dates: 200** · **Date unavailable: 139**
 
 ## Posted 1–7 calendar days ago (14)
 
@@ -225,12 +225,15 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (136)
+## Employer posting date unavailable — newest detected first (139)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=zapply) | Analytics / BI | Albuquerque, NM | Not disclosed | 2026-12-20 06:06 UTC | Role title · Review |
+| Not provided | **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513?utm_source=zapply) | Analytics / BI | Simi Valley, CA | Not disclosed | 2026-12-20 06:06 UTC | Role title · Review |
 | Not provided | invenergyllc | [Intern, Applied AI (Enterprise Analytics & AI)](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | Analytics / BI | Chicago, IL | Not disclosed | 2026-12-20 00:47 UTC | Role title · Review |
 | Not provided | invenergyllc | [Intern, Data Engineering (Operations Engineering)](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) | Data Engineering | Chicago, IL | Not disclosed | 2026-12-20 00:47 UTC | Role title · Review |
+| Not provided | **Barry-Wehmiller** | [Marketing Analytics Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447?utm_source=zapply) | Analytics / BI | Green Bay, WI | Not disclosed | 2026-12-19 18:15 UTC | Role title · Review |
 | Not provided | **Leidos** | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788?utm_source=zapply) | Analytics / BI | 6314 Remote/Teleworker US | Not disclosed | 2026-12-19 14:01 UTC | Role title · Review |
 | Not provided | Eli Lilly | [Intern – Master’s Statistical Analyst](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/Ireland-Cork/Intern---Master-s-Statistical-Analyst_R-117460) | Statistics / Statistical Methods | Ireland, Cork | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
 | Not provided | **State Street** | [State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658?utm_source=zapply) | Analytics / BI | BOSTON | Not disclosed | 2026-12-19 07:45 UTC | Role title · Review |
