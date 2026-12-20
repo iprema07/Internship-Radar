@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**337 currently tracked openings** · Last scan: 2026-12-20 16:13 UTC
+**337 currently tracked openings** · Last scan: 2026-12-20 17:11 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
