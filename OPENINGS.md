@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**330 currently tracked openings** · Last scan: 2026-12-22 08:43 UTC
+**331 currently tracked openings** · Last scan: 2026-12-22 15:57 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 198** · **Date unavailable: 132**
+**With employer dates: 198** · **Date unavailable: 133**
 
 ## Posted 1–7 calendar days ago (14)
 
@@ -223,10 +223,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (132)
+## Employer posting date unavailable — newest detected first (133)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Uline** | [Financial Analyst Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Financial-Analyst-Internship---Summer-2027_R268901?utm_source=zapply) | Analytics / BI | Pleasant Prairie, WI | Not disclosed | 2026-12-22 15:57 UTC | Role title · Review |
 | Not provided | **Nissan** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) | Analytics / BI | Franklin, Tennessee - United... | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
 | Not provided | **Bosch Group** | [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply) | Data Science / ML | Sunnyvale, CA | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
 | Not provided | **GDIT** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply) | Analytics / BI | USA VA Falls Church | Not disclosed | 2026-12-21 18:51 UTC | Role title · Review |
