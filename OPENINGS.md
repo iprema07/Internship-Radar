@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**333 currently tracked openings** · Last scan: 2026-12-22 16:38 UTC
+**339 currently tracked openings** · Last scan: 2026-12-22 21:33 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 201** · **Date unavailable: 132**
+**With employer dates: 201** · **Date unavailable: 138**
 
 ## Posted 1–7 calendar days ago (15)
 
@@ -226,10 +226,15 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (132)
+## Employer posting date unavailable — newest detected first (138)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Genentech** | [2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Hybrid-position-in-Computational-Biology-and-Research-Oncology_202611-130351?utm_source=zapply) | Bioinformatics / Computational Biology | South San Francisco | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
+| Not provided | **Genentech** | [2027 Summer Intern - Computational Biology and Medicine (gRED)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--gRED-_202612-132617?utm_source=zapply) | Bioinformatics / Computational Biology | South San Francisco | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
+| Not provided | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) | Data Science / ML | Mountain View, California | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
+| Not provided | **Baxter International** | [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1?utm_source=zapply) | Data Science / ML | Skaneateles, NY | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
+| Not provided | **Moderna** | [2027 Intern, Global Safety Epidemiology, Infectious Rare Disease](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390?utm_source=zapply) | Epidemiology / RWE / HEOR | Cambridge, Massachusetts,... | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
 | Not provided | **Uline** | [Financial Analyst Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Financial-Analyst-Internship---Summer-2027_R268901?utm_source=zapply) | Analytics / BI | Pleasant Prairie, WI | Not disclosed | 2026-12-22 15:57 UTC | Role title · Review |
 | Not provided | **Nissan** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) | Analytics / BI | Franklin, Tennessee - United... | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
 | Not provided | **Bosch Group** | [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply) | Data Science / ML | Sunnyvale, CA | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
@@ -246,6 +251,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Invenergy** | [Intern, Data Engineering (Operations Engineering)](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) | Data Engineering | Chicago, IL | Not disclosed | 2026-12-18 22:41 UTC | Role title · Review |
 | Not provided | **Tanium** | [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472?utm_source=zapply) | Data Science / ML | Durham, NC (Hybrid) | Not disclosed | 2026-12-18 19:01 UTC | Role title · Review |
 | Not provided | **Aerospace Corporation** | [2027 Computer Science/Data Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436?utm_source=zapply) | Data Engineering | El Segundo, CA | Not disclosed | 2026-12-18 19:01 UTC | Role title · Review |
+| Not provided | **Biogen** | [Intern, Real World Data Analytics](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) | Analytics / BI | Remote, USA | Not disclosed | 2026-12-18 18:46 UTC | Role title · Review |
 | Not provided | **Boston Dynamics** | [Software Intern, AI/ML — Logistics Robotics, Stretch Team](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547?utm_source=zapply) | Data Science / ML | Waltham | Not disclosed | 2026-12-18 18:46 UTC | Role title · Review |
 | Not provided | **General Motors** | [2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655?utm_source=zapply) | Data Science / ML | Sunnyvale, California, United... | Not disclosed | 2026-12-18 13:45 UTC | Role title · Review |
 | Not provided | **GM Financial** | [Intern - Data Engineer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488?utm_source=zapply) | Data Engineering | Fort Worth, TX, United States | Not disclosed | 2026-12-18 13:45 UTC | Role title · Review |
