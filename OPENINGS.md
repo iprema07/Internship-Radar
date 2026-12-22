@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**335 currently tracked openings** · Last scan: 2026-12-21 19:31 UTC
+**336 currently tracked openings** · Last scan: 2026-12-22 01:17 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,9 +8,9 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 199** · **Date unavailable: 136**
+**With employer dates: 199** · **Date unavailable: 137**
 
-## Posted 1–7 calendar days ago (14)
+## Posted 1–7 calendar days ago (13)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -27,12 +27,12 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-12-15 17:22 UTC | corcepttherapeutics | [Data Science & Engineering Intern (Market Planning & Operations)](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Data Science / ML | Redwood City, California, United States | $27/hr | 2026-12-19 07:45 UTC | Role title |
 | 2026-12-15 17:21 UTC | corcepttherapeutics | [Biostatistics Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6288667004) | Biostatistics / Statistical Programming | Redwood City, California, United States | $27/hr | 2026-12-19 07:45 UTC | Role title |
 | 2026-12-15 17:21 UTC | corcepttherapeutics | [Biometrics Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292397004) | Biostatistics / Statistical Programming | Redwood City, California, United States | $27/hr | 2026-12-19 07:45 UTC | Role title |
-| 2026-12-14 | bloomenergy | [Production Control Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Newark-Delaware/Production-Control-Intern_JR-26107) | Applied Research / Modeling | Newark, Delaware | $31.75–$44.25/hr | 2026-12-15 04:56 UTC | Analytical responsibilities in description · Review |
 
-## Posted 8–30 days ago (60)
+## Posted 8–30 days ago (61)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| 2026-12-14 | bloomenergy | [Production Control Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Newark-Delaware/Production-Control-Intern_JR-26107) | Applied Research / Modeling | Newark, Delaware | $31.75–$44.25/hr | 2026-12-15 04:56 UTC | Analytical responsibilities in description · Review |
 | 2026-12-11 22:35 UTC | Vital Lyfe | [Membrane Science Internship - Summer 2027](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) | Applied Research / Modeling | Los Angeles - Greater Area | $30–$33/hr | 2026-12-14 07:41 UTC | Analytical responsibilities in description · Review |
 | 2026-12-11 10:14 UTC | Harmattan AI | [Computer Vision Intern - Monocular Depth Estimation](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284) | Applied Research / Modeling | Paris | Not disclosed | 2026-12-12 10:58 UTC | Analytical responsibilities in description · Review |
 | 2026-12-10 22:08 UTC | Basecamp Research | [AI for Biology Fellowship Program](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f) | Applied Research / Modeling | Boston | Not disclosed | 2026-12-11 20:42 UTC | Analytical responsibilities in description · Review |
@@ -224,10 +224,12 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (136)
+## Employer posting date unavailable — newest detected first (137)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Nissan** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) | Analytics / BI | Franklin, Tennessee - United... | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
+| Not provided | **Bosch Group** | [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply) | Data Science / ML | Sunnyvale, CA | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
 | Not provided | **GDIT** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply) | Analytics / BI | USA VA Falls Church | Not disclosed | 2026-12-21 18:51 UTC | Role title · Review |
 | Not provided | **Insulet Corporation** | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=zapply) | Analytics / BI | Massachusetts | Not disclosed | 2026-12-21 18:51 UTC | Role title · Review |
 | Not provided | invenergyllc | [Intern, Applied AI (Enterprise Analytics & AI)](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | Analytics / BI | Chicago, IL | Not disclosed | 2026-12-20 00:47 UTC | Role title · Review |
@@ -242,7 +244,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Invenergy** | [Intern, Applied AI (Enterprise Analytics & AI)](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=zapply) | Analytics / BI | Chicago, IL | Not disclosed | 2026-12-18 22:41 UTC | Role title · Review |
 | Not provided | **Invenergy** | [Intern, Data Engineering (Operations Engineering)](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) | Data Engineering | Chicago, IL | Not disclosed | 2026-12-18 22:41 UTC | Role title · Review |
 | Not provided | **Tanium** | [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472?utm_source=zapply) | Data Science / ML | Durham, NC (Hybrid) | Not disclosed | 2026-12-18 19:01 UTC | Role title · Review |
-| Not provided | **Aerospace Corporation** | [2027 Computer Science/Data Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436?utm_source=zapply) | Data Engineering | El Segundo, CA | Not disclosed | 2026-12-18 19:01 UTC | Role title · Review |
 | Not provided | **Biogen** | [Intern, Real World Data Analytics](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) | Analytics / BI | Remote, USA | Not disclosed | 2026-12-18 18:46 UTC | Role title · Review |
 | Not provided | **Boston Dynamics** | [Software Intern, AI/ML — Logistics Robotics, Stretch Team](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547?utm_source=zapply) | Data Science / ML | Waltham | Not disclosed | 2026-12-18 18:46 UTC | Role title · Review |
 | Not provided | **General Motors** | [2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655?utm_source=zapply) | Data Science / ML | Sunnyvale, California, United... | Not disclosed | 2026-12-18 13:45 UTC | Role title · Review |
