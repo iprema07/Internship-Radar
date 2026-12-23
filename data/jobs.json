@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T01:42:22+00:00",
-  "scan_mode": "priority",
+  "updated_at": "2026-12-23T02:08:08+00:00",
+  "scan_mode": "broad",
   "jobs": [
     {
       "id": "greenhouse:elementbiosciences:6293625004",
@@ -39,11 +39,11 @@
       "match_source": "Statistical methods in full description",
       "method_signal_count": 2,
       "posted_at": "2026-12-18T08:57:59-05:00",
-      "modified_at": "2026-12-18T08:57:59-05:00",
+      "modified_at": "2026-12-21T15:48:48-05:00",
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T18:46:22+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -220,7 +220,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -349,7 +349,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -393,7 +393,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -530,7 +530,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -574,7 +574,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -708,7 +708,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -839,7 +839,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -923,7 +923,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1177,7 +1177,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1393,7 +1393,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1609,7 +1609,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1653,7 +1653,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1695,7 +1695,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1737,7 +1737,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1779,7 +1779,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1821,7 +1821,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1863,7 +1863,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1905,7 +1905,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1947,7 +1947,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1989,7 +1989,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2031,7 +2031,7 @@
       "first_seen": "2026-12-21",
       "first_seen_at": "2026-12-21T18:51:07+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2073,7 +2073,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T21:33:38+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2115,7 +2115,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2157,7 +2157,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2199,7 +2199,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T21:33:38+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2241,7 +2241,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T13:45:24+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2284,7 +2284,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2326,7 +2326,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2368,7 +2368,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2410,7 +2410,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2452,7 +2452,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T01:17:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2495,7 +2495,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T07:45:03+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2537,7 +2537,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T19:01:32+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2579,7 +2579,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T15:57:46+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2621,7 +2621,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2663,7 +2663,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T21:33:38+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2788,7 +2788,7 @@
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3277,6 +3277,50 @@
       "missing_scans": 0
     },
     {
+      "id": "greenhouse:elementbiosciences:6293636004",
+      "company": "Element Biosciences",
+      "sector": "Potential life sciences / health",
+      "stage": "Unclassified",
+      "aggregated": false,
+      "source": "directory:greenhouse:elementbiosciences",
+      "ats": "greenhouse",
+      "title": "Sales Operations Intern",
+      "location": "San Diego - Headquarters",
+      "department": "Sales",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004",
+      "focus": [
+        "Applied Research / Modeling"
+      ],
+      "score": 82,
+      "reasons": [
+        "Analytical responsibilities in description matches Applied Research / Modeling",
+        "Graduate student eligibility mentioned; verify dates",
+        "Summer target explicitly mentioned",
+        "Relevant analytical methods or tools mentioned",
+        "Relevant responsibilities found in description; review requirements"
+      ],
+      "pay": {
+        "hourly_min": 25.0,
+        "hourly_max": 40.0,
+        "basis": "stated_hourly"
+      },
+      "season": "summer_confirmed",
+      "fit_tier": "review",
+      "primary_focus": "Applied Research / Modeling",
+      "description_status": "full",
+      "match_source": "Analytical responsibilities in description",
+      "method_signal_count": 0,
+      "posted_at": "2026-12-21T17:43:05-05:00",
+      "modified_at": "2026-12-21T17:43:05-05:00",
+      "first_seen": "2026-12-23",
+      "first_seen_at": "2026-12-23T02:08:08+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
+      "status": "open",
+      "closed_at": null,
+      "missing_scans": 0
+    },
+    {
       "id": "greenhouse:epicgames:5708589004",
       "company": "Epic Games",
       "sector": "Adjacent industries",
@@ -3737,7 +3781,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3911,7 +3955,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4085,7 +4129,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4129,7 +4173,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T18:41:53+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4300,7 +4344,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4914,7 +4958,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5040,7 +5084,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5086,7 +5130,7 @@
       "last_seen_at": "2026-12-23T01:42:22+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:859f08e7f2655f2b0b515973",
@@ -5125,7 +5169,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5167,7 +5211,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5212,7 +5256,7 @@
       "last_seen_at": "2026-12-23T01:42:22+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:1ccf059c75ecd9a748d9cb3e",
@@ -5251,7 +5295,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5293,7 +5337,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T21:33:38+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5335,7 +5379,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5377,52 +5421,10 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T18:46:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:035aef0f0c802ba773651ee6",
-      "company": "**Bloom Energy**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Procurement Data Analyst Intern",
-      "location": "San Jose, California",
-      "department": "",
-      "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply",
-      "focus": [
-        "Analytics / BI"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Analytics / BI",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Analytics / BI",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-18",
-      "first_seen_at": "2026-12-18T06:27:26+00:00",
-      "last_seen": "2026-12-22",
-      "last_seen_at": "2026-12-22T21:52:42+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:3d36166e1b585b7584fe6eb2",
@@ -5461,7 +5463,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T01:17:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5503,7 +5505,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T18:46:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5545,7 +5547,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5587,7 +5589,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5630,7 +5632,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5672,52 +5674,10 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:030772b154334c2de2412a3e",
-      "company": "**CrowdStrike**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Marketing and Analytics Launch Intern",
-      "location": "Sunnyvale, CA",
-      "department": "",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600?utm_source=zapply",
-      "focus": [
-        "Analytics / BI"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Analytics / BI",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Analytics / BI",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-18",
-      "first_seen_at": "2026-12-18T06:27:26+00:00",
-      "last_seen": "2026-12-22",
-      "last_seen_at": "2026-12-22T21:52:42+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:623270343c2a50e04378caaa",
@@ -5756,7 +5716,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5798,7 +5758,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5841,7 +5801,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5883,7 +5843,7 @@
       "first_seen": "2026-12-21",
       "first_seen_at": "2026-12-21T18:51:07+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5926,53 +5886,10 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:c6b096880d5dea4320436c35",
-      "company": "**Intel**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Data Science and Analytics Graduate Intern New 2027",
-      "location": "US, Oregon, Hillsboro",
-      "department": "",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply",
-      "focus": [
-        "Data Science / ML",
-        "Analytics / BI"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Data Science / ML, Analytics / BI",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Data Science / ML",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-18",
-      "first_seen_at": "2026-12-18T06:27:26+00:00",
-      "last_seen": "2026-12-22",
-      "last_seen_at": "2026-12-22T21:52:42+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:992a00cb4089be273583b1d6",
@@ -6011,7 +5928,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T22:41:41+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6054,7 +5971,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6097,7 +6014,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T14:01:06+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6139,7 +6056,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6181,7 +6098,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6223,7 +6140,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6265,52 +6182,10 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:4c550ef7cfaaf6d03767ef92",
-      "company": "**Moderna**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "2027 Intern, Global Safety Epidemiology, Infectious Rare Disease",
-      "location": "Cambridge, Massachusetts,...",
-      "department": "",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390?utm_source=zapply",
-      "focus": [
-        "Epidemiology / RWE / HEOR"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Epidemiology / RWE / HEOR",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Epidemiology / RWE / HEOR",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-22",
-      "first_seen_at": "2026-12-22T21:33:38+00:00",
-      "last_seen": "2026-12-22",
-      "last_seen_at": "2026-12-22T21:52:42+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:c8004d3cf9ce3bdd20aa06df",
@@ -6349,7 +6224,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6391,7 +6266,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6433,7 +6308,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6475,7 +6350,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6517,7 +6392,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6559,7 +6434,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6601,7 +6476,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6643,7 +6518,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6686,7 +6561,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6729,7 +6604,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6772,7 +6647,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6814,7 +6689,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6856,7 +6731,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6898,7 +6773,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6940,7 +6815,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T01:58:57+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6982,8 +6857,8 @@
       "modified_at": "2026-12-11T15:30:39-05:00",
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7155,7 +7030,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7199,7 +7074,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7242,7 +7117,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7285,7 +7160,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7328,7 +7203,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7371,7 +7246,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7543,7 +7418,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7654,7 +7529,8 @@
         "Analytical responsibilities in description matches Applied Research / Modeling",
         "Summer target explicitly mentioned",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 61.54,
@@ -7671,8 +7547,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T22:30:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7697,7 +7573,8 @@
         "Analytical responsibilities in description matches Applied Research / Modeling",
         "Summer target explicitly mentioned",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 61.54,
@@ -7714,8 +7591,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T22:30:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7740,7 +7617,8 @@
         "Analytical responsibilities in description matches Applied Research / Modeling",
         "Summer target explicitly mentioned",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 61.54,
@@ -7757,8 +7635,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T22:30:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7783,7 +7661,8 @@
         "Analytical responsibilities in description matches Applied Research / Modeling",
         "Summer target explicitly mentioned",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 61.54,
@@ -7800,8 +7679,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T22:30:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7826,7 +7705,8 @@
         "Analytical responsibilities in description matches Applied Research / Modeling",
         "Summer target explicitly mentioned",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 50.48,
@@ -7843,8 +7723,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T22:30:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7869,7 +7749,8 @@
         "Analytical responsibilities in description matches Applied Research / Modeling",
         "Summer target explicitly mentioned",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 50.48,
@@ -7886,8 +7767,8 @@
       "modified_at": "",
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T22:30:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8485,7 +8366,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8782,8 +8663,8 @@
       "modified_at": "2026-11-24T13:37:27-05:00",
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8912,8 +8793,8 @@
       "modified_at": "2026-11-27T10:42:10-05:00",
       "first_seen": "2026-11-27",
       "first_seen_at": "2026-11-27T18:51:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8956,8 +8837,8 @@
       "modified_at": "2026-12-10T03:55:52-05:00",
       "first_seen": "2026-11-27",
       "first_seen_at": "2026-11-27T18:51:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9000,8 +8881,8 @@
       "modified_at": "2026-12-03T06:08:23-05:00",
       "first_seen": "2026-11-27",
       "first_seen_at": "2026-11-27T18:51:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9044,8 +8925,8 @@
       "modified_at": "2026-11-27T12:21:01-05:00",
       "first_seen": "2026-11-27",
       "first_seen_at": "2026-11-27T18:51:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9177,7 +9058,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9444,7 +9325,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9487,8 +9368,8 @@
       "modified_at": "",
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9535,7 +9416,7 @@
       "last_seen_at": "2026-12-21T18:51:07+00:00",
       "status": "open",
       "closed_at": null,
-      "missing_scans": 0
+      "missing_scans": 1
     },
     {
       "id": "lever:humble-robotics:01948ad0-47d3-48c0-9961-340c0d8e6aeb",
@@ -9646,7 +9527,8 @@
         "Graduate student eligibility mentioned; verify dates",
         "Summer dates need confirmation",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 48.08,
@@ -9663,8 +9545,8 @@
       "modified_at": "",
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9690,7 +9572,8 @@
         "Graduate student eligibility mentioned; verify dates",
         "Summer dates need confirmation",
         "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
+        "Relevant responsibilities found in description; review requirements",
+        "Annualized figure; verify actual internship hourly rate"
       ],
       "pay": {
         "hourly_min": 48.08,
@@ -9707,8 +9590,8 @@
       "modified_at": "",
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10896,8 +10779,8 @@
       "modified_at": "",
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11072,8 +10955,8 @@
       "modified_at": "2026-12-01T17:31:22-05:00",
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11118,7 +11001,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T02:40:17+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11162,7 +11045,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T23:41:11+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11206,7 +11089,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T00:22:17+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11250,7 +11133,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T00:22:17+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11292,7 +11175,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11334,7 +11217,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11376,7 +11259,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11418,7 +11301,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11503,7 +11386,7 @@
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11675,8 +11558,8 @@
       "modified_at": "",
       "first_seen": "2026-11-12",
       "first_seen_at": "2026-11-12T18:49:49+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11719,7 +11602,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11762,7 +11645,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11805,7 +11688,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11848,7 +11731,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11933,8 +11816,8 @@
       "modified_at": "",
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11976,8 +11859,8 @@
       "modified_at": "",
       "first_seen": "2026-11-27",
       "first_seen_at": "2026-11-27T18:51:03+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12242,49 +12125,6 @@
       "missing_scans": 0
     },
     {
-      "id": "greenhouse:parallel:5275719007",
-      "company": "Parallel Systems",
-      "sector": "Potential AI / data / technology",
-      "stage": "Unclassified",
-      "aggregated": false,
-      "source": "directory:greenhouse:parallel",
-      "ats": "greenhouse",
-      "title": "Product Management Intern",
-      "location": "Los Angeles, CA",
-      "department": "Product & Programs",
-      "url": "https://boards.greenhouse.io/parallel/jobs/5275719007?gh_jid=5275719007",
-      "focus": [
-        "Applied Research / Modeling"
-      ],
-      "score": 69,
-      "reasons": [
-        "Analytical responsibilities in description matches Applied Research / Modeling",
-        "Summer dates need confirmation",
-        "Relevant analytical methods or tools mentioned",
-        "Relevant responsibilities found in description; review requirements"
-      ],
-      "pay": {
-        "hourly_min": 50.0,
-        "hourly_max": 50.0,
-        "basis": "stated_hourly"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Applied Research / Modeling",
-      "description_status": "full",
-      "match_source": "Analytical responsibilities in description",
-      "method_signal_count": 0,
-      "posted_at": "2026-10-26T17:53:37-04:00",
-      "modified_at": "2026-10-26T17:53:37-04:00",
-      "first_seen": "2026-11-01",
-      "first_seen_at": "2026-11-01T02:04:50+00:00",
-      "last_seen": "2026-12-20",
-      "last_seen_at": "2026-12-20T06:06:35+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
-    },
-    {
       "id": "ashby:physicalintelligence:0bcf909e-b38b-4276-91a1-e55c4c56a33a",
       "company": "Physical Intelligence",
       "sector": "Potential AI / data / technology",
@@ -12408,7 +12248,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T21:34:16+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13483,8 +13323,8 @@
       "modified_at": "2026-10-07T13:29:46-04:00",
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
-      "last_seen": "2026-12-21",
-      "last_seen_at": "2026-12-21T18:51:07+00:00",
+      "last_seen": "2026-12-23",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13742,7 +13582,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13784,7 +13624,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T14:01:06+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13827,7 +13667,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T00:22:17+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13956,7 +13796,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T19:01:32+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13998,7 +13838,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -14040,7 +13880,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T13:45:24+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -14082,52 +13922,10 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T22:41:41+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:42fef0668b73e06a477269ef",
-      "company": "**Leidos**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Data Engineer Intern",
-      "location": "Fort Belvoir, VA",
-      "department": "",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704?utm_source=zapply",
-      "focus": [
-        "Data Engineering"
-      ],
-      "score": 63,
-      "reasons": [
-        "Role title matches Data Engineering",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Data Engineering",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-18",
-      "first_seen_at": "2026-12-18T06:27:26+00:00",
-      "last_seen": "2026-12-22",
-      "last_seen_at": "2026-12-22T21:52:42+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:3baaa5d0417f28ce80ef7547",
@@ -14166,7 +13964,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -14208,52 +14006,10 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:d762f71e4a29a9491b37bca0",
-      "company": "**Lockheed Martin**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "Systems Engineer (Modeling & Simulation) - Intern",
-      "location": "Moorestown, NJ",
-      "department": "",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382525?utm_source=zapply",
-      "focus": [
-        "Applied Research / Modeling"
-      ],
-      "score": 63,
-      "reasons": [
-        "Role title matches Applied Research / Modeling",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Applied Research / Modeling",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-18",
-      "first_seen_at": "2026-12-18T06:27:26+00:00",
-      "last_seen": "2026-12-22",
-      "last_seen_at": "2026-12-22T21:52:42+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:774eb6fb15cd2d77cefecd24",
@@ -14292,7 +14048,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -14333,7 +14089,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T02:59:58+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -14374,7 +14130,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-23",
-      "last_seen_at": "2026-12-23T01:42:22+00:00",
+      "last_seen_at": "2026-12-23T02:08:08+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -26983,6 +26739,48 @@
       "missing_scans": 2
     },
     {
+      "id": "community:zapply-2027:035aef0f0c802ba773651ee6",
+      "company": "**Bloom Energy**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Procurement Data Analyst Intern",
+      "location": "San Jose, California",
+      "department": "",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply",
+      "focus": [
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Analytics / BI",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-18",
+      "first_seen_at": "2026-12-18T06:27:26+00:00",
+      "last_seen": "2026-12-22",
+      "last_seen_at": "2026-12-22T21:52:42+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
+      "missing_scans": 2
+    },
+    {
       "id": "community:zapply-2027:089358a848cc1d9936a3022b",
       "company": "**Bloom Energy**",
       "sector": "Cross-industry",
@@ -28458,6 +28256,48 @@
       "missing_scans": 2
     },
     {
+      "id": "community:zapply-2027:030772b154334c2de2412a3e",
+      "company": "**CrowdStrike**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Marketing and Analytics Launch Intern",
+      "location": "Sunnyvale, CA",
+      "department": "",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600?utm_source=zapply",
+      "focus": [
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Analytics / BI",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-18",
+      "first_seen_at": "2026-12-18T06:27:26+00:00",
+      "last_seen": "2026-12-22",
+      "last_seen_at": "2026-12-22T21:52:42+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
+      "missing_scans": 2
+    },
+    {
       "id": "community:zapply-2027:16344f8183859146c1c9c424",
       "company": "**CrowdStrike**",
       "sector": "Cross-industry",
@@ -29720,6 +29560,49 @@
       "last_seen_at": "2026-12-18T01:43:21+00:00",
       "status": "closed",
       "closed_at": "2026-12-18",
+      "missing_scans": 2
+    },
+    {
+      "id": "community:zapply-2027:c6b096880d5dea4320436c35",
+      "company": "**Intel**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Data Science and Analytics Graduate Intern New 2027",
+      "location": "US, Oregon, Hillsboro",
+      "department": "",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply",
+      "focus": [
+        "Data Science / ML",
+        "Analytics / BI"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Data Science / ML, Analytics / BI",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Data Science / ML",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-18",
+      "first_seen_at": "2026-12-18T06:27:26+00:00",
+      "last_seen": "2026-12-22",
+      "last_seen_at": "2026-12-22T21:52:42+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
       "missing_scans": 2
     },
     {
@@ -32501,6 +32384,48 @@
       "last_seen_at": "2026-12-15T15:39:50+00:00",
       "status": "closed",
       "closed_at": "2026-12-16",
+      "missing_scans": 2
+    },
+    {
+      "id": "community:zapply-2027:4c550ef7cfaaf6d03767ef92",
+      "company": "**Moderna**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "2027 Intern, Global Safety Epidemiology, Infectious Rare Disease",
+      "location": "Cambridge, Massachusetts,...",
+      "department": "",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390?utm_source=zapply",
+      "focus": [
+        "Epidemiology / RWE / HEOR"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Epidemiology / RWE / HEOR",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Epidemiology / RWE / HEOR",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-22",
+      "first_seen_at": "2026-12-22T21:33:38+00:00",
+      "last_seen": "2026-12-22",
+      "last_seen_at": "2026-12-22T21:52:42+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
       "missing_scans": 2
     },
     {
@@ -39738,6 +39663,49 @@
       "missing_scans": 2
     },
     {
+      "id": "greenhouse:parallel:5275719007",
+      "company": "Parallel Systems",
+      "sector": "Potential AI / data / technology",
+      "stage": "Unclassified",
+      "aggregated": false,
+      "source": "directory:greenhouse:parallel",
+      "ats": "greenhouse",
+      "title": "Product Management Intern",
+      "location": "Los Angeles, CA",
+      "department": "Product & Programs",
+      "url": "https://boards.greenhouse.io/parallel/jobs/5275719007?gh_jid=5275719007",
+      "focus": [
+        "Applied Research / Modeling"
+      ],
+      "score": 69,
+      "reasons": [
+        "Analytical responsibilities in description matches Applied Research / Modeling",
+        "Summer dates need confirmation",
+        "Relevant analytical methods or tools mentioned",
+        "Relevant responsibilities found in description; review requirements"
+      ],
+      "pay": {
+        "hourly_min": 50.0,
+        "hourly_max": 50.0,
+        "basis": "stated_hourly"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Applied Research / Modeling",
+      "description_status": "full",
+      "match_source": "Analytical responsibilities in description",
+      "method_signal_count": 0,
+      "posted_at": "2026-10-26T17:53:37-04:00",
+      "modified_at": "2026-10-26T17:53:37-04:00",
+      "first_seen": "2026-11-01",
+      "first_seen_at": "2026-11-01T02:04:50+00:00",
+      "last_seen": "2026-12-20",
+      "last_seen_at": "2026-12-20T06:06:35+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
+      "missing_scans": 2
+    },
+    {
       "id": "lever:researchinnovations.com:a89efcb2-9e6c-44fe-8441-cf12dc3a1181",
       "company": "Research Innovations",
       "sector": "Potential life sciences / health",
@@ -43228,6 +43196,48 @@
       "missing_scans": 2
     },
     {
+      "id": "community:zapply-2027:42fef0668b73e06a477269ef",
+      "company": "**Leidos**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Data Engineer Intern",
+      "location": "Fort Belvoir, VA",
+      "department": "",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704?utm_source=zapply",
+      "focus": [
+        "Data Engineering"
+      ],
+      "score": 63,
+      "reasons": [
+        "Role title matches Data Engineering",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Data Engineering",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-18",
+      "first_seen_at": "2026-12-18T06:27:26+00:00",
+      "last_seen": "2026-12-22",
+      "last_seen_at": "2026-12-22T21:52:42+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
+      "missing_scans": 2
+    },
+    {
       "id": "community:zapply-2027:5da1125b5a84fd5b61fc1369",
       "company": "**Leidos**",
       "sector": "Cross-industry",
@@ -43435,6 +43445,48 @@
       "last_seen_at": "2026-12-04T23:48:36+00:00",
       "status": "closed",
       "closed_at": "2026-12-05",
+      "missing_scans": 2
+    },
+    {
+      "id": "community:zapply-2027:d762f71e4a29a9491b37bca0",
+      "company": "**Lockheed Martin**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "Systems Engineer (Modeling & Simulation) - Intern",
+      "location": "Moorestown, NJ",
+      "department": "",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382525?utm_source=zapply",
+      "focus": [
+        "Applied Research / Modeling"
+      ],
+      "score": 63,
+      "reasons": [
+        "Role title matches Applied Research / Modeling",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Applied Research / Modeling",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-18",
+      "first_seen_at": "2026-12-18T06:27:26+00:00",
+      "last_seen": "2026-12-22",
+      "last_seen_at": "2026-12-22T21:52:42+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-23",
       "missing_scans": 2
     },
     {
@@ -44745,11 +44797,13 @@
   ],
   "health": [
     {
-      "company": "10x Genomics",
-      "id": "10xgenomics",
-      "ats": "greenhouse",
-      "status": "error",
-      "message": "HTTP Error 404: Not Found"
+      "company": "insitro",
+      "id": "insitro",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Startup / growth"
     },
     {
       "company": "Sana Biotechnology",
@@ -44761,13 +44815,11 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "insitro",
-      "id": "insitro",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 18,
-      "matches": 0,
-      "stage": "Startup / growth"
+      "company": "10x Genomics",
+      "id": "10xgenomics",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "company": "Every Cure",
@@ -44776,6 +44828,15 @@
       "status": "ok",
       "scanned": 4,
       "matches": 1,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Altos Labs",
+      "id": "altos",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
       "stage": "Startup / growth"
     },
     {
@@ -44815,15 +44876,6 @@
       "stage": "Established / other"
     },
     {
-      "company": "Altos Labs",
-      "id": "altos",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 13,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
       "company": "Arc Institute",
       "id": "arcinstitute",
       "ats": "greenhouse",
@@ -44831,15 +44883,6 @@
       "scanned": 22,
       "matches": 0,
       "stage": "Startup / growth"
-    },
-    {
-      "company": "Kyowa Kirin",
-      "id": "kyowa-kirin",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 18,
-      "matches": 0,
-      "stage": "Established / other"
     },
     {
       "company": "CareDx",
@@ -44869,27 +44912,29 @@
       "stage": "Established / other"
     },
     {
-      "company": "Benchling",
-      "id": "benchling",
-      "ats": "greenhouse",
-      "status": "error",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "company": "Elicit",
-      "id": "elicit",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 13,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
       "company": "Candid Health",
       "id": "candid",
       "ats": "ashby",
       "status": "ok",
       "scanned": 27,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Kyowa Kirin",
+      "id": "kyowa-kirin",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Established / other"
+    },
+    {
+      "company": "Vanta",
+      "id": "vanta",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 38,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -44903,22 +44948,11 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Vanta",
-      "id": "vanta",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 38,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "Figma",
-      "id": "figma",
+      "company": "Benchling",
+      "id": "benchling",
       "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 152,
-      "matches": 0,
-      "stage": "Startup / growth"
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "company": "Abridge",
@@ -44926,6 +44960,24 @@
       "ats": "ashby",
       "status": "ok",
       "scanned": 35,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Axsome Therapeutics",
+      "id": "axsome",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 105,
+      "matches": 0,
+      "stage": "Established / other"
+    },
+    {
+      "company": "Elicit",
+      "id": "elicit",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 13,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -44939,22 +44991,6 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Windsurf",
-      "id": "windsurf",
-      "ats": "ashby",
-      "status": "error",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "company": "Axsome Therapeutics",
-      "id": "axsome",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 105,
-      "matches": 0,
-      "stage": "Established / other"
-    },
-    {
       "company": "Scale AI",
       "id": "scaleai",
       "ats": "greenhouse",
@@ -44964,40 +45000,20 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Zapply 2027 broad internship feed",
-      "id": "zapply-2027",
-      "ats": "github_markdown",
-      "status": "ok",
-      "scanned": 600,
-      "matches": 78,
-      "stage": "Mixed"
+      "company": "Windsurf",
+      "id": "windsurf",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
     },
     {
-      "company": "Coinbase",
-      "id": "coinbase",
+      "company": "Figma",
+      "id": "figma",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 220,
-      "matches": 6,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "Affirm",
-      "id": "affirm",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 209,
+      "scanned": 152,
       "matches": 0,
       "stage": "Startup / growth"
-    },
-    {
-      "company": "American Institutes for Research",
-      "id": "directory:greenhouse:americaninstitutesforresearch",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 28,
-      "matches": 2,
-      "stage": "Unclassified"
     },
     {
       "company": "Perplexity",
@@ -45009,12 +45025,46 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Bayesian Health, Inc.",
-      "id": "directory:ashby:bayesianhealth",
-      "ats": "ashby",
+      "company": "1uphealth",
+      "id": "directory:greenhouse:1uphealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Coinbase",
+      "id": "coinbase",
+      "ats": "greenhouse",
       "status": "ok",
-      "scanned": 4,
-      "matches": 1,
+      "scanned": 220,
+      "matches": 6,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Zapply 2027 broad internship feed",
+      "id": "zapply-2027",
+      "ats": "github_markdown",
+      "status": "ok",
+      "scanned": 600,
+      "matches": 76,
+      "stage": "Mixed"
+    },
+    {
+      "company": "4dmoleculartherapeutics",
+      "id": "directory:greenhouse:4dmoleculartherapeutics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Acacia Animal Hospital - Pompano Beach",
+      "id": "directory:greenhouse:acaciavpp",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45027,22 +45077,29 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "avelios-medical",
-      "id": "directory:ashby:avelios-medical",
-      "ats": "ashby",
+      "company": "Accompany Health",
+      "id": "directory:lever:accompanyhealth",
+      "ats": "lever",
       "status": "ok",
-      "scanned": 50,
-      "matches": 2,
+      "scanned": 0,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "BioMed Realty",
-      "id": "directory:greenhouse:biomedrealty",
+      "company": "Adelphi Research",
+      "id": "directory:greenhouse:adelphiresearch",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Affirm",
+      "id": "affirm",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 15,
-      "matches": 1,
-      "stage": "Unclassified"
+      "scanned": 209,
+      "matches": 0,
+      "stage": "Startup / growth"
     },
     {
       "company": "Stripe",
@@ -45054,12 +45111,30 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "corcepttherapeutics",
-      "id": "directory:greenhouse:corcepttherapeutics",
+      "company": "Alamar Biosciences",
+      "id": "directory:greenhouse:alamarbiosciences",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 61,
-      "matches": 5,
+      "scanned": 26,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "adamsclinical",
+      "id": "directory:greenhouse:adamsclinical",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 40,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Abby Care",
+      "id": "directory:ashby:abby-care",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 34,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45072,75 +45147,75 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Legend Biotech US",
-      "id": "directory:greenhouse:legendcareers",
+      "company": "Alpha Financial Markets Consulting - Early Careers",
+      "id": "directory:greenhouse:alphafmcrolesearlycareers",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 96,
-      "matches": 6,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "tactilemedical",
-      "id": "directory:greenhouse:tactilemedical",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 77,
-      "matches": 6,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "C3 AI Ascend Internship Program: Summer 2026",
-      "id": "directory:greenhouse:c3ascend",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 3,
-      "matches": 2,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Qube Research & Technologies",
-      "id": "directory:greenhouse:quberesearchandtechnologies",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 206,
+      "scanned": 7,
       "matches": 4,
       "stage": "Unclassified"
     },
     {
-      "company": "Tahoe Therapeutics",
-      "id": "directory:lever:tahoebio-ai",
+      "company": "Alleviate Health",
+      "id": "directory:ashby:alleviatehealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "AniMed Animal Hospital",
+      "id": "directory:greenhouse:animed",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "applytopassagehealth",
+      "id": "directory:greenhouse:applytopassagehealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Arbital Health",
+      "id": "directory:lever:arbitalhealth",
       "ats": "lever",
       "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Ark Veterinary Hospital & Urgent Care",
+      "id": "directory:greenhouse:ark",
+      "ats": "greenhouse",
+      "status": "ok",
       "scanned": 4,
-      "matches": 1,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "C3 AI",
-      "id": "directory:greenhouse:c3iot",
+      "company": "American Institutes for Research",
+      "id": "directory:greenhouse:americaninstitutesforresearch",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 88,
+      "scanned": 28,
       "matches": 2,
       "stage": "Unclassified"
     },
     {
-      "company": "Forma.ai - India Campus",
-      "id": "directory:greenhouse:formaaiinc3",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 2,
-      "matches": 2,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Hive Financial Systems",
-      "id": "directory:greenhouse:hivefinancialsystems",
+      "company": "Aspect Biosystems",
+      "id": "directory:greenhouse:aspectbiosystems",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 7,
-      "matches": 2,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45153,48 +45228,75 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Peec AI",
-      "id": "directory:ashby:peec",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 35,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Dedale Intelligence",
-      "id": "directory:ashby:dedale-intelligence",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 30,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Shift Technology",
-      "id": "directory:greenhouse:shifttechnology",
+      "company": "arspharmaceuticalsoperationsinc",
+      "id": "directory:greenhouse:arspharmaceuticalsoperationsinc",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 16,
-      "matches": 2,
+      "scanned": 14,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "queracomputinginc",
-      "id": "directory:greenhouse:queracomputinginc",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 87,
-      "matches": 4,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Toyota Research Institute",
-      "id": "directory:lever:tri",
+      "company": "Assurance Careers",
+      "id": "directory:lever:assurance",
       "ats": "lever",
       "status": "ok",
-      "scanned": 55,
-      "matches": 27,
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Azurity Pharmaceuticals - India",
+      "id": "directory:greenhouse:azuritypharmaceuticalsindia",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "AXIS Teletherapy",
+      "id": "directory:greenhouse:axisteletherapy",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 29,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "avalotherapeutics",
+      "id": "directory:greenhouse:avalotherapeutics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 15,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "August Bioservices",
+      "id": "directory:lever:augustbioservices",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 35,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "anglicare",
+      "id": "directory:workday:anglicare.wd105.myworkdayjobs.com:Anglicare_Careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Beam Healthcare",
+      "id": "directory:greenhouse:beamhealthcare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45207,6 +45309,1436 @@
       "stage": "Startup / growth"
     },
     {
+      "company": "BIO",
+      "id": "directory:ashby:bio",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Better Health",
+      "id": "directory:ashby:joinbetter",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Biofourmis",
+      "id": "directory:greenhouse:biofourmis",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "bioptimus8",
+      "id": "directory:greenhouse:bioptimus8",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Blackbird Health",
+      "id": "directory:greenhouse:blackbirdhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 100,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Blossom Health",
+      "id": "directory:ashby:blossom-health",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Boulder Care",
+      "id": "directory:greenhouse:bouldercare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "braveheartbio",
+      "id": "directory:greenhouse:braveheartbio",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "aoncology",
+      "id": "directory:workday:aoncology.wd12.myworkdayjobs.com:Aoncology_Careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 30,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Bubble Skincare",
+      "id": "directory:greenhouse:bubbleskincare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Broadsign Careers",
+      "id": "directory:greenhouse:broadsign",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cajal Therapeutics",
+      "id": "directory:greenhouse:cajal-tx",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Capricor Therapeutics",
+      "id": "directory:lever:capricor",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "adventhealth",
+      "id": "directory:workday:adventhealth.wd12.myworkdayjobs.com:AH_External_Career_Site",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 40,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Careers at Libra Group",
+      "id": "directory:greenhouse:thelibragroup",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Career Team",
+      "id": "directory:greenhouse:careerteam",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 42,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Backpack Healthcare",
+      "id": "directory:greenhouse:hellobackpack",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 25,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Care Access",
+      "id": "directory:greenhouse:careaccess",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 35,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Merck / MSD",
+      "id": "merck",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "careers.azx.io",
+      "id": "directory:ashby:careers.azx.io",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Biointellisense",
+      "id": "directory:lever:biointellisense",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Careway Health",
+      "id": "directory:ashby:careway",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cellular Intelligence",
+      "id": "directory:ashby:cellular-intelligence",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Carelinks ABA",
+      "id": "directory:lever:carelinks-aba",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 50,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "cipherhealth",
+      "id": "directory:greenhouse:cipherhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Centrum Health",
+      "id": "directory:greenhouse:centrumhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 17,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "BAYADA Home Health Care",
+      "id": "directory:greenhouse:bayada",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2485,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Clarify Health",
+      "id": "directory:lever:clarifyhealth",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ClearView Healthcare Partners",
+      "id": "directory:greenhouse:clearviewhealthcarepartners",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 28,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Clinical Health Network For Transformation",
+      "id": "directory:lever:clinicalhealthnetworkfortransformation",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cofertility",
+      "id": "directory:greenhouse:cofertility",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Coldwater Veterinary Hospital",
+      "id": "directory:greenhouse:coldwater",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Compass Health Center",
+      "id": "directory:greenhouse:compasshealthcenter",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 105,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "conduit-health",
+      "id": "directory:ashby:conduit-health",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Countryside Veterinary Hospital",
+      "id": "directory:greenhouse:countryside",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Circle Pharma",
+      "id": "directory:lever:circlepharma",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "crescendohealth",
+      "id": "directory:greenhouse:crescendohealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "carilionclinic",
+      "id": "directory:workday:carilionclinic.wd12.myworkdayjobs.com:External_Careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 40,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Crossroads Health",
+      "id": "directory:greenhouse:crossroadshealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Benchmark Physical Therapy",
+      "id": "directory:greenhouse:benchmarkpt",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 369,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "agilonhealth",
+      "id": "directory:workday:agilonhealth.wd1.myworkdayjobs.com:External",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "decodahealth",
+      "id": "directory:ashby:decodahealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Convergent Research",
+      "id": "directory:lever:convergentresearch",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 27,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Daniels Health",
+      "id": "directory:lever:daniels-sharpsmart",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Echo Neurotechnologies",
+      "id": "directory:ashby:echo",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "doxo Careers",
+      "id": "directory:greenhouse:doxo",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Eli Health",
+      "id": "directory:ashby:eli",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "discmedicine",
+      "id": "directory:greenhouse:discmedicine",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 27,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Element Biosciences",
+      "id": "directory:greenhouse:elementbiosciences",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 15,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Charlie Health",
+      "id": "directory:greenhouse:charliehealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 287,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "eGenesis",
+      "id": "directory:lever:egenesisbio",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Emora Health",
+      "id": "directory:ashby:emora-health",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "definiumtherapeutics",
+      "id": "directory:greenhouse:definiumtherapeutics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 24,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Epicrispr Biotechnologies",
+      "id": "directory:greenhouse:epicbio",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Ennoble Care",
+      "id": "directory:greenhouse:ennoblecare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 157,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Festival Veterinary Clinic",
+      "id": "directory:greenhouse:festival",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "FIND Healthcareers",
+      "id": "directory:greenhouse:find",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Flagler Health",
+      "id": "directory:ashby:flaglerhealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 20,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "eyecarecenter",
+      "id": "directory:greenhouse:eyecarecenter",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 33,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Foresight Mental Health",
+      "id": "directory:greenhouse:foresightmentalhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Formation Bio",
+      "id": "directory:greenhouse:formationbio",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Florence Healthcare - US",
+      "id": "directory:greenhouse:florencehealthcare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "fractylhealthinc",
+      "id": "directory:greenhouse:fractylhealthinc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Further Early Career Opportunities",
+      "id": "directory:greenhouse:furtherearlycareer",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Garners Ferry Animal Hospital",
+      "id": "directory:greenhouse:garners",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Generac",
+      "id": "directory:greenhouse:generac",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "athenahealth",
+      "id": "directory:workday:athenahealth.wd1.myworkdayjobs.com:External",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "GenBio AI",
+      "id": "directory:lever:genbio",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "General Interest",
+      "id": "directory:greenhouse:general",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "FronteraCare",
+      "id": "directory:greenhouse:fronteracare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 19,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "General Atlantic",
+      "id": "directory:greenhouse:generalatlantic",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Generator Health",
+      "id": "directory:ashby:generatorhealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "General Medicine",
+      "id": "directory:ashby:general-medicine",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Geneva Trading",
+      "id": "directory:greenhouse:genevatrading",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "generalrobotics",
+      "id": "directory:ashby:generalrobotics",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Golden Customer Care",
+      "id": "directory:greenhouse:goldencustomercare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Gracious Hospitality Management",
+      "id": "directory:greenhouse:gracioushospitality",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Glass Health Inc.",
+      "id": "directory:lever:glass-health-inc",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "estiahealth",
+      "id": "directory:workday:estiahealth.wd105.myworkdayjobs.com:Estia_Health_Careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "GridCARE",
+      "id": "directory:ashby:gridcare",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "GT Bio",
+      "id": "directory:ashby:gt-bio",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Harvester Veterinary Hospital of Burr Ridge",
+      "id": "directory:greenhouse:burr",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Habitat Health",
+      "id": "directory:greenhouse:habitathealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 33,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "HealthLeap",
+      "id": "directory:ashby:healthleap",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Health Services Advisory Group, Inc.",
+      "id": "directory:lever:hsag",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Herewith Caregivers",
+      "id": "directory:greenhouse:herewithgmbh",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "headlandsresearch",
+      "id": "directory:greenhouse:headlandsresearch",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 65,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "healthverity",
+      "id": "directory:greenhouse:healthverity",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Hike Medical",
+      "id": "directory:ashby:hike-medical",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Hive Health",
+      "id": "directory:ashby:hivehealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Immunefi",
+      "id": "directory:greenhouse:immunefi",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "HRL Laboratories",
+      "id": "directory:lever:dodmg",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 25,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "In Compass Health",
+      "id": "directory:lever:incompasshealth",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 37,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "inhometherapy",
+      "id": "directory:greenhouse:inhometherapy",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 53,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "integralmolecular",
+      "id": "directory:greenhouse:integralmolecular",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "interwellhealth",
+      "id": "directory:greenhouse:interwellhealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "J2 Health",
+      "id": "directory:greenhouse:j2health",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ironwoodpharmaceuticals",
+      "id": "directory:greenhouse:ironwoodpharmaceuticals",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Judi Health",
+      "id": "directory:greenhouse:capitalrx",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "K Health",
+      "id": "directory:greenhouse:khealthcareers",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "genomines",
+      "id": "directory:lever:genomines",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "KCAS Bio",
+      "id": "directory:lever:kcasbio",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "kincellbio",
+      "id": "directory:greenhouse:kincellbio",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "kurosbiosciencesinc",
+      "id": "directory:greenhouse:kurosbiosciencesinc",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "knithealth",
+      "id": "directory:greenhouse:knithealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Korro Bio",
+      "id": "directory:lever:korrobio",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Lark Health",
+      "id": "directory:ashby:lark",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "lakeforestanimalhospital",
+      "id": "directory:greenhouse:lakeforestanimalhospital",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "lenusehealth",
+      "id": "directory:greenhouse:lenusehealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Leading Educators Careers",
+      "id": "directory:greenhouse:leadingeducators",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "linkhealth",
+      "id": "directory:greenhouse:linkhealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "LifeStance Health",
+      "id": "directory:ashby:lifestance",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Lyra Health",
+      "id": "directory:ashby:lyrahealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Machine Intelligence Research Institute",
+      "id": "directory:ashby:miri",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "manhattaninstituteforpolicyresearchinc",
+      "id": "directory:greenhouse:manhattaninstituteforpolicyresearchinc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "honorhealth",
+      "id": "directory:workday:honorhealth.wd12.myworkdayjobs.com:HonorHealth_careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 40,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "luminishealth",
+      "id": "directory:greenhouse:luminishealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 432,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Marvin Behavioral Health",
+      "id": "directory:ashby:meetmarvin",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Maximus Health, Inc.",
+      "id": "directory:ashby:maximustribe",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "mbxbiosciences",
+      "id": "directory:greenhouse:mbxbiosciences",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Medical Informatics Engineering/Enterprise Health",
+      "id": "directory:greenhouse:medicalinformaticsengineering",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Midi Health",
+      "id": "directory:greenhouse:midihealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 53,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "mirumpharmaceuticals",
+      "id": "directory:greenhouse:mirumpharmaceuticals",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 24,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "corrohealth",
+      "id": "directory:workday:corrohealth.wd1.myworkdayjobs.com:Corro",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "LRDG Language Research Development Group",
+      "id": "directory:lever:lrdgonline",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Molecule Software",
+      "id": "directory:ashby:molecule-software",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "moodhealth",
+      "id": "directory:greenhouse:moodhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 19,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "MTS Health Partners, L.P.",
+      "id": "directory:lever:mtspartners",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "N1 Health",
+      "id": "directory:lever:algorex",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "neptunemedical",
+      "id": "directory:greenhouse:neptunemedical",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Neuroscale AI",
+      "id": "directory:ashby:neuroscale",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Niagen Bioscience",
+      "id": "directory:lever:niagenbioscience",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Next Health",
+      "id": "directory:lever:next-health",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "dulyhealthandcare",
+      "id": "directory:workday:dulyhealthandcare.wd1.myworkdayjobs.com:Duly",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "noctrixhealth",
+      "id": "directory:greenhouse:noctrixhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 15,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "oculartherapeutix",
+      "id": "directory:greenhouse:oculartherapeutix",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "nosisbio",
+      "id": "directory:ashby:nosisbio",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "olaplexcareers",
+      "id": "directory:greenhouse:olaplexcareers",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "omnicomhealth",
+      "id": "directory:greenhouse:omnicomhealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Onos Health",
+      "id": "directory:ashby:onoshealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "optimalcare",
+      "id": "directory:greenhouse:optimalcare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 34,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Orbit Neuro Co.",
+      "id": "directory:ashby:orbit",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ossiumhealth",
+      "id": "directory:greenhouse:ossiumhealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Output Biosciences",
+      "id": "directory:ashby:output",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "pagerhealth",
+      "id": "directory:greenhouse:pagerhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Paradigm Health",
+      "id": "directory:ashby:paradigm-health",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "healthcatalyst",
+      "id": "directory:workday:healthcatalyst.wd5.myworkdayjobs.com:healthcatalystcareers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "DexCare",
+      "id": "directory:lever:dexcarehealth",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Paratek Pharmaceuticals",
+      "id": "directory:greenhouse:paratekpharmaceuticals",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 35,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "phasebiolabs",
+      "id": "directory:ashby:phasebiolabs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "pivotbio",
+      "id": "directory:greenhouse:pivotbio",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Porter Cares, Inc.",
+      "id": "directory:lever:porter",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Genesis Global",
+      "id": "directory:lever:genesis",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "primemedicine",
+      "id": "directory:greenhouse:primemedicine",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "procaresolutions",
+      "id": "directory:greenhouse:procaresolutions",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "jeffersonhealth",
+      "id": "directory:workday:jeffersonhealth.wd5.myworkdayjobs.com:ThomasJeffersonExternal",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "project44 Careers",
+      "id": "directory:greenhouse:project44opportunities",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "protaratherapeutics",
+      "id": "directory:greenhouse:protaratherapeutics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ProTrials Research, Inc.",
+      "id": "directory:lever:protrials",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "PursueCare",
+      "id": "directory:greenhouse:pursuecare",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "QuantHealth",
+      "id": "directory:greenhouse:quanthealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Rapid Micro Biosystems",
+      "id": "directory:lever:rapidmicrobio",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "remedyhomehealthcare",
+      "id": "directory:greenhouse:remedyhomehealthcare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Research Innovations",
+      "id": "directory:lever:researchinnovations.com",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
       "company": "revolutionmedicines",
       "id": "directory:greenhouse:revolutionmedicines",
       "ats": "greenhouse",
@@ -45216,48 +46748,1134 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Simbe Robotics",
-      "id": "directory:lever:simberobotics",
-      "ats": "lever",
-      "status": "ok",
-      "scanned": 17,
-      "matches": 2,
-      "stage": "Unclassified"
+      "company": "Rythm Health",
+      "id": "directory:ashby:rythm",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
     },
     {
-      "company": "capitaltg",
-      "id": "directory:greenhouse:capitaltg",
+      "company": "PatientPoint",
+      "id": "directory:greenhouse:patientpoint",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 15,
-      "matches": 2,
+      "scanned": 25,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "constellationspace",
-      "id": "directory:ashby:constellationspace",
+      "company": "Sandstone Care",
+      "id": "directory:greenhouse:sandstonecare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "salma-health",
+      "id": "directory:ashby:salma-health",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 4,
-      "matches": 1,
+      "scanned": 32,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "Jomboy Media",
-      "id": "directory:greenhouse:jomboymedia",
+      "company": "sandstonecarerichmond",
+      "id": "directory:greenhouse:sandstonecarerichmond",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "sendabiosciences",
+      "id": "directory:greenhouse:sendabiosciences",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Sevaro - Physician/Clinical Roles",
+      "id": "directory:ashby:brunswick",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "scientech-research",
+      "id": "directory:ashby:scientech-research",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "mercycare",
+      "id": "directory:workday:mercycare.wd5.myworkdayjobs.com:Mercy_Cedar_Rapids_Careers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "cancerresearchuk",
+      "id": "directory:workday:cancerresearchuk.wd3.myworkdayjobs.com:External_Careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Roshal Health",
+      "id": "directory:lever:roshalimaging",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 133,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Shields Health Solutions",
+      "id": "directory:greenhouse:shieldshealthsolutions",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 81,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Smile Digital Health",
+      "id": "directory:lever:smiledigitalhealth",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Simtra BioPharma Solutions",
+      "id": "directory:greenhouse:simtrabps",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 82,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "sonymusiccareersitaly",
+      "id": "directory:greenhouse:sonymusiccareersitaly",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "stridehealth",
+      "id": "directory:greenhouse:stridehealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Spin Careers",
+      "id": "directory:greenhouse:spin",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "springsworkstherapeutics",
+      "id": "directory:greenhouse:springsworkstherapeutics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "solmentalhealth",
+      "id": "directory:greenhouse:solmentalhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 53,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "stylusmedicine",
+      "id": "directory:greenhouse:stylusmedicine",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "steadfasthealth",
+      "id": "directory:greenhouse:steadfasthealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Synthesis Health",
+      "id": "directory:greenhouse:synthesishealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Symbiotic",
+      "id": "directory:ashby:symbiotic",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Talkspace Remote Therapist Roles",
+      "id": "directory:greenhouse:talkspacetherapist",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 48,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Tava Health",
+      "id": "directory:ashby:tavahealth",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Tembo-Health",
+      "id": "directory:ashby:tembo-health",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Tilde Research",
+      "id": "directory:ashby:tilderesearch",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "The Generalist Company Ltd",
+      "id": "directory:ashby:tgc",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "thomasvillechildcare",
+      "id": "directory:greenhouse:thomasvillechildcare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "neurocrine",
+      "id": "directory:workday:neurocrine.wd5.myworkdayjobs.com:Neurocrinecareers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "theoncologyinstitute",
+      "id": "directory:greenhouse:theoncologyinstitute",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 65,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "tpgcareers",
+      "id": "directory:greenhouse:tpgcareers",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Trella Health",
+      "id": "directory:greenhouse:trellahealth",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "TULA Skincare",
+      "id": "directory:greenhouse:tula",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "ultragenyxpharmaceutical",
+      "id": "directory:greenhouse:ultragenyxpharmaceutical",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Valera Health",
+      "id": "directory:greenhouse:valerahealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Twist Bioscience",
+      "id": "directory:greenhouse:twistbioscience",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 67,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "upwardhealth",
+      "id": "directory:greenhouse:upwardhealth",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 49,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "vascularcarect",
+      "id": "directory:greenhouse:vascularcarect",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Verse Medical",
+      "id": "directory:ashby:versemedical",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 33,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Vera Therapeutics, Inc.",
+      "id": "directory:greenhouse:veratherapeuticsinc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Vitable Health",
+      "id": "directory:greenhouse:vitablehealth",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Vir Biotechnology",
+      "id": "directory:greenhouse:virbiotechnologyinc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 21,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Vivian Health",
+      "id": "directory:greenhouse:vivian",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "vitalfarmsinternalcrew",
+      "id": "directory:greenhouse:vitalfarmsinternalcrew",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "nutexhealth",
+      "id": "directory:workday:nutexhealth.wd503.myworkdayjobs.com:nutexhealthcareers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Welbehealth Non Sponsored Board",
+      "id": "directory:greenhouse:jobboard",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "watchmakergenomics",
+      "id": "directory:greenhouse:watchmakergenomics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Triveni Bio",
+      "id": "directory:lever:trivenibio",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "westcoastchildrensclinic",
+      "id": "directory:greenhouse:westcoastchildrensclinic",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Yarrow Biotechnology",
+      "id": "directory:greenhouse:yarrowbiotechnology",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Woven Care",
+      "id": "directory:greenhouse:wovencare",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 51,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Xenon Pharmaceuticals",
+      "id": "directory:ashby:xenon",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 47,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "valleyhealth",
+      "id": "directory:workday:valleyhealth.wd12.myworkdayjobs.com:Valley_Health_System_Careers_",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "3Cloud",
+      "id": "directory:greenhouse:3cloud",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 44,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Additive AI",
+      "id": "directory:ashby:additiveai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Aer Lingus Technology Recruitment",
+      "id": "directory:greenhouse:aerlingus",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "absentia-labs",
+      "id": "directory:ashby:absentia-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "airspace-intelligence.com",
+      "id": "directory:ashby:airspace-intelligence.com",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 38,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Agility Robotics",
+      "id": "directory:greenhouse:agilityrobotics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 58,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "alpha-design-ai-inc",
+      "id": "directory:ashby:alpha-design-ai-inc",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 20,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ambient.ai",
+      "id": "directory:ashby:ambient.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 22,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Alex AI",
+      "id": "directory:ashby:alexai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Aperture Labs",
+      "id": "directory:greenhouse:aperture",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Arena Intelligence, Inc.",
+      "id": "directory:ashby:arena",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 24,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Arkose Labs - India",
+      "id": "directory:greenhouse:arkoselabsindia",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Anchorage Digital",
+      "id": "directory:lever:anchorage",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Ascend Analytics",
+      "id": "directory:greenhouse:ascendanalytics",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "ava-labs",
+      "id": "directory:ashby:ava-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Apollo Information Systems",
+      "id": "directory:ashby:apollo-information-systems",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Atomic Machines",
+      "id": "directory:greenhouse:atomicmachines",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "backflip.ai",
+      "id": "directory:ashby:backflip.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Artificial Intelligence Underwriting Company",
+      "id": "directory:ashby:aiuc",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 20,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Beautiful.ai",
+      "id": "directory:greenhouse:beautifulai",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Zus Health",
+      "id": "directory:lever:zushealth",
+      "ats": "lever",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Baya Systems",
+      "id": "directory:greenhouse:bayasystems",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 24,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Beyond Cloud Consulting Inc.",
+      "id": "directory:lever:beyondcloudconsulting",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Bellota Labs",
+      "id": "directory:lever:bellotalabs",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "blacksemiconductor",
+      "id": "directory:ashby:blacksemiconductor",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 31,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "brm.ai",
+      "id": "directory:ashby:brm.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Blockit AI",
+      "id": "directory:ashby:blockit",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "built-robotics",
+      "id": "directory:ashby:built-robotics",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Boson AI",
+      "id": "directory:lever:bosonai",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Blumen Systems",
+      "id": "directory:ashby:blumen",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "C3 AI Ascend Internship Program: Summer 2026",
+      "id": "directory:greenhouse:c3ascend",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Celestia Labs",
+      "id": "directory:lever:celestia",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Carbon Robotics",
+      "id": "directory:greenhouse:carbonrobotics",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Cerebras Systems",
+      "id": "directory:greenhouse:cerebrassystems",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Clay Labs",
+      "id": "directory:ashby:claylabs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 54,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Citadel AI",
+      "id": "directory:ashby:citadel-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "CloudWalk",
+      "id": "directory:lever:cloudwalk",
+      "ats": "lever",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "marathonhealth",
+      "id": "directory:workday:marathonhealth.wd501.myworkdayjobs.com:Marathon-Health-Careers",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 40,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "PointClickCare",
+      "id": "directory:lever:pointclickcare",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 72,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cloud9",
+      "id": "directory:ashby:cloud9",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "CloudKitchens",
+      "id": "directory:greenhouse:css",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 26,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cockroach Labs",
+      "id": "directory:greenhouse:cockroachlabs",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Columbus Arts and Technology Academy",
+      "id": "directory:greenhouse:cata",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Coral AI",
+      "id": "directory:ashby:coralai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Contextual AI",
+      "id": "directory:greenhouse:contextualai",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "CPOHQ + Knoetic AI",
+      "id": "directory:ashby:knoetic",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Company.ai",
+      "id": "directory:ashby:company-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "CYBRET AI",
+      "id": "directory:ashby:cybret",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Coupa Software, Inc.",
+      "id": "directory:lever:coupa",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 39,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "cyber.fund",
+      "id": "directory:ashby:cyber.fund",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "volta-medical",
+      "id": "directory:lever:volta-medical",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "David AI",
+      "id": "directory:ashby:david-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 24,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Dedale Intelligence",
+      "id": "directory:ashby:dedale-intelligence",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 30,
       "matches": 1,
       "stage": "Unclassified"
     },
     {
-      "company": "Power Digital",
-      "id": "directory:greenhouse:powerdigitalmarketing",
+      "company": "Digital Extremes",
+      "id": "directory:greenhouse:digitalextremes",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 219,
-      "matches": 1,
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "DigitalBridge",
+      "id": "directory:greenhouse:digitalbridge",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Distyl AI",
+      "id": "directory:ashby:distyl",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 25,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Dusty Robotics",
+      "id": "directory:greenhouse:dustyrobotics",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Designed Conveyor Systems",
+      "id": "directory:greenhouse:designedconveyorsystems",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 20,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "EnCharge AI",
+      "id": "directory:greenhouse:enchargeai36",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 21,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Eigen Labs",
+      "id": "directory:ashby:eigen-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "emerald-ai",
+      "id": "directory:ashby:emerald-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "regeneron",
+      "id": "directory:workday:regeneron.wd1.myworkdayjobs.com:Careers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Essential AI",
+      "id": "directory:ashby:essentialai",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "ENS Labs",
+      "id": "directory:ashby:ens-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Finster AI",
+      "id": "directory:greenhouse:finsterai",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ePlus Technology, inc.",
+      "id": "directory:greenhouse:eplusinc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 44,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Evolve Tech LLC",
+      "id": "directory:ashby:evolve-tech-llc",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "faros-ai",
+      "id": "directory:ashby:faros-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "fhiaremodeling",
+      "id": "directory:ashby:fhiaremodeling",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Follett Software, LLC",
+      "id": "directory:greenhouse:follettsoftware",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "onehealthineers",
+      "id": "directory:workday:onehealthineers.wd3.myworkdayjobs.com:SHSJB",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Flink Robotics",
+      "id": "directory:ashby:flink",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Future Secure AI",
+      "id": "directory:greenhouse:futuresecureai",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Gimlet Labs",
+      "id": "directory:ashby:gimlet",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 22,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Foresite Labs (Stealth Co)",
+      "id": "directory:ashby:foresite-labs-fl2024-006",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Foundry Robotics Inc.",
+      "id": "directory:ashby:foundry-robotics",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 30,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "guidelabs.ai",
+      "id": "directory:ashby:guidelabs.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45270,12 +47888,651 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Climate First Bank",
-      "id": "directory:greenhouse:climatefirstbank",
+      "company": "Gradient Labs",
+      "id": "directory:ashby:gradient-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Heron Data",
+      "id": "directory:ashby:herondata",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Gauss Labs",
+      "id": "directory:lever:gausslabs",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Hayden AI",
+      "id": "directory:ashby:haydenai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Gravis Robotics",
+      "id": "directory:lever:gravisrobotics",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Hiro Systems PBC",
+      "id": "directory:greenhouse:hiro",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 33,
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Harmattan AI",
+      "id": "directory:ashby:harmattan-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 196,
+      "matches": 3,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "i.AI",
+      "id": "directory:greenhouse:iai",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Ineffable Intelligence",
+      "id": "directory:ashby:ineffable",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Horizon Robotics",
+      "id": "directory:lever:horizon",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "human-computer-lab",
+      "id": "directory:ashby:human-computer-lab",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Informal Systems",
+      "id": "directory:greenhouse:informal",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "inworld-ai",
+      "id": "directory:ashby:inworld-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 17,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Impulse Labs",
+      "id": "directory:ashby:impulse",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "jerry.ai",
+      "id": "directory:ashby:jerry.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 30,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "jampack-ai",
+      "id": "directory:ashby:jampack-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Kraken (Analytics Only)",
+      "id": "directory:ashby:kraken",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "intersystems",
+      "id": "directory:greenhouse:intersystems",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 73,
       "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Institute of Foundation Models",
+      "id": "directory:lever:ifm-us",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 48,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "LayerZero Labs",
+      "id": "directory:greenhouse:layerzerolabs",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "KlearNow.ai",
+      "id": "directory:lever:klearnow",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Kaizen Labs",
+      "id": "directory:ashby:kaizenlabs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 30,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Kenko AI",
+      "id": "directory:lever:kenko",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "libertysoftware",
+      "id": "directory:greenhouse:libertysoftware",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Lightspeed Systems",
+      "id": "directory:greenhouse:lightspeedsystems",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Listen Labs",
+      "id": "directory:ashby:listenlabs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 38,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Mainstay Labs Inc.",
+      "id": "directory:ashby:mainstay",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ludorobotics",
+      "id": "directory:greenhouse:ludorobotics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "MarqVision",
+      "id": "directory:greenhouse:marqvision",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "M1 Technology",
+      "id": "directory:greenhouse:m1technology",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "matter-labs",
+      "id": "directory:ashby:matter-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Mia Labs, Inc.",
+      "id": "directory:ashby:mia-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Mitek Systems",
+      "id": "directory:lever:miteksystems-2",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Megazone Cloud US",
+      "id": "directory:ashby:megazone",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "MiQ Digital",
+      "id": "directory:greenhouse:miqdigital",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 44,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Moonshot AI",
+      "id": "directory:ashby:moonshot-ai",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Navier AI",
+      "id": "directory:greenhouse:navierai",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "nightfall-ai",
+      "id": "directory:ashby:nightfall-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Nesso Labs",
+      "id": "directory:ashby:nessolabs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "NexGen Cloud",
+      "id": "directory:greenhouse:nexgencloud",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 32,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "nace.ai",
+      "id": "directory:ashby:nace.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Obsidian Systems",
+      "id": "directory:ashby:obsidiansystems",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Norm Ai",
+      "id": "directory:ashby:norm-ai",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "JumpCloud",
+      "id": "directory:lever:jumpcloud",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 30,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Oliver Wyman Labs",
+      "id": "directory:lever:oliverwyman",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "NODA AI",
+      "id": "directory:ashby:noda-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 33,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "novita-ai",
+      "id": "directory:ashby:novita-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Multiply Labs",
+      "id": "directory:lever:multiplylabs",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 17,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "OP Labs",
+      "id": "directory:ashby:oplabs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Long View Systems",
+      "id": "directory:lever:lvs1",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 42,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Parallel Systems",
+      "id": "directory:greenhouse:parallel",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "pivotrobotics",
+      "id": "directory:ashby:pivotrobotics",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "PCH Digital LLC",
+      "id": "directory:ashby:pch-digital",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Periodic Labs",
+      "id": "directory:ashby:periodic-labs",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 27,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "pathrobotics",
+      "id": "directory:greenhouse:pathrobotics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 79,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "pointdigitalfinance",
+      "id": "directory:greenhouse:pointdigitalfinance",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Primate Labs Inc.",
+      "id": "directory:lever:primatelabs",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Pickle Robot Company",
+      "id": "directory:lever:picklerobot",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Promise Robotics",
+      "id": "directory:lever:promiserobotics",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 19,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Rad AI",
+      "id": "directory:ashby:radai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 22,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Protocol Labs",
+      "id": "directory:ashby:protocol",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "pytho-ai",
+      "id": "directory:ashby:pytho-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "readysettechnologyinc",
+      "id": "directory:greenhouse:readysettechnologyinc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Power Digital",
+      "id": "directory:greenhouse:powerdigitalmarketing",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 219,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Redpanda Data",
+      "id": "directory:greenhouse:redpandadata",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Raspberry AI",
+      "id": "directory:ashby:raspberry",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 15,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Reimagine Robotics, Inc.",
+      "id": "directory:ashby:r2",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "queracomputinginc",
+      "id": "directory:greenhouse:queracomputinginc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 87,
+      "matches": 4,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Reliable Robotics Corporation",
+      "id": "directory:ashby:reliable-robotics",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 61,
+      "matches": 6,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Retell AI",
+      "id": "directory:ashby:retell-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "rhythmx-ai",
+      "id": "directory:greenhouse:rhythmx-ai",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Rox Data Corp",
+      "id": "directory:ashby:rox-data-corp",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 47,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Saber.tech",
+      "id": "directory:greenhouse:sabertech",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Robust.ai",
+      "id": "directory:lever:robust-ai",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45288,21 +48545,315 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Epic Games",
-      "id": "directory:greenhouse:epicgames",
+      "company": "Sauce Labs Inc.",
+      "id": "directory:greenhouse:saucelabs",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 105,
-      "matches": 3,
+      "scanned": 12,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "iCapital",
-      "id": "directory:greenhouse:icapitalnetwork",
+      "company": "Rezolve Ai",
+      "id": "directory:lever:groupbyinc",
+      "ats": "lever",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Second Front Systems",
+      "id": "directory:ashby:second-front-systems",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 22,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Serve Robotics",
+      "id": "directory:ashby:serverobotics",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 17,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "senrasystems",
+      "id": "directory:greenhouse:senrasystems",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 215,
+      "scanned": 27,
       "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Solva Technology",
+      "id": "directory:ashby:solva",
+      "ats": "ashby",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Safran.AI",
+      "id": "directory:lever:safran-ai",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 19,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Siena AI",
+      "id": "directory:ashby:siena",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Simbe Robotics",
+      "id": "directory:lever:simberobotics",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 17,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "squint.ai",
+      "id": "directory:ashby:squint.ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "stratum-ai",
+      "id": "directory:ashby:stratum-ai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Space Systems Integration",
+      "id": "directory:lever:spacesystemsintegration",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 32,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Sunday Robotics",
+      "id": "directory:ashby:sunday",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 35,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Stoneridge Software",
+      "id": "directory:lever:stoneridgesoftware",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Spice AI",
+      "id": "directory:lever:spiceai",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Symbolica AI",
+      "id": "directory:greenhouse:symbolica",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Tech Holding",
+      "id": "directory:greenhouse:techholding",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 23,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "surefirecyber",
+      "id": "directory:greenhouse:surefirecyber",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Terra AI",
+      "id": "directory:ashby:terraai",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "technologyadvice",
+      "id": "directory:greenhouse:technologyadvice",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 22,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "texaschillersystemsasp",
+      "id": "directory:greenhouse:texaschillersystemsasp",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Adaptive Financial Consulting",
+      "id": "directory:greenhouse:adaptivefinancialconsulting",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Agentis Capital Advisors",
+      "id": "directory:ashby:agentis-capital-advisors",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 30,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Alloy Enterprises",
+      "id": "directory:ashby:alloyenterprises",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "T5 Data Centers",
+      "id": "directory:lever:t5datacenters",
+      "ats": "lever",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Allbirds Retail",
+      "id": "directory:greenhouse:allbirdsretail",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Akuna Capital",
+      "id": "directory:greenhouse:akunacapital",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 32,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Aerostrat",
+      "id": "directory:lever:aerostrat",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Skillcloud HCM",
+      "id": "directory:lever:skillcloudhcm",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 23,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "American Capital Group",
+      "id": "directory:greenhouse:americancapitalgroup",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Ansatz Capital",
+      "id": "directory:lever:ansatzcapital",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Alpha FMC - Insurance Consulting",
+      "id": "directory:greenhouse:insurance",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Appspace",
+      "id": "directory:greenhouse:appspace",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Ariel Investments",
+      "id": "directory:greenhouse:arielinvestments",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Arrive Logistics",
+      "id": "directory:lever:arrivelogistics",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Attention Engineering",
+      "id": "directory:ashby:attention",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
@@ -45315,27 +48866,563 @@
       "stage": "Unclassified"
     },
     {
-      "company": "efficioconsulting",
-      "id": "directory:lever:efficioconsulting",
-      "ats": "lever",
+      "company": "Bain Capital Ventures",
+      "id": "directory:greenhouse:baincapitalventures",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Atomic Industries",
+      "id": "directory:ashby:atomicindustries",
+      "ats": "ashby",
       "status": "ok",
-      "scanned": 30,
-      "matches": 1,
+      "scanned": 0,
+      "matches": 0,
       "stage": "Unclassified"
     },
     {
-      "company": "regeneron",
-      "id": "directory:workday:regeneron.wd1.myworkdayjobs.com:Careers",
+      "company": "Banks Power",
+      "id": "directory:greenhouse:bankspower",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Bertke Electric",
+      "id": "directory:greenhouse:bertkeasp",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "BlueCrest Capital Management",
+      "id": "directory:greenhouse:bluecrestcapitalmanagement",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Axiom Talent Platform",
+      "id": "directory:greenhouse:axiomtalentplatform",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 193,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Beyond Finance",
+      "id": "directory:greenhouse:beyondfinance",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 23,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "breakthroughenergy",
+      "id": "directory:greenhouse:breakthroughenergy",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "AST SpaceMobile",
+      "id": "directory:greenhouse:astspacemobile",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 253,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Black Canyon Consulting",
+      "id": "directory:greenhouse:blackcanyonconsulting",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 79,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Bryant Park Consulting",
+      "id": "directory:greenhouse:bryantparkconsulting",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cambridge Mobile Telematics",
+      "id": "directory:greenhouse:cambridgemobiletelematics",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 23,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "clearwateranalytics",
+      "id": "directory:workday:clearwateranalytics.wd1.myworkdayjobs.com:Clearwater_Analytics_Careers",
       "ats": "workday",
       "status": "error",
       "message": "HTTP Error 429: Too Many Requests"
     },
     {
-      "company": "Merck / MSD",
-      "id": "merck",
+      "company": "capitaltg",
+      "id": "directory:greenhouse:capitaltg",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 15,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Chicago Public Media",
+      "id": "directory:greenhouse:cpm",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 10,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ClearBank",
+      "id": "directory:ashby:clearbank",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 8,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Capital Solutions Group",
+      "id": "directory:lever:capitalsolutionsgroup",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 29,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "cloudflight",
+      "id": "directory:workday:cloudflight.wd103.myworkdayjobs.com:external_career_site",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Cobblestone Energy, Dubai - UAE.",
+      "id": "directory:greenhouse:cobblestoneenergy1",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "CMBlu Energy AG",
+      "id": "directory:greenhouse:cmbluenergyag",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "CommerceIQ",
+      "id": "directory:greenhouse:commerceiq",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Council Capital",
+      "id": "directory:ashby:council-capital",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "crossmediainc",
+      "id": "directory:greenhouse:crossmediainc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "DMC Engineering - Campus Recruiting",
+      "id": "directory:greenhouse:dmcengineering2024",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "David Energy",
+      "id": "directory:ashby:davidenergy",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Electric Mind",
+      "id": "directory:lever:electricmind",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "emigrantbank",
+      "id": "directory:greenhouse:emigrantbank",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 5,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Energy Innovation",
+      "id": "directory:greenhouse:energyinnovation",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "Invalid job or non-HTTPS URL from source"
+    },
+    {
+      "company": "outsystems",
+      "id": "directory:workday:outsystems.wd503.myworkdayjobs.com:OutSystems",
       "ats": "workday",
       "status": "error",
       "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "EnergyHub",
+      "id": "directory:greenhouse:energyhub",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 13,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Enigma Aerospace",
+      "id": "directory:lever:crgo",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 4,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Equilibrium Energy",
+      "id": "directory:greenhouse:equilibriumenergy",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Fanatics Commerce",
+      "id": "directory:greenhouse:fanaticscommerce",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 207,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Education Services LLC",
+      "id": "directory:lever:education-services",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "First Round Capital",
+      "id": "directory:ashby:firstround",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "fortisgames",
+      "id": "directory:greenhouse:fortisgames",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "extraspace",
+      "id": "directory:workday:extraspace.wd5.myworkdayjobs.com:ESS_Acquisitions",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Global Energy Alliance for People and Planet (Global Energy Alliance) LLC",
+      "id": "directory:greenhouse:globalenergyallianceforpeopleandplanetgeappllc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Gore Mutual Insurance",
+      "id": "directory:greenhouse:goremutualinsurance",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 14,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "granular-energy.com",
+      "id": "directory:ashby:granular-energy.com",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Greenlight Consulting",
+      "id": "directory:greenhouse:greenlightconsulting",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 7,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Guerrilla Games",
+      "id": "directory:greenhouse:guerrilla-games",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "HAP Capital",
+      "id": "directory:lever:hap-capital",
+      "ats": "lever",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Headspace",
+      "id": "directory:greenhouse:hs",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Heartworks Early Education",
+      "id": "directory:lever:heartworksvt",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 12,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Hivemind Capital Partners",
+      "id": "directory:lever:hivemind-capital",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Horizon Industries Ltd.",
+      "id": "directory:lever:hil",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "geaerospace",
+      "id": "directory:workday:geaerospace.wd5.myworkdayjobs.com:ge_externalsite",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Hurley Engineering",
+      "id": "directory:greenhouse:hrl",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "inalabconsulting",
+      "id": "directory:greenhouse:inalabconsulting",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 2,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Industrial Electric Manufacturing",
+      "id": "directory:greenhouse:industrialelectricmanufacturing",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 132,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "instiglioconsultantroster",
+      "id": "directory:greenhouse:instiglioconsultantroster",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 0,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Investors Heritage",
+      "id": "directory:ashby:investorsheritage",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 1,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ITS Logistics, LLC",
+      "id": "directory:greenhouse:itslogisticsllc",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 38,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "innogames",
+      "id": "directory:lever:innogames",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 3,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "K2 Space",
+      "id": "directory:greenhouse:k2spacecorporation",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 250,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "dukeenergy",
+      "id": "directory:workday:dukeenergy.wd1.myworkdayjobs.com:search",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "fastretailing",
+      "id": "directory:workday:fastretailing.wd3.myworkdayjobs.com:headquarters_eu_Uniqlo",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 15,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "BIS Safety Software",
+      "id": "directory:lever:bis",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 6,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "corespecialtyinsurance",
+      "id": "directory:workday:corespecialtyinsurance.wd1.myworkdayjobs.com:Core_Specialty",
+      "ats": "workday",
+      "status": "ok",
+      "scanned": 9,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Design Solutions & Integration",
+      "id": "directory:lever:dsi",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 11,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "ABM Industries",
+      "id": "directory:lever:ableserve",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 71,
+      "matches": 0,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "cfindustries",
+      "id": "directory:workday:cfindustries.wd1.myworkdayjobs.com:careers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "bbinsurance",
+      "id": "directory:workday:bbinsurance.wd1.myworkdayjobs.com:Careers",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "Crest Industries",
+      "id": "directory:lever:crestoperations",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 106,
+      "matches": 1,
+      "stage": "Unclassified"
     },
     {
       "company": "Eli Lilly",
@@ -45346,13 +49433,13 @@
     }
   ],
   "counts": {
-    "open": 339,
-    "closed": 711,
-    "sources_scanned": 62,
-    "sources_failed": 6,
-    "sources_scheduled": 68,
+    "open": 333,
+    "closed": 718,
+    "sources_scanned": 452,
+    "sources_failed": 81,
+    "sources_scheduled": 533,
     "registered_boards": 2025,
     "directory_catalog_boards": 2000,
-    "directory_refresh": "cached for priority scan"
+    "directory_refresh": "cache"
   }
 }
