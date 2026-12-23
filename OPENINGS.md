@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**333 currently tracked openings** · Last scan: 2026-12-23 02:08 UTC
+**336 currently tracked openings** · Last scan: 2026-12-23 07:55 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 200** · **Date unavailable: 133**
+**With employer dates: 200** · **Date unavailable: 136**
 
 ## Posted 1–7 calendar days ago (12)
 
@@ -225,7 +225,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (133)
+## Employer posting date unavailable — newest detected first (136)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -243,6 +243,8 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Bosch Group** | [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply) | Data Science / ML | Sunnyvale, CA | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
 | Not provided | **GDIT** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply) | Analytics / BI | USA VA Falls Church | Not disclosed | 2026-12-21 18:51 UTC | Role title · Review |
 | Not provided | **Insulet Corporation** | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=zapply) | Analytics / BI | Massachusetts | Not disclosed | 2026-12-21 18:51 UTC | Role title · Review |
+| Not provided | **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=zapply) | Analytics / BI | Albuquerque, NM | Not disclosed | 2026-12-20 06:06 UTC | Role title · Review |
+| Not provided | **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513?utm_source=zapply) | Analytics / BI | Simi Valley, CA | Not disclosed | 2026-12-20 06:06 UTC | Role title · Review |
 | Not provided | invenergyllc | [Intern, Applied AI (Enterprise Analytics & AI)](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | Analytics / BI | Chicago, IL | Not disclosed | 2026-12-20 00:47 UTC | Role title · Review |
 | Not provided | invenergyllc | [Intern, Data Engineering (Operations Engineering)](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) | Data Engineering | Chicago, IL | Not disclosed | 2026-12-20 00:47 UTC | Role title · Review |
 | Not provided | **Barry-Wehmiller** | [Marketing Analytics Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447?utm_source=zapply) | Analytics / BI | Green Bay, WI | Not disclosed | 2026-12-19 18:15 UTC | Role title · Review |
@@ -280,6 +282,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **AstraZeneca** | [Process Development AI & Data Science Engineering Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331?utm_source=zapply) | Data Science / ML | – Santa Monica Colorado Avenue – CA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Baxter International** | [Intern - Data Science](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1?utm_source=zapply) | Data Science / ML | Round Lake, Illinois | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Baxter International** | [Intern - Commercial Analytics](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1?utm_source=zapply) | Analytics / BI | Deerfield, Illinois | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
+| Not provided | **Bloom Energy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply) | Analytics / BI | San Jose, California | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Boston Scientific** | [R&D Research Data Science Intern](https://bostonscientific.eightfold.ai/careers/job/563602813968810?utm_source=zapply) | Data Science / ML | United States N/A | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Bristol Myers Squibb** | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=zapply) | Data Science / ML | Cambridge Crossing MA US | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Copart** | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116?utm_source=zapply) | Analytics / BI | Dallas, TX - Headquarters | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
