@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**326 currently tracked openings** · Last scan: 2026-12-24 03:09 UTC
+**328 currently tracked openings** · Last scan: 2026-12-24 07:50 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 196** · **Date unavailable: 130**
+**With employer dates: 196** · **Date unavailable: 132**
 
 ## Posted 1–7 calendar days ago (8)
 
@@ -221,7 +221,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (130)
+## Employer posting date unavailable — newest detected first (132)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -249,6 +249,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Invenergy** | [Intern, Applied AI (Enterprise Analytics & AI)](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=zapply) | Analytics / BI | Chicago, IL | Not disclosed | 2026-12-18 22:41 UTC | Role title · Review |
 | Not provided | **Invenergy** | [Intern, Data Engineering (Operations Engineering)](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) | Data Engineering | Chicago, IL | Not disclosed | 2026-12-18 22:41 UTC | Role title · Review |
 | Not provided | **Tanium** | [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472?utm_source=zapply) | Data Science / ML | Durham, NC (Hybrid) | Not disclosed | 2026-12-18 19:01 UTC | Role title · Review |
+| Not provided | **Aerospace Corporation** | [2027 Computer Science/Data Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436?utm_source=zapply) | Data Engineering | El Segundo, CA | Not disclosed | 2026-12-18 19:01 UTC | Role title · Review |
 | Not provided | **Biogen** | [Intern, Real World Data Analytics](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) | Analytics / BI | Remote, USA | Not disclosed | 2026-12-18 18:46 UTC | Role title · Review |
 | Not provided | **Boston Dynamics** | [Software Intern, AI/ML — Logistics Robotics, Stretch Team](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547?utm_source=zapply) | Data Science / ML | Waltham | Not disclosed | 2026-12-18 18:46 UTC | Role title · Review |
 | Not provided | **General Motors** | [2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655?utm_source=zapply) | Data Science / ML | Sunnyvale, California, United... | Not disclosed | 2026-12-18 13:45 UTC | Role title · Review |
@@ -281,6 +282,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Crowe** | [Data Analytics Developer Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041?utm_source=zapply) | Analytics / BI | Chicago IL USA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Honeywell** | [Cybersecurity Data Engineering & AI/Analytics Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200?utm_source=zapply) | Analytics / BI | Charlotte, NC, United States | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
+| Not provided | **KLA** | [Installation OpEx Intern - Systems Modernization & AI Analytics](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1?utm_source=zapply) | Analytics / BI | Ann Arbor, MI | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **LabCorp** | [Intern – Tax, Treasury & Risk Management Data Science & Analytics](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722?utm_source=zapply) | Data Science / ML | Burlington NC | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **M&T Bank** | [2027 Corporate Summer Internship Program- Mortgage Servicing Analytics](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326?utm_source=zapply) | Analytics / BI | Amherst, NY | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Menasha Corporation** | [Supply Chain Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1?utm_source=zapply) | Analytics / BI | Neenah, Wisconsin | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
