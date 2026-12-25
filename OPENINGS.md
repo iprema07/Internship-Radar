@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**323 currently tracked openings** · Last scan: 2026-12-25 00:53 UTC
+**321 currently tracked openings** · Last scan: 2026-12-25 05:44 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 196** · **Date unavailable: 127**
+**With employer dates: 196** · **Date unavailable: 125**
 
 ## Posted 1–7 calendar days ago (7)
 
@@ -221,14 +221,13 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (127)
+## Employer posting date unavailable — newest detected first (125)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
 | Not provided | **Motorola Solutions** | [Data Scientist (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=zapply) | Data Science / ML | Schaumburg, IL | Not disclosed | 2026-12-23 15:51 UTC | Role title · Review |
 | Not provided | **Crane Co.** | [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=zapply) | Analytics / BI | Lynnwood, Washington | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Moderna** | [Intern, Infectious Disease Epidemiology](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Infectious-Disease-Epidemiology_R19878?utm_source=zapply) | Epidemiology / RWE / HEOR | Cambridge, Massachusetts,... | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
-| Not provided | **Samsung Research America Internship** | [2027 Summer Intern, SoC Modeling](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002?utm_source=zapply) | Applied Research / Modeling | 665 Clyde Avenue, Mountain... | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Tesla** | [Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027)](https://www.tesla.com/careers/search/job/293527?utm_source=zapply) | Data Engineering | Palo Alto, CA, United States | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) | Data Science / ML | Mountain View, California | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
 | Not provided | **Baxter International** | [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1?utm_source=zapply) | Data Science / ML | Skaneateles, NY | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
@@ -335,7 +334,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | efficioconsulting | [Business Analyst - Internship - Dusseldorf](https://jobs.eu.lever.co/efficioconsulting/3fdee8c1-d3b4-4852-b9a8-e1f06b950539) | Strategy / Consulting | Dusseldorf | Not disclosed | 2026-11-02 07:35 UTC | Role title |
 | Not provided | generalmotors | [2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655) | Data Science / ML | Sunnyvale, California, United States of America | Not disclosed | 2026-11-01 16:45 UTC | Role title · Review |
 | Not provided | Commonwealth Fusion Systems | [Intern - Plasma Physics - Summer 2027](https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a) | Applied Research / Modeling | Devens, MA | $25–$38/hr | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
-| Not provided | Commonwealth Fusion Systems | [Intern - R&D Test Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) | Applied Research / Modeling | Devens, MA & Somerville, MA | $25–$38/hr | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | Not provided | Toyota Research Institute | [Robotics Intern, World Foundation Models](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478) | Applied Research / Modeling | Los Altos, CA | $70/hr | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | Not provided | Toyota Research Institute | [Human Interactive Driving Research Intern, Perception for Driving at the Limits](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8) | Applied Research / Modeling | Los Altos, CA | $70/hr | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | Not provided | Toyota Research Institute | [Accelerated Science Intern, Machine Learning/Agentic AI](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) | Data Science / ML | Cambridge, MA | $63/hr | 2026-11-01 09:07 UTC | Role title |
