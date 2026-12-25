@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**323 currently tracked openings** · Last scan: 2026-12-25 19:43 UTC
+**322 currently tracked openings** · Last scan: 2026-12-25 20:38 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 198** · **Date unavailable: 125**
+**With employer dates: 198** · **Date unavailable: 124**
 
 ## Posted 1–7 calendar days ago (8)
 
@@ -223,17 +223,16 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (125)
+## Employer posting date unavailable — newest detected first (124)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
 | Not provided | **Motorola Solutions** | [Data Scientist (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=zapply) | Data Science / ML | Schaumburg, IL | Not disclosed | 2026-12-23 15:51 UTC | Role title · Review |
-| Not provided | **Crane Co.** | [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=zapply) | Analytics / BI | Lynnwood, Washington | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Moderna** | [Intern, Infectious Disease Epidemiology](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Infectious-Disease-Epidemiology_R19878?utm_source=zapply) | Epidemiology / RWE / HEOR | Cambridge, Massachusetts,... | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Samsung Research America Internship** | [2027 Summer Intern, SoC Modeling](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002?utm_source=zapply) | Applied Research / Modeling | 665 Clyde Avenue, Mountain... | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Tesla** | [Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027)](https://www.tesla.com/careers/search/job/293527?utm_source=zapply) | Data Engineering | Palo Alto, CA, United States | Not disclosed | 2026-12-23 01:42 UTC | Role title · Review |
 | Not provided | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) | Data Science / ML | Mountain View, California | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
-| Not provided | **Baxter International** | [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1?utm_source=zapply) | Data Science / ML | Skaneateles, NY | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
+| Not provided | **Moderna** | [2027 Intern, Global Safety Epidemiology, Infectious Rare Disease](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390?utm_source=zapply) | Epidemiology / RWE / HEOR | Cambridge, Massachusetts,... | Not disclosed | 2026-12-22 21:33 UTC | Role title · Review |
 | Not provided | **Uline** | [Financial Analyst Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Financial-Analyst-Internship---Summer-2027_R268901?utm_source=zapply) | Analytics / BI | Pleasant Prairie, WI | Not disclosed | 2026-12-22 15:57 UTC | Role title · Review |
 | Not provided | **Nissan** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) | Analytics / BI | Franklin, Tennessee - United... | Not disclosed | 2026-12-22 01:17 UTC | Role title · Review |
 | Not provided | **GDIT** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply) | Analytics / BI | USA VA Falls Church | Not disclosed | 2026-12-21 18:51 UTC | Role title · Review |
