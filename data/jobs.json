@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:42:59+00:00",
+  "updated_at": "2026-12-27T07:50:47+00:00",
   "scan_mode": "priority",
   "jobs": [
     {
@@ -133,7 +133,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T07:45:03+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -178,7 +178,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -222,7 +222,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T07:45:03+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -265,7 +265,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -308,7 +308,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T03:17:12+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -351,7 +351,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -394,7 +394,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -484,7 +484,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -531,7 +531,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T20:42:49+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -578,7 +578,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -621,7 +621,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -665,7 +665,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -708,7 +708,7 @@
       "first_seen": "2026-12-15",
       "first_seen_at": "2026-12-15T04:56:05+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -799,7 +799,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -887,7 +887,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -929,7 +929,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T07:34:07+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1017,7 +1017,7 @@
       "first_seen": "2026-11-06",
       "first_seen_at": "2026-11-06T00:06:21+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1059,7 +1059,7 @@
       "first_seen": "2026-11-04",
       "first_seen_at": "2026-11-04T21:14:53+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1101,7 +1101,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T20:15:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1185,7 +1185,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T23:48:36+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1229,7 +1229,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1272,7 +1272,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T20:42:49+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1359,7 +1359,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T16:29:25+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1402,7 +1402,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1445,7 +1445,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1488,7 +1488,7 @@
       "first_seen": "2026-11-10",
       "first_seen_at": "2026-11-10T00:44:08+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1531,7 +1531,7 @@
       "first_seen": "2026-11-11",
       "first_seen_at": "2026-11-11T21:18:23+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1574,7 +1574,7 @@
       "first_seen": "2026-11-28",
       "first_seen_at": "2026-11-28T01:52:43+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1617,7 +1617,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T07:45:03+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1661,7 +1661,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1705,7 +1705,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1747,7 +1747,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1789,7 +1789,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1831,7 +1831,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1873,7 +1873,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1915,7 +1915,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1957,7 +1957,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -1999,7 +1999,7 @@
       "first_seen": "2026-12-21",
       "first_seen_at": "2026-12-21T18:51:07+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2041,7 +2041,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2083,7 +2083,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2125,7 +2125,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T13:45:24+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2168,7 +2168,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2210,7 +2210,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2252,7 +2252,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T15:51:53+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2294,7 +2294,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2336,7 +2336,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T01:17:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2378,7 +2378,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T19:01:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2420,7 +2420,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T15:57:46+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2462,7 +2462,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2504,7 +2504,7 @@
       "first_seen": "2026-12-22",
       "first_seen_at": "2026-12-22T21:33:38+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -2629,7 +2629,7 @@
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3112,7 +3112,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T13:49:17+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3198,7 +3198,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3240,7 +3240,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3282,7 +3282,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3324,7 +3324,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3367,7 +3367,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3453,7 +3453,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T20:42:49+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3580,7 +3580,7 @@
       "first_seen": "2026-11-26",
       "first_seen_at": "2026-11-26T23:43:56+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3622,7 +3622,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3666,7 +3666,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T20:15:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3710,7 +3710,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T20:15:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3754,7 +3754,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T16:27:08+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3797,7 +3797,7 @@
       "first_seen": "2026-12-26",
       "first_seen_at": "2026-12-26T12:50:34+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3839,7 +3839,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -3881,7 +3881,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T21:48:48+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4013,7 +4013,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4057,7 +4057,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T18:41:53+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4143,7 +4143,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4185,7 +4185,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4228,7 +4228,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4798,7 +4798,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4924,7 +4924,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -4966,7 +4966,7 @@
       "first_seen": "2026-12-20",
       "first_seen_at": "2026-12-20T06:06:35+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5008,7 +5008,7 @@
       "first_seen": "2026-12-20",
       "first_seen_at": "2026-12-20T06:06:35+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5050,7 +5050,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5092,7 +5092,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T18:15:52+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5134,7 +5134,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5176,7 +5176,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T18:46:22+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5218,7 +5218,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5260,7 +5260,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T18:46:22+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5302,7 +5302,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5344,7 +5344,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5386,7 +5386,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5428,7 +5428,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5470,7 +5470,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5513,7 +5513,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5555,7 +5555,7 @@
       "first_seen": "2026-12-21",
       "first_seen_at": "2026-12-21T18:51:07+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5598,7 +5598,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5641,7 +5641,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5683,7 +5683,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T22:41:41+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5725,7 +5725,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5768,7 +5768,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T14:01:06+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5810,7 +5810,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5852,7 +5852,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -5894,52 +5894,10 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
-    },
-    {
-      "id": "community:zapply-2027:4c550ef7cfaaf6d03767ef92",
-      "company": "**Moderna**",
-      "sector": "Cross-industry",
-      "stage": "Mixed",
-      "aggregated": true,
-      "source": "zapply-2027",
-      "ats": "github_markdown",
-      "title": "2027 Intern, Global Safety Epidemiology, Infectious Rare Disease",
-      "location": "Cambridge, Massachusetts,...",
-      "department": "",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390?utm_source=zapply",
-      "focus": [
-        "Epidemiology / RWE / HEOR"
-      ],
-      "score": 76,
-      "reasons": [
-        "Role title matches Epidemiology / RWE / HEOR",
-        "Summer dates need confirmation",
-        "Full posting description not available; verify role responsibilities"
-      ],
-      "pay": {
-        "hourly_min": null,
-        "hourly_max": null,
-        "basis": "unknown"
-      },
-      "season": "season_unconfirmed",
-      "fit_tier": "review",
-      "primary_focus": "Epidemiology / RWE / HEOR",
-      "description_status": "missing",
-      "match_source": "Role title",
-      "method_signal_count": 0,
-      "posted_at": "",
-      "modified_at": "",
-      "first_seen": "2026-12-22",
-      "first_seen_at": "2026-12-22T21:33:38+00:00",
-      "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:22:25+00:00",
-      "status": "open",
-      "closed_at": null,
-      "missing_scans": 1
     },
     {
       "id": "community:zapply-2027:c8004d3cf9ce3bdd20aa06df",
@@ -5978,7 +5936,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6020,7 +5978,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6062,7 +6020,7 @@
       "first_seen": "2026-12-26",
       "first_seen_at": "2026-12-26T05:39:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6104,7 +6062,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6146,7 +6104,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6188,7 +6146,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6230,7 +6188,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6272,7 +6230,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6315,7 +6273,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6358,7 +6316,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6401,7 +6359,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6443,7 +6401,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6485,7 +6443,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6527,7 +6485,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6569,7 +6527,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T01:58:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6613,7 +6571,7 @@
       "first_seen": "2026-12-24",
       "first_seen_at": "2026-12-24T01:34:39+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6785,7 +6743,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6828,7 +6786,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6871,7 +6829,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6914,7 +6872,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -6957,7 +6915,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7000,7 +6958,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7129,7 +7087,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7172,7 +7130,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7516,7 +7474,7 @@
       "first_seen": "2026-12-09",
       "first_seen_at": "2026-12-09T20:37:17+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7602,7 +7560,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7645,7 +7603,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7688,7 +7646,7 @@
       "first_seen": "2026-11-19",
       "first_seen_at": "2026-11-19T04:15:43+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7732,7 +7690,7 @@
       "first_seen": "2026-11-10",
       "first_seen_at": "2026-11-10T21:28:21+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7775,7 +7733,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T01:32:08+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -7816,7 +7774,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8071,7 +8029,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T02:16:24+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8113,7 +8071,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T07:45:03+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8412,7 +8370,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8455,7 +8413,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T23:48:36+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8719,7 +8677,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -8941,7 +8899,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9205,7 +9163,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T16:45:31+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9249,7 +9207,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T20:42:49+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9426,7 +9384,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9469,7 +9427,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9557,7 +9515,7 @@
       "first_seen": "2026-12-08",
       "first_seen_at": "2026-12-08T20:15:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9690,7 +9648,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9734,7 +9692,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T18:54:14+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9778,7 +9736,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T01:32:08+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9822,7 +9780,7 @@
       "first_seen": "2026-12-04",
       "first_seen_at": "2026-12-04T09:57:28+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -9867,7 +9825,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10130,7 +10088,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T07:45:03+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10527,7 +10485,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T02:40:17+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10571,7 +10529,7 @@
       "first_seen": "2026-11-25",
       "first_seen_at": "2026-11-25T23:41:11+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10615,7 +10573,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T00:22:17+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10659,7 +10617,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T00:22:17+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10701,7 +10659,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10743,7 +10701,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -10828,7 +10786,7 @@
       "first_seen": "2026-12-12",
       "first_seen_at": "2026-12-12T10:58:00+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11000,7 +10958,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11043,7 +11001,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11086,7 +11044,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11129,7 +11087,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11301,7 +11259,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T20:42:49+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11646,7 +11604,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T21:34:16+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11905,7 +11863,7 @@
       "first_seen": "2026-11-18",
       "first_seen_at": "2026-11-18T00:02:45+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11949,7 +11907,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -11992,7 +11950,7 @@
       "first_seen": "2026-11-16",
       "first_seen_at": "2026-11-16T16:29:54+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12034,7 +11992,7 @@
       "first_seen": "2026-11-03",
       "first_seen_at": "2026-11-03T17:43:31+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12077,7 +12035,7 @@
       "first_seen": "2026-12-16",
       "first_seen_at": "2026-12-16T21:38:55+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12120,7 +12078,7 @@
       "first_seen": "2026-11-13",
       "first_seen_at": "2026-11-13T21:34:16+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12163,7 +12121,7 @@
       "first_seen": "2026-12-11",
       "first_seen_at": "2026-12-11T15:52:05+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12206,7 +12164,7 @@
       "first_seen": "2026-11-05",
       "first_seen_at": "2026-11-05T22:23:55+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12249,7 +12207,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12292,7 +12250,7 @@
       "first_seen": "2026-11-12",
       "first_seen_at": "2026-11-12T03:27:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12336,7 +12294,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12379,7 +12337,7 @@
       "first_seen": "2026-11-12",
       "first_seen_at": "2026-11-12T03:27:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12422,7 +12380,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T09:07:57+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12636,7 +12594,7 @@
       "first_seen": "2026-11-02",
       "first_seen_at": "2026-11-02T07:35:40+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -12980,7 +12938,7 @@
       "first_seen": "2026-11-01",
       "first_seen_at": "2026-11-01T02:04:50+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13022,7 +12980,7 @@
       "first_seen": "2026-12-19",
       "first_seen_at": "2026-12-19T14:01:06+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13065,7 +13023,7 @@
       "first_seen": "2026-12-17",
       "first_seen_at": "2026-12-17T00:22:17+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13152,7 +13110,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13194,7 +13152,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T19:01:32+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13236,7 +13194,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T13:45:24+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13278,7 +13236,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T22:41:41+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13320,7 +13278,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13362,7 +13320,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13404,7 +13362,7 @@
       "first_seen": "2026-12-18",
       "first_seen_at": "2026-12-18T06:27:26+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13445,7 +13403,7 @@
       "first_seen": "2026-11-20",
       "first_seen_at": "2026-11-20T02:59:58+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13486,7 +13444,7 @@
       "first_seen": "2026-12-23",
       "first_seen_at": "2026-12-23T01:42:22+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13656,7 +13614,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -13699,7 +13657,7 @@
       "first_seen": "2026-12-03",
       "first_seen_at": "2026-12-03T11:19:05+00:00",
       "last_seen": "2026-12-27",
-      "last_seen_at": "2026-12-27T01:42:59+00:00",
+      "last_seen_at": "2026-12-27T07:50:47+00:00",
       "status": "open",
       "closed_at": null,
       "missing_scans": 0
@@ -32206,6 +32164,48 @@
       "missing_scans": 2
     },
     {
+      "id": "community:zapply-2027:4c550ef7cfaaf6d03767ef92",
+      "company": "**Moderna**",
+      "sector": "Cross-industry",
+      "stage": "Mixed",
+      "aggregated": true,
+      "source": "zapply-2027",
+      "ats": "github_markdown",
+      "title": "2027 Intern, Global Safety Epidemiology, Infectious Rare Disease",
+      "location": "Cambridge, Massachusetts,...",
+      "department": "",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Global-Safety-Epidemiology--Infectious-Rare-Disease_R20390?utm_source=zapply",
+      "focus": [
+        "Epidemiology / RWE / HEOR"
+      ],
+      "score": 76,
+      "reasons": [
+        "Role title matches Epidemiology / RWE / HEOR",
+        "Summer dates need confirmation",
+        "Full posting description not available; verify role responsibilities"
+      ],
+      "pay": {
+        "hourly_min": null,
+        "hourly_max": null,
+        "basis": "unknown"
+      },
+      "season": "season_unconfirmed",
+      "fit_tier": "review",
+      "primary_focus": "Epidemiology / RWE / HEOR",
+      "description_status": "missing",
+      "match_source": "Role title",
+      "method_signal_count": 0,
+      "posted_at": "",
+      "modified_at": "",
+      "first_seen": "2026-12-22",
+      "first_seen_at": "2026-12-22T21:33:38+00:00",
+      "last_seen": "2026-12-27",
+      "last_seen_at": "2026-12-27T01:22:25+00:00",
+      "status": "closed",
+      "closed_at": "2026-12-27",
+      "missing_scans": 2
+    },
+    {
       "id": "community:zapply-2027:f68af1f6548b21ab37e5c71e",
       "company": "**Moderna**",
       "sector": "Cross-industry",
@@ -45076,15 +45076,6 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Beam Therapeutics",
-      "id": "beam",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 34,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
       "company": "Altos Labs",
       "id": "altos",
       "ats": "greenhouse",
@@ -45103,6 +45094,15 @@
       "stage": "Startup / growth"
     },
     {
+      "company": "Recursion",
+      "id": "recursion",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 26,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
       "company": "Freenome",
       "id": "freenome",
       "ats": "greenhouse",
@@ -45112,11 +45112,11 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Recursion",
-      "id": "recursion",
+      "company": "Beam Therapeutics",
+      "id": "beam",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 26,
+      "scanned": 34,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -45139,6 +45139,15 @@
       "stage": "Established / other"
     },
     {
+      "company": "Arc Institute",
+      "id": "arcinstitute",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 22,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
       "company": "Summit Therapeutics",
       "id": "summit",
       "ats": "greenhouse",
@@ -45148,20 +45157,29 @@
       "stage": "Established / other"
     },
     {
-      "company": "Ambience Healthcare",
-      "id": "ambience",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 18,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
       "company": "Nabla",
       "id": "nabla",
       "ats": "ashby",
       "status": "ok",
       "scanned": 11,
+      "matches": 0,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "Kyowa Kirin",
+      "id": "kyowa-kirin",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 18,
+      "matches": 0,
+      "stage": "Established / other"
+    },
+    {
+      "company": "Vanta",
+      "id": "vanta",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 37,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -45175,11 +45193,11 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Arc Institute",
-      "id": "arcinstitute",
-      "ats": "greenhouse",
+      "company": "Ambience Healthcare",
+      "id": "ambience",
+      "ats": "ashby",
       "status": "ok",
-      "scanned": 22,
+      "scanned": 18,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -45193,31 +45211,6 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Kyowa Kirin",
-      "id": "kyowa-kirin",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 18,
-      "matches": 0,
-      "stage": "Established / other"
-    },
-    {
-      "company": "Benchling",
-      "id": "benchling",
-      "ats": "greenhouse",
-      "status": "error",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "company": "Axsome Therapeutics",
-      "id": "axsome",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 123,
-      "matches": 0,
-      "stage": "Established / other"
-    },
-    {
       "company": "Candid Health",
       "id": "candid",
       "ats": "ashby",
@@ -45227,11 +45220,18 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Vanta",
-      "id": "vanta",
-      "ats": "ashby",
+      "company": "Benchling",
+      "id": "benchling",
+      "ats": "greenhouse",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Figma",
+      "id": "figma",
+      "ats": "greenhouse",
       "status": "ok",
-      "scanned": 37,
+      "scanned": 152,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -45254,11 +45254,11 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Figma",
-      "id": "figma",
-      "ats": "greenhouse",
+      "company": "Perplexity",
+      "id": "perplexity",
+      "ats": "ashby",
       "status": "ok",
-      "scanned": 152,
+      "scanned": 153,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -45270,22 +45270,13 @@
       "message": "HTTP Error 404: Not Found"
     },
     {
-      "company": "Perplexity",
-      "id": "perplexity",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 153,
-      "matches": 0,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "Affirm",
-      "id": "affirm",
+      "company": "Axsome Therapeutics",
+      "id": "axsome",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 202,
+      "scanned": 123,
       "matches": 0,
-      "stage": "Startup / growth"
+      "stage": "Established / other"
     },
     {
       "company": "Zapply 2027 broad internship feed",
@@ -45297,6 +45288,15 @@
       "stage": "Mixed"
     },
     {
+      "company": "avelios-medical",
+      "id": "directory:ashby:avelios-medical",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 50,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
       "company": "Stripe",
       "id": "stripe",
       "ats": "greenhouse",
@@ -45306,11 +45306,29 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "Cohere",
-      "id": "cohere",
-      "ats": "ashby",
+      "company": "Scale AI",
+      "id": "scaleai",
+      "ats": "greenhouse",
       "status": "ok",
-      "scanned": 141,
+      "scanned": 150,
+      "matches": 2,
+      "stage": "Startup / growth"
+    },
+    {
+      "company": "American Institutes for Research",
+      "id": "directory:greenhouse:americaninstitutesforresearch",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 27,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Affirm",
+      "id": "affirm",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 202,
       "matches": 0,
       "stage": "Startup / growth"
     },
@@ -45333,30 +45351,21 @@
       "stage": "Startup / growth"
     },
     {
-      "company": "American Institutes for Research",
-      "id": "directory:greenhouse:americaninstitutesforresearch",
+      "company": "BioMed Realty",
+      "id": "directory:greenhouse:biomedrealty",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 27,
-      "matches": 2,
+      "scanned": 15,
+      "matches": 1,
       "stage": "Unclassified"
     },
     {
-      "company": "avelios-medical",
-      "id": "directory:ashby:avelios-medical",
+      "company": "Cohere",
+      "id": "cohere",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 50,
-      "matches": 2,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Scale AI",
-      "id": "scaleai",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 145,
-      "matches": 2,
+      "scanned": 141,
+      "matches": 0,
       "stage": "Startup / growth"
     },
     {
@@ -45369,15 +45378,6 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Legend Biotech US",
-      "id": "directory:greenhouse:legendcareers",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 94,
-      "matches": 6,
-      "stage": "Unclassified"
-    },
-    {
       "company": "Samsung Research America Internship",
       "id": "directory:greenhouse:samsungresearchamericainternship",
       "ats": "greenhouse",
@@ -45387,12 +45387,12 @@
       "stage": "Unclassified"
     },
     {
-      "company": "BioMed Realty",
-      "id": "directory:greenhouse:biomedrealty",
+      "company": "Legend Biotech US",
+      "id": "directory:greenhouse:legendcareers",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 15,
-      "matches": 1,
+      "scanned": 94,
+      "matches": 6,
       "stage": "Unclassified"
     },
     {
@@ -45405,21 +45405,21 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Anthropic",
-      "id": "anthropic",
+      "company": "Databricks",
+      "id": "databricks",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 738,
-      "matches": 0,
+      "scanned": 717,
+      "matches": 5,
       "stage": "Startup / growth"
     },
     {
-      "company": "Qube Research & Technologies",
-      "id": "directory:greenhouse:quberesearchandtechnologies",
+      "company": "C3 AI",
+      "id": "directory:greenhouse:c3iot",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 204,
-      "matches": 4,
+      "scanned": 90,
+      "matches": 2,
       "stage": "Unclassified"
     },
     {
@@ -45432,29 +45432,20 @@
       "stage": "Unclassified"
     },
     {
+      "company": "Qube Research & Technologies",
+      "id": "directory:greenhouse:quberesearchandtechnologies",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 204,
+      "matches": 4,
+      "stage": "Unclassified"
+    },
+    {
       "company": "Forma.ai - India Campus",
       "id": "directory:greenhouse:formaaiinc3",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 2,
-      "matches": 2,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Dedale Intelligence",
-      "id": "directory:ashby:dedale-intelligence",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 30,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "C3 AI",
-      "id": "directory:greenhouse:c3iot",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 90,
       "matches": 2,
       "stage": "Unclassified"
     },
@@ -45468,30 +45459,12 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Databricks",
-      "id": "databricks",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 719,
-      "matches": 5,
-      "stage": "Startup / growth"
-    },
-    {
-      "company": "Hadrian Automation",
-      "id": "directory:ashby:hadrian-automation",
+      "company": "Dedale Intelligence",
+      "id": "directory:ashby:dedale-intelligence",
       "ats": "ashby",
       "status": "ok",
-      "scanned": 193,
-      "matches": 3,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Toyota Research Institute",
-      "id": "directory:lever:tri",
-      "ats": "lever",
-      "status": "ok",
-      "scanned": 55,
-      "matches": 27,
+      "scanned": 30,
+      "matches": 1,
       "stage": "Unclassified"
     },
     {
@@ -45504,31 +45477,22 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Shift Technology",
-      "id": "directory:greenhouse:shifttechnology",
-      "ats": "greenhouse",
+      "company": "Toyota Research Institute",
+      "id": "directory:lever:tri",
+      "ats": "lever",
       "status": "ok",
-      "scanned": 16,
-      "matches": 2,
+      "scanned": 55,
+      "matches": 27,
       "stage": "Unclassified"
     },
     {
-      "company": "revolutionmedicines",
-      "id": "directory:greenhouse:revolutionmedicines",
+      "company": "Anthropic",
+      "id": "anthropic",
       "ats": "greenhouse",
       "status": "ok",
-      "scanned": 327,
-      "matches": 1,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "rivianvw.tech",
-      "id": "directory:ashby:rivianvw.tech",
-      "ats": "ashby",
-      "status": "ok",
-      "scanned": 163,
-      "matches": 6,
-      "stage": "Unclassified"
+      "scanned": 738,
+      "matches": 0,
+      "stage": "Startup / growth"
     },
     {
       "company": "queracomputinginc",
@@ -45540,21 +45504,37 @@
       "stage": "Unclassified"
     },
     {
+      "company": "Shift Technology",
+      "id": "directory:greenhouse:shifttechnology",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 16,
+      "matches": 2,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Eli Lilly",
+      "id": "lilly",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "company": "revolutionmedicines",
+      "id": "directory:greenhouse:revolutionmedicines",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 327,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
       "company": "capitaltg",
       "id": "directory:greenhouse:capitaltg",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 19,
       "matches": 2,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Power Digital",
-      "id": "directory:greenhouse:powerdigitalmarketing",
-      "ats": "greenhouse",
-      "status": "ok",
-      "scanned": 223,
-      "matches": 1,
       "stage": "Unclassified"
     },
     {
@@ -45576,6 +45556,24 @@
       "stage": "Unclassified"
     },
     {
+      "company": "Power Digital",
+      "id": "directory:greenhouse:powerdigitalmarketing",
+      "ats": "greenhouse",
+      "status": "ok",
+      "scanned": 223,
+      "matches": 1,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Hadrian Automation",
+      "id": "directory:ashby:hadrian-automation",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 193,
+      "matches": 3,
+      "stage": "Unclassified"
+    },
+    {
       "company": "Jomboy Media",
       "id": "directory:greenhouse:jomboymedia",
       "ats": "greenhouse",
@@ -45585,21 +45583,28 @@
       "stage": "Unclassified"
     },
     {
+      "company": "rivianvw.tech",
+      "id": "directory:ashby:rivianvw.tech",
+      "ats": "ashby",
+      "status": "ok",
+      "scanned": 163,
+      "matches": 6,
+      "stage": "Unclassified"
+    },
+    {
+      "company": "Merck / MSD",
+      "id": "merck",
+      "ats": "workday",
+      "status": "error",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "company": "Epic Games",
       "id": "directory:greenhouse:epicgames",
       "ats": "greenhouse",
       "status": "ok",
       "scanned": 105,
       "matches": 3,
-      "stage": "Unclassified"
-    },
-    {
-      "company": "Simbe Robotics",
-      "id": "directory:lever:simberobotics",
-      "ats": "lever",
-      "status": "ok",
-      "scanned": 17,
-      "matches": 2,
       "stage": "Unclassified"
     },
     {
@@ -45630,8 +45635,8 @@
       "stage": "Unclassified"
     },
     {
-      "company": "Merck / MSD",
-      "id": "merck",
+      "company": "regeneron",
+      "id": "directory:workday:regeneron.wd1.myworkdayjobs.com:Careers",
       "ats": "workday",
       "status": "error",
       "message": "HTTP Error 429: Too Many Requests"
@@ -45646,23 +45651,18 @@
       "stage": "Unclassified"
     },
     {
-      "company": "regeneron",
-      "id": "directory:workday:regeneron.wd1.myworkdayjobs.com:Careers",
-      "ats": "workday",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "company": "Eli Lilly",
-      "id": "lilly",
-      "ats": "workday",
-      "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "company": "Simbe Robotics",
+      "id": "directory:lever:simberobotics",
+      "ats": "lever",
+      "status": "ok",
+      "scanned": 17,
+      "matches": 2,
+      "stage": "Unclassified"
     }
   ],
   "counts": {
-    "open": 318,
-    "closed": 739,
+    "open": 317,
+    "closed": 740,
     "sources_scanned": 63,
     "sources_failed": 6,
     "sources_scheduled": 69,
