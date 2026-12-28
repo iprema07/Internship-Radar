@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**312 currently tracked openings** · Last scan: 2026-12-27 20:33 UTC
+**312 currently tracked openings** · Last scan: 2026-12-28 00:00 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -20,7 +20,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-12-21 23:28 UTC | cowboyspace | [Finance Manager Intern](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b) | Applied Research / Modeling | Kent, Washington | Not disclosed | 2026-12-22 08:43 UTC | Analytical responsibilities in description · Review |
 | 2026-12-21 22:43 UTC | Element Biosciences | [Sales Operations Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) | Applied Research / Modeling | San Diego - Headquarters | $25–$40/hr | 2026-12-23 02:08 UTC | Analytical responsibilities in description · Review |
 
-## Posted 8–30 days ago (62)
+## Posted 8–30 days ago (57)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -81,16 +81,16 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-11-30 23:09 UTC | tactilemedical | [Finance Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009) | Applied Research / Modeling | Minneapolis, Minnesota | $24/hr | 2026-12-03 11:19 UTC | Analytical responsibilities in description · Review |
 | 2026-11-30 17:54 UTC | Anduril Industries | [2027 Business Systems Engineer Intern - AES](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) | Applied Research / Modeling | Costa Mesa, California, United States | Not disclosed | 2026-11-30 21:14 UTC | Analytical responsibilities in description · Review |
 | 2026-11-30 | associatedbank | [2027 Corporate Intern - Business Data Reporting Analyst](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/Milwaukee-111-Kilbourn/XMLNAME-2027-Corporate-Intern---Business-Data-Reporting-Analyst_JR106570) | Applied Research / Modeling | Milwaukee 111 Kilbourn | $17–$26.71/hr | 2026-11-30 21:14 UTC | Analytical responsibilities in description · Review |
+
+## Posted more than 30 days ago (135)
+
+| Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
+|---|---|---|---|---|---|---|---|
 | 2026-11-27 17:18 UTC | Alpha Financial Markets Consulting - Early Careers | [Intern Consultant - Luxembourg](https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8964203002) | Applied Research / Modeling | Luxembourg | Not disclosed | 2026-11-27 18:51 UTC | Analytical responsibilities in description · Review |
 | 2026-11-27 16:30 UTC | Alpha Financial Markets Consulting - Early Careers | [Intern Consultant - Zurich](https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8964115002) | Applied Research / Modeling | Zurich | Not disclosed | 2026-11-27 18:51 UTC | Analytical responsibilities in description · Review |
 | 2026-11-27 15:42 UTC | Alpha Financial Markets Consulting - Early Careers | [Intern Consultant - Paris](https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8963572002) | Applied Research / Modeling | Paris | Not disclosed | 2026-11-27 18:51 UTC | Analytical responsibilities in description · Review |
 | 2026-11-27 14:27 UTC | Harmattan AI | [Flight Control Intern - Stabilizing Unstable Aircraft](https://jobs.ashbyhq.com/harmattan-ai/f775e0cd-c055-453a-af8f-8bf7a6cbb6ca) | Applied Research / Modeling | Lausanne | Not disclosed | 2026-11-27 18:51 UTC | Analytical responsibilities in description · Review |
 | 2026-11-27 10:15 UTC | isaraerospace | [Intern/Working Student Flight Safety (f/m/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5045068101) | Applied Research / Modeling | Parsdorf, Bavaria, Germany | Not disclosed | 2026-11-29 00:27 UTC | Analytical responsibilities in description · Review |
-
-## Posted more than 30 days ago (130)
-
-| Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
-|---|---|---|---|---|---|---|---|
 | 2026-11-26 17:08 UTC | Alpha Financial Markets Consulting - Early Careers | [Intern Consultant - Geneva](https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8963622002) | Applied Research / Modeling | Geneva | Not disclosed | 2026-11-27 18:51 UTC | Analytical responsibilities in description · Review |
 | 2026-11-25 23:38 UTC | queracomputinginc | [Internship – Data Management](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) | Applied Research / Modeling | Boston, MA, USA | Not disclosed | 2026-11-25 23:41 UTC | Analytical responsibilities in description · Review |
 | 2026-11-25 17:14 UTC | Peec AI | [Visiting Analytics Engineer](https://jobs.ashbyhq.com/peec/69de4fe6-b416-4a78-9310-252d1adbe141) | Analytics / BI | Berlin | Not disclosed | 2026-11-26 23:43 UTC | Role title |
