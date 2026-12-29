@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**318 currently tracked openings** · Last scan: 2026-12-29 10:44 UTC
+**320 currently tracked openings** · Last scan: 2026-12-29 17:35 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 198** · **Date unavailable: 120**
+**With employer dates: 198** · **Date unavailable: 122**
 
 ## Posted 1–7 calendar days ago (9)
 
@@ -223,10 +223,12 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (120)
+## Employer posting date unavailable — newest detected first (122)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **BMO** | [Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866-1?utm_source=zapply) | Analytics / BI | New York, NY, USA | Not disclosed | 2026-12-29 17:35 UTC | Role title · Review |
+| Not provided | **BMO** | [Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) | Analytics / BI | Chicago, IL, USA | Not disclosed | 2026-12-29 17:35 UTC | Role title · Review |
 | Not provided | neurocrine | [Bioinformatics Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Bioinformatics-Intern_R7598) | Bioinformatics / Computational Biology | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
 | Not provided | neurocrine | [Health Economics and Outcomes Research (HEOR) Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7565) | Epidemiology / RWE / HEOR | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
 | Not provided | neurocrine | [Clinical Solutions Data Engineering Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) | Data Engineering | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
