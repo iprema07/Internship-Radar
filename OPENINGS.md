@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**322 currently tracked openings** · Last scan: 2026-12-30 10:56 UTC
+**321 currently tracked openings** · Last scan: 2026-12-30 15:58 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 201** · **Date unavailable: 121**
+**With employer dates: 201** · **Date unavailable: 120**
 
 ## Posted today (UTC) (2)
 
@@ -231,10 +231,11 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (121)
+## Employer posting date unavailable — newest detected first (120)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
+| Not provided | **Auto-Owners Insurance** | [Predictive Modeler Intern - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833?utm_source=zapply) | Applied Research / Modeling | Lansing, MI | Not disclosed | 2026-12-30 15:58 UTC | Role title · Review |
 | Not provided | **Grant Thornton** | [Valuation & Modeling Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706?utm_source=zapply) | Applied Research / Modeling | Houston, TX, United States | Not disclosed | 2026-12-29 22:49 UTC | Role title · Review |
 | Not provided | **BMO** | [Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866-1?utm_source=zapply) | Analytics / BI | New York, NY, USA | Not disclosed | 2026-12-29 17:35 UTC | Role title · Review |
 | Not provided | **BMO** | [Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) | Analytics / BI | Chicago, IL, USA | Not disclosed | 2026-12-29 17:35 UTC | Role title · Review |
@@ -272,7 +273,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **CIBC** | [2027 Summer Intern Data Science and Reporting](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1?utm_source=zapply) | Data Science / ML | Chicago, IL | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **CVS Health** | [Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378?utm_source=zapply) | Analytics / BI | CT - Hartford | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **CVS Health** | [Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate)](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959?utm_source=zapply) | Analytics / BI | IL - Northbrook | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
-| Not provided | **Genentech** | [2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and...](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040?utm_source=zapply) | Analytics / BI | South San Francisco | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Home Depot** | [2027 Summer Internship - Data Science & Analytics](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968?utm_source=zapply) | Data Science / ML | STORE SUPPORT | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Lucid Motors** | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007&utm_source=zapply) | Analytics / BI | Newark, CA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **NVIDIA** | [Applied Physics ML Research Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239?utm_source=zapply) | Data Science / ML | US, CA, Santa Clara | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
@@ -288,7 +288,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Honeywell** | [Cybersecurity Data Engineering & AI/Analytics Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200?utm_source=zapply) | Analytics / BI | Charlotte, NC, United States | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Data Science and Analytics Graduate Intern New 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
-| Not provided | **KLA** | [Installation OpEx Intern - Systems Modernization & AI Analytics](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1?utm_source=zapply) | Analytics / BI | Ann Arbor, MI | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **M&T Bank** | [2027 Corporate Summer Internship Program- Mortgage Servicing Analytics](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326?utm_source=zapply) | Analytics / BI | Amherst, NY | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Menasha Corporation** | [Supply Chain Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1?utm_source=zapply) | Analytics / BI | Neenah, Wisconsin | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Micron** | [Intern - Data Science, SMAI](https://micron.eightfold.ai/careers/job/45530213?utm_source=zapply) | Data Science / ML | Boise, Idaho, United States of... | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
