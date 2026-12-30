@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**318 currently tracked openings** · Last scan: 2026-12-30 03:04 UTC
+**320 currently tracked openings** · Last scan: 2026-12-30 07:49 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,14 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 199** · **Date unavailable: 119**
+**With employer dates: 201** · **Date unavailable: 119**
+
+## Posted today (UTC) (2)
+
+| Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
+|---|---|---|---|---|---|---|---|
+| 2026-12-30 04:31 UTC | Astera Labs Early Career | [Analog/Mixed Signal Design Engineer (Intern)](https://job-boards.greenhouse.io/asteraearlycareer2026/jobs/4767528005) | Applied Research / Modeling | Singapore, Singapore | Not disclosed | 2026-12-30 07:49 UTC | Analytical responsibilities in description · Review |
+| 2026-12-30 04:30 UTC | Astera Labs | [Analog/Mixed Signal Design Engineer (Intern)](https://job-boards.greenhouse.io/asteralabs/jobs/4767404005) | Applied Research / Modeling | Singapore, Singapore | Not disclosed | 2026-12-30 07:49 UTC | Analytical responsibilities in description · Review |
 
 ## Posted 1–7 calendar days ago (7)
 
