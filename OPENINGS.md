@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**323 currently tracked openings** · Last scan: 2026-12-31 18:35 UTC
+**324 currently tracked openings** · Last scan: 2026-12-31 21:26 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,13 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 205** · **Date unavailable: 118**
+**With employer dates: 206** · **Date unavailable: 118**
+
+## Posted today (UTC) (1)
+
+| Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
+|---|---|---|---|---|---|---|---|
+| 2026-12-31 16:27 UTC | Samsung Research America Internship | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | Applied Research / Modeling | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | Not disclosed | 2026-12-31 21:26 UTC | Analytical responsibilities in description · Review |
 
 ## Posted 1–7 calendar days ago (2)
 
