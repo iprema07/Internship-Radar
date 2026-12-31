@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**323 currently tracked openings** · Last scan: 2026-12-31 06:50 UTC
+**323 currently tracked openings** · Last scan: 2026-12-31 10:34 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 203** · **Date unavailable: 120**
+**With employer dates: 205** · **Date unavailable: 118**
 
 ## Posted 1–7 calendar days ago (2)
 
@@ -17,15 +17,17 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2026-12-30 04:31 UTC | Astera Labs Early Career | [Analog/Mixed Signal Design Engineer (Intern)](https://job-boards.greenhouse.io/asteraearlycareer2026/jobs/4767528005) | Applied Research / Modeling | Singapore, Singapore | Not disclosed | 2026-12-30 07:49 UTC | Analytical responsibilities in description · Review |
 | 2026-12-30 04:30 UTC | Astera Labs | [Analog/Mixed Signal Design Engineer (Intern)](https://job-boards.greenhouse.io/asteralabs/jobs/4767404005) | Applied Research / Modeling | Singapore, Singapore | Not disclosed | 2026-12-30 07:49 UTC | Analytical responsibilities in description · Review |
 
-## Posted 8–30 days ago (69)
+## Posted 8–30 days ago (71)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
 | 2026-12-23 15:28 UTC | Decathlon Digital EN | [Data Scientist - Internship - Downstream Forecast (f/m/d)](https://job-boards.eu.greenhouse.io/decathlontechnologyen/jobs/5072420101) | Statistics / Statistical Methods | Lille, Upline, Nord, France; Paris, Paris, France | Not disclosed | 2026-12-23 17:10 UTC | Statistical work in description · Review |
+| 2026-12-23 | neurocrine | [Health Economics and Outcomes Research (HEOR) Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7565) | Statistics / Statistical Methods | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Statistical work in description · Review |
+| 2026-12-23 | neurocrine | [Bioinformatics Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Bioinformatics-Intern_R7598) | Bioinformatics / Computational Biology | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title |
 | 2026-12-23 | neurocrine | [Technical Operations Analytical Development (Biologics) Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Technical-Operations-Analytical-Development--Biologics--Intern_R7579) | Analytics / BI | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title |
-| 2026-12-23 | neurocrine | [Omnichannel Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) | Analytics / BI | US CA San Diego One Paseo | Not disclosed | 2026-12-29 10:44 UTC | Role title |
+| 2026-12-23 | neurocrine | [Investigative Toxicology Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Investigative-Toxicology-Intern_R7559) | Applied Research / Modeling | US CA San Diego | Not disclosed | 2026-12-31 10:34 UTC | Analytical responsibilities in description · Review |
+| 2026-12-23 | neurocrine | [Molecular Pharmacology Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Molecular-Pharmacology-Intern_R7562) | Applied Research / Modeling | US CA San Diego | Not disclosed | 2026-12-31 10:34 UTC | Analytical responsibilities in description · Review |
 | 2026-12-23 | neurocrine | [Facilities Engineering Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Facilities-Engineering-Intern_R7592) | Applied Research / Modeling | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Analytical responsibilities in description · Review |
-| 2026-12-23 | neurocrine | [Data Platform Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Data-Platform-Intern_R7596) | Data Engineering | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title |
 | 2026-12-23 | neurocrine | [Commercial Field Operations Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Commercial-Field-Operations-Intern_R7583) | Applied Research / Modeling | US CA San Diego One Paseo | Not disclosed | 2026-12-30 03:04 UTC | Analytical responsibilities in description · Review |
 | 2026-12-23 | neurocrine | [Clinical Operations Vendor Management Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Operations-Vendor-Management-Intern_R7567) | Applied Research / Modeling | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Analytical responsibilities in description · Review |
 | 2026-12-22 23:01 UTC | Samsung Research America Internship | [2027 Summer Intern, SoC Modeling](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002) | Applied Research / Modeling | 665 Clyde Avenue, Mountain View,  CA, USA | Not disclosed | 2026-12-26 12:50 UTC | Role title |
@@ -228,7 +230,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (120)
+## Employer posting date unavailable — newest detected first (118)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -238,9 +240,9 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **BMO** | [Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) | Analytics / BI | Chicago, IL, USA | Not disclosed | 2026-12-29 17:35 UTC | Role title · Review |
 | Not provided | neurocrine | [Statistical Programming and Data Standards Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568) | Biostatistics / Statistical Programming | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
 | Not provided | neurocrine | [Health Economics and Outcomes Research (HEOR) Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7566) | Epidemiology / RWE / HEOR | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
-| Not provided | neurocrine | [Bioinformatics Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Bioinformatics-Intern_R7598) | Bioinformatics / Computational Biology | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
-| Not provided | neurocrine | [Health Economics and Outcomes Research (HEOR) Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7565) | Epidemiology / RWE / HEOR | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
+| Not provided | neurocrine | [Omnichannel Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) | Analytics / BI | US CA San Diego One Paseo | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
 | Not provided | neurocrine | [Clinical Solutions Data Engineering Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) | Data Engineering | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
+| Not provided | neurocrine | [Data Platform Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Data-Platform-Intern_R7596) | Data Engineering | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
 | Not provided | Institute of Foundation Models | [AI Research Intern - Product](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8) | Applied Research / Modeling | Sunnyvale, CA | $48.08–$67.31/hr (estimated) | 2026-12-29 02:18 UTC | Analytical responsibilities in description · Review |
 | Not provided | **Corsair** | [FP&A Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027?utm_source=zapply) | Data Science / ML | Milpitas, CA, United States | Not disclosed | 2026-12-28 06:56 UTC | Role title · Review |
 | Not provided | **Corsair** | [E-commerce Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038?utm_source=zapply) | Analytics / BI | Milpitas, CA, United States | Not disclosed | 2026-12-28 06:56 UTC | Role title · Review |
@@ -279,8 +281,6 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Bloom Energy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply) | Analytics / BI | San Jose, California | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Boston Scientific** | [R&D Research Data Science Intern](https://bostonscientific.eightfold.ai/careers/job/563602813968810?utm_source=zapply) | Data Science / ML | United States N/A | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Bristol Myers Squibb** | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=zapply) | Data Science / ML | Cambridge Crossing MA US | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
-| Not provided | **Crowe** | [Machine Learning Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005?utm_source=zapply) | Data Science / ML | Chicago, IL | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
-| Not provided | **Crowe** | [Data Analytics Developer Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041?utm_source=zapply) | Analytics / BI | Chicago IL USA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **HPE** | [Supply Planning & Analytics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085?utm_source=zapply) | Analytics / BI | Sunnyvale, California, United... | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Data Science and Analytics Graduate Intern New 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
