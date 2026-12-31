@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**322 currently tracked openings** · Last scan: 2026-12-31 02:27 UTC
+**323 currently tracked openings** · Last scan: 2026-12-31 06:50 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 203** · **Date unavailable: 119**
+**With employer dates: 203** · **Date unavailable: 120**
 
 ## Posted 1–7 calendar days ago (2)
 
@@ -228,7 +228,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (119)
+## Employer posting date unavailable — newest detected first (120)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
@@ -281,6 +281,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 | Not provided | **Bristol Myers Squibb** | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303?utm_source=zapply) | Data Science / ML | Cambridge Crossing MA US | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Crowe** | [Machine Learning Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005?utm_source=zapply) | Data Science / ML | Chicago, IL | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Crowe** | [Data Analytics Developer Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041?utm_source=zapply) | Analytics / BI | Chicago IL USA | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
+| Not provided | **HPE** | [Supply Planning & Analytics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085?utm_source=zapply) | Analytics / BI | Sunnyvale, California, United... | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **Intel** | [Data Science and Analytics Graduate Intern New 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857?utm_source=zapply) | Data Science / ML | US, Oregon, Hillsboro | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
 | Not provided | **KLA** | [Installation OpEx Intern - Systems Modernization & AI Analytics](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1?utm_source=zapply) | Analytics / BI | Ann Arbor, MI | Not disclosed | 2026-12-18 06:27 UTC | Role title · Review |
