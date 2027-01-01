@@ -1,6 +1,6 @@
 # Summer 2027 Internships
 
-**324 currently tracked openings** · Last scan: 2027-01-01 02:04 UTC
+**323 currently tracked openings** · Last scan: 2027-01-01 08:03 UTC
 
 **Sorted by employer posting date, newest first.** Dates are shown only when supplied by an employer.
 The *First detected* column records when this scanner first found a listing; it is NOT the posting date.
@@ -8,7 +8,7 @@ Postings with unknown release dates are below the dated results, sorted by first
 
 [Project home](README.md) · [Interactive dashboard](index.html)
 
-**With employer dates: 208** · **Date unavailable: 116**
+**With employer dates: 208** · **Date unavailable: 115**
 
 ## Posted 1–7 calendar days ago (3)
 
@@ -233,13 +233,12 @@ Postings with unknown release dates are below the dated results, sorted by first
 | 2022-11-09 00:09 UTC | lgairesearch | [AI Scientist/Engineer Intern (LG AI Research Center, Ann Arbor) ](https://www.lgresearch.ai/careers?gh_jid=4130830005) | Applied Research / Modeling | Ann Arbor, Michigan, United States | Not disclosed | 2026-11-01 09:07 UTC | Analytical responsibilities in description · Review |
 | 2022-09-08 17:24 UTC | Forma.ai - India Campus | [Customer Operations Analyst Intern](https://job-boards.greenhouse.io/formaaiinc3/jobs/4090129005) | Analytics / BI | Pune | Not disclosed | 2026-11-01 16:45 UTC | Role title |
 
-## Employer posting date unavailable — newest detected first (116)
+## Employer posting date unavailable — newest detected first (115)
 
 | Posted by employer | Company | Internship | Discipline | Location | Advertised pay | First detected | Match |
 |---|---|---|---|---|---|---|---|
 | Not provided | **NREL** | [Graduate Intern (year-round) – Power Data Analysis for SI Data Centers](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575?utm_source=zapply) | Analytics / BI | Golden, CO | Not disclosed | 2026-12-30 21:58 UTC | Role title · Review |
 | Not provided | **Auto-Owners Insurance** | [Predictive Modeler Intern - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833?utm_source=zapply) | Applied Research / Modeling | Lansing, MI | Not disclosed | 2026-12-30 15:58 UTC | Role title · Review |
-| Not provided | **Grant Thornton** | [Valuation & Modeling Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706?utm_source=zapply) | Applied Research / Modeling | Houston, TX, United States | Not disclosed | 2026-12-29 22:49 UTC | Role title · Review |
 | Not provided | **BMO** | [Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) | Analytics / BI | Chicago, IL, USA | Not disclosed | 2026-12-29 17:35 UTC | Role title · Review |
 | Not provided | neurocrine | [Statistical Programming and Data Standards Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568) | Biostatistics / Statistical Programming | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
 | Not provided | neurocrine | [Health Economics and Outcomes Research (HEOR) Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7566) | Epidemiology / RWE / HEOR | US CA San Diego | Not disclosed | 2026-12-29 10:44 UTC | Role title · Review |
